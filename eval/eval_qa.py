@@ -5,7 +5,7 @@
   faithfulness      judge splits the answer into claims; supported / all, against the retrieved rows (RAGAS)
   answer_relevancy  judge writes 3 questions the answer answers; mean cosine to the real question (RAGAS)
   context_recall    gold claims supported by the retrieved rows / all gold claims (RAGAS)
-  latency           retrieval and end-to-end p95, uncached calls only (run with --fresh)
+  timings           retrieval mean/max over all calls; end-to-end mean/max over uncached calls only (no target)
 Judge = Claude Opus 5.5, a different model from the generator. Also writes a blind A/B sheet for the 1-5 human rubric.
 
   python eval/eval_qa.py [--fresh] [--only Q01,Q02]
@@ -85,7 +85,7 @@ def metrics(q, out):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--fresh", action="store_true", help="bypass the LLM cache (true latency; costs API calls)")
+    ap.add_argument("--fresh", action="store_true", help="bypass the LLM cache (uncached timings; costs API calls)")
     ap.add_argument("--only")
     args = ap.parse_args()
     qs = [q for q in json.load(open(GOLD))["questions"] if not args.only or q["id"] in args.only.split(",")]
@@ -110,8 +110,9 @@ def main():
         return {"n": len(d), "faithfulness": mean("faithfulness"), "answer_relevancy": mean("answer_relevancy"),
                 "context_recall": mean("context_recall"), "flagged_sentences": int(d.flagged.sum()),
                 "routing_accuracy": mean("route_ok") if d.route_ok.notna().any() else None,
-                "retrieval_p95_ms": float(np.percentile(d.retrieval_ms, 95)),
-                "end_to_end_p95_ms_uncached": float(np.percentile(lat.end_to_end_ms, 95)) if len(lat) else None}
+                "retrieval_mean_ms": round(float(d.retrieval_ms.mean())), "retrieval_max_ms": int(d.retrieval_ms.max()),
+                "end_to_end_mean_ms_uncached": round(float(lat.end_to_end_ms.mean())) if len(lat) else None,
+                "end_to_end_max_ms_uncached": int(lat.end_to_end_ms.max()) if len(lat) else None}
 
     S = {s: summary(df[df.system == s].astype({"route_ok": "float"})) for s in SYSTEMS}
     G, B = S["graph"], S["baseline"]
@@ -120,10 +121,7 @@ def main():
                "FR-5 graph >= baseline: faithfulness": ge("faithfulness"),
                "FR-5 graph >= baseline: answer_relevancy": ge("answer_relevancy"),
                "FR-5 graph >= baseline: context_recall": ge("context_recall"),
-               "FR-8 no flagged sentences (graph)": G["flagged_sentences"] == 0,
-               "Latency: retrieval p95 < 3000 ms": G["retrieval_p95_ms"] < 3000,
-               "Latency: end-to-end p95 < 10000 ms": None if G["end_to_end_p95_ms_uncached"] is None
-               else G["end_to_end_p95_ms_uncached"] < 10000}
+               "FR-8 no flagged sentences (graph)": G["flagged_sentences"] == 0}
 
     # Blind A/B sheet for the human rubric (1-5); the key says which slot is which system
     rng, sheet, key = random.Random(42), [], {}

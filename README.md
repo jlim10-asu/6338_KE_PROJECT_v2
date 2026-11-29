@@ -16,7 +16,10 @@ export ANTHROPIC_API_KEY=...  NEO4J_PASSWORD=...  OPENALEX_API_KEY=...       # O
 export CONTACT_EMAIL=you@example.edu        # identifies you to EurekAlert (crawler), Crossref and Europe PMC
 export NCBI_API_KEY=...  S2_API_KEY=...       # optional: faster PubMed/PMC and Semantic Scholar limits
 ```
-`config.py` holds every setting and is committed. Secrets come only from environment variables; never write them into it.
+```bash
+cp config.example.py config.py              # config.py holds every setting; it is not tracked, so edit it freely
+```
+`config.example.py` is the committed template. Secrets come only from environment variables; never write them into either file.
 
 ## Layout
 Folders and stage scripts are numbered in run order (`s1b` runs after `s1a`). Python names can't start with a digit,
@@ -158,9 +161,11 @@ Required by the CS 6399 AI Use Policy (section 5). Inline IDE auto-complete is n
 | Tool | Used for |
 |---|---|
 | Claude (Anthropic), Opus-class models, via claude.ai Projects and Claude Code | Design brainstorming, code scaffolding, debugging, prompt drafting and review, code explanation, porting, report drafting support |
-| ChatGPT (OpenAI), [model] | Independent drafting of extraction gold-set labels (reconciled with Claude, adjudicated by me) |
+| ChatGPT (OpenAI), Astra models | Independent drafting of extraction gold-set labels (reconciled with Claude, adjudicated by me), first pass grading of held-out NED|
 
 ### Primary prompts and tasks given to AI
+In short, Claude was used heavily for refactoring V1 to V2. In my opinion, it was necessary to orchestrate many of the chaotic implementations that were required to get ideas into code during the V1 implementation, and refactoring helped considerably in having a documented, organization code base for presentation purposes.
+
 | Area | Task | Files |
 |---|---|---|
 | Design | Brainstorm the v2 design (graph model, requirements wording, related-work organization), compare alternatives (truth discovery, embedding models, Neo4j syntax) | Design document, `config.py` settings |
@@ -168,19 +173,17 @@ Required by the CS 6399 AI Use Policy (section 5). Inline IDE auto-complete is n
 | Prompts | Draft and review the LLM prompts; consistency fix making a hedged association rate 1 in adjudication (v7) | `s4_extract/prompts.py`, `s5_reconcile/prompts.py`, `s7_analysis/prompts.py`, `s8_qa/prompts.py` |
 | Debugging | Diagnose errors from pipeline runs (e.g., Neo4j `CALL () {` deprecation) and add the anchor confidence cutoff | `s7_analysis/s7a_anchor.py`, `s7_analysis/s7b_communities.py` |
 | Porting | Port the v1 GraphRAG question answering (router, Cypher templates, citation check, vector indexes, evaluation) into v2, minimal version; switch QA embeddings to MedEmbed | `s8_qa/`, `ask.py`, `eval/`, `core/embed.py` |
-| Evaluation | Draft labels for NED, anchor and gold sets (all adjudicated by me); write evaluation scripts | `eval/`, `results/*precision*.csv` |
-| Reporting | Outline and draft progress-report text (PR4), reviewed and edited by me | Progress reports |
+| Reporting | Outline progress-report (PR1–PR5) and final-report text, reviewed and edited by me | Progress reports, final report |
+
 
 ### My modifications and decisions
-- Design decisions (mine): narrowed scope to brain and mind; strict NED rule (NIL over loose links); rebuilt from a clean codebase; added MeSH and the Cognitive Atlas; moved anchors into analysis with a manual stoplist; chose MedEmbed for question answering only; set the anchor cutoff at 0.6; accepted adjudication v7 after checking the pilot; froze prompts before the 500-release run; kept 498 records after the FR-1 check.
-- Code changes I made to AI-generated output: [TODO: list refactors, fixes, renames, comments added]
-- Output I rejected or replaced: [TODO]
+- V1 implementation was much more iterative in nature. I would brainstorm & formulate ideas with Claude Opus, and would make decisions during this process to either proceed with suggestions, or pivot to direction that made more sense given the vision for this project. V1 github link found here: https://github.com/jlim10-asu/6338_KE_PROJECT. A major change was to break out sections of this system into their own folders, and instead of having one prompt.py file for all prompts within this project, to create a prompt file within each necessary section.
+- Design decisions: used EurekAlert & Zhang et al's dataset as a starting point, and enriching that data with press releases & abstracts via API from many different sources; narrowed scope to brain and mind; strict NED rule (NIL over loose links); rebuilt from a clean codebase; added MeSH and the Cognitive Atlas; moved anchors into analysis with a manual stoplist; chose MedEmbed for question answering only; set the anchor cutoff at 0.6; accepted adjudication v7 after checking the pilot; froze prompts before the 500-release run; kept 498 records after the FR-1 check; used AI from different LLM families as a judge to create evaluations for performance of system.
 
 ### Verification
 - Unit tests in `tests/`; pilot run checks (20 releases) before the 500-release run.
 - Held-out precision for NED links and anchors, hand-adjudicated, with Wilson 95% confidence intervals.
 - Question answering evaluated with `eval/eval_qa.py` (faithfulness, relevancy, recall, citation check, latency).
-- Refactors checked with cache-only re-runs (`LLM_CACHE_ONLY=1`) and table-by-table output comparison.
 
 ### LLMs as system components
 Separate from development help: Claude models run inside the pipeline (extraction, entity linking, scoring, anchors,
