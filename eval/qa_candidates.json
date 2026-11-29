@@ -1,0 +1,814 @@
+{
+ "local": [
+  {
+   "euid": "972828",
+   "doi": "10.1001/jamanetworkopen.2022.44486",
+   "release_date": "2022-12-01",
+   "institution": "University of California, Los Angeles",
+   "paper_title": "Association of Initial SARS-CoV-2 Test Positivity With Patient-Reported Well-being 3 Months After a Symptomatic Illness",
+   "year": "2022",
+   "press_text": "Long COVID patients can experience many of the same lingering negative effects on their physical, mental, and social well-being as those experienced by people who become ill with other, non-COVID illnesses, new research suggests.\n\nThe findings, to be published December 1, 2022 in the peer-reviewed JAMA Network Open, are based on a comparison of people known to have been infected with COVID-19 with individuals with similar symptoms who tested negative for COVID. The researchers found that 40% of the COVID-positive and 54% of the COVID-negative group reported moderate-to-severe residual symptoms three months after enrolling in the study.\n\n\u201cMany diseases, including COVID, can lead to symptoms negatively impacting one\u2019s sense of well-being lasting months after initial infection, which is what we saw here\u201d, said lead author Lauren Wisk, assistant professor of medicine in the division of general internal medicine and health services research at the David Geffen School of Medicine at UCLA. \u201cBecause these changes look similar for COVID- and COVID+ participants, this suggests the experience of the pandemic itself, and related stress, may be playing a role in slowing peoples\u2019 recovery from any illness.\u201d\n\nThe study included people both with acute COVID and without COVID (but sick with some other illness) to examine the impact of COVID on one\u2019s well-being, also compared with the general population, Wisk noted.\n\n\u201cWe found that, as far as well-being is concerned, COVID-positive and COVID-negative groups look more similar than different, but both still have worse well-being scores than the general population.\u201d\n\nThe multisite study was conducted in English and Spanish under the umbrella of INSPIRE (Innovative Support for Patients with SARS-CoV-2 Infections Registry), a Centers for Disease Control and Prevention-funded project.\n\nParticipating sites include the University of California, Los Angeles; Rush University Medical Center in Chicago; University of California, San Francisco; University of Washington in Seattle; Yale University; UTHealth Houston; the University of Texas Southwestern; and Thomas Jefferson University in Philadelphia.\n\nThe study\u2019s 1000 participants were 18 years of age or older who:\n\nOf these participants, 722 (72%) were positive for COVID and 278 (28%) tested negative.\n\nOverall, those who tested positive for COVID had self-reported physical and mental health symptoms three months after infection that were similar to those who became ill with other, non-COVID illnesses during the pandemic. The COVID-positive group, however, experienced better improvements in their social well-being than did the COVID-negative group.\n\nThe study may be limited by the possibility that some of the sickest patients at highest risk for long COVID may have been unable or unwilling to participate; a lack of clarity about which conditions some symptomatic COVID-negative participants suffered from at enrollment, such as bacterial pneumonia or respiratory syncytial virus, making it difficult to determine if they would have had more or less severe self-reported outcomes; the fact that participants were recruited from December 2020 through September 2021, making the findings potentially inapplicable to subsequent COVID variants; and that COVID-19 tests are sometimes inaccurate. Finally, participants\u2019 well-being was evaluated at 3 months after their initial illness; many illnesses take time for recovery and comparing improvements in symptoms over a longer period of time will be essential for a meaningful understanding of long COVID.\n\nStill, the findings highlight the importance of comparing COVID-positive and COVID-negative people to assess the impact of SARS-CoV-2 on the population. \u201cMost other studies on long COVID do not have such a control group\u201d, said Dr. Joann Elmore, the paper\u2019s co-senior author and a professor of medicine in the division of general internal medicine and health services research at the David Geffen School of Medicine at UCLA.\n\n\u201cResearchers and doctors now have a better understanding of well-being outcomes related to COVID-19 as a result of this study,\u201d said Elmore, who is also the principal investigator at the UCLA site. \u201cThe findings highlight the potential widespread impact of the pandemic on our overall health, including the lesser-tracked emotional, social, and mental aspects, alongside the highly recognized physical effects.\u201d\n\nThe Centers for Disease Control and Prevention and the National Center for Immunization and Respiratory Diseases (75D30120C08008) funded this research.\n\nIn addition to UCLA investigators, Lauren Wisk (first author) and Dr. Joann Elmore (co-senior author), additional study authors on this paper are co-senior author Dr. Graham Nichol, Dr. Kelli O\u2019Laughlin, Dr. Nicole Gentile, and Jill Anderson of the University of Washington; Dr. Michael Gottlieb, Katherine Koo, and Dr. Robert Weinstein of Rush University; Dr. Erica Spatz, Huihui Yu, Zhenqiu Lin, and Dr. Arjun Venkatesh of Yale University; Dr. Ralph Wang and Dr. Juan Carlos Montoy of UC San Francisco; Dr. Benjamin Slovis and Dr. Anna Marie Chang of Thomas Jefferson University; Sharon Saydah, Ian Plumb, and Jin-Mann Lin, of the Centers for Disease Control and Prevention; Dr. Samuel McDonald and Dr. Ahamed Idris of the University of Texas Southwestern; Dr. Ryan Huebinger and Mandy Hill of the University of Texas Houston; and Dr. Bala Hota of Tendo Systems.",
+   "abstract": "Long-term sequelae after symptomatic SARS-CoV-2 infection may impact well-being, yet existing data primarily focus on discrete symptoms and/or health care use. To compare patient-reported outcomes of physical, mental, and social well-being among adults with symptomatic illness who received a positive vs negative test result for SARS-CoV-2 infection. This cohort study was a planned interim analysis of an ongoing multicenter prospective longitudinal registry study (the Innovative Support for Patients With SARS-CoV-2 Infections Registry [INSPIRE]). Participants were enrolled from December 11, 2020, to September 10, 2021, and comprised adults (aged \u226518 years) with acute symptoms suggestive of SARS-CoV-2 infection at the time of receipt of a SARS-CoV-2 test approved by the US Food and Drug Administration. The analysis included the first 1000 participants who completed baseline and 3-month follow-up surveys consisting of questions from the 29-item Patient-Reported Outcomes Measurement Information System (PROMIS-29; 7 subscales, including physical function, anxiety, depression, fatigue, social participation, sleep disturbance, and pain interference) and the PROMIS Short Form\u2013Cognitive Function 8a scale, for which population-normed T scores were reported. SARS-CoV-2 status (positive or negative test result) at enrollment. Mean PROMIS scores for participants with positive COVID-19 tests vs negative COVID-19 tests were compared descriptively and using multivariable regression analysis. Among 1000 participants, 722 (72.2%) received a positive COVID-19 result and 278 (27.8%) received a negative result; 406 of 998 participants (40.7%) were aged 18 to 34 years, 644 of 972 (66.3%) were female, 833 of 984 (84.7%) were non-Hispanic, and 685 of 974 (70.3%) were White. A total of 282 of 712 participants (39.6%) in the COVID-19\u2013positive group and 147 of 275 participants (53.5%) in the COVID-19\u2013negative group reported persistently poor physical, mental, or social well-being at 3-month follow-up. After adjustment, improvements in well-being were statistically and clinically greater for participants in the COVID-19\u2013positive group vs the COVID-19\u2013negative group only for social participation (\u03b2 = 3.32; 95% CI, 1.84-4.80; P < .001); changes in other well-being domains were not clinically different between groups. Improvements in well-being in the COVID-19\u2013positive group were concentrated among participants aged 18 to 34 years (eg, social participation: \u03b2 = 3.90; 95% CI, 1.75-6.05; P < .001) and those who presented for COVID-19 testing in an ambulatory setting (eg, social participation: \u03b2 = 4.16; 95% CI, 2.12-6.20; P < .001). In this study, participants in both the COVID-19\u2013positive and COVID-19\u2013negative groups reported persistently poor physical, mental, or social well-being at 3-month follow-up. Although some individuals had clinically meaningful improvements over time, many reported moderate to severe impairments in well-being 3 months later. These results highlight the importance of including a control group of participants with negative COVID-19 results for comparison when examining the sequelae of COVID-19."
+  },
+  {
+   "euid": "975481",
+   "doi": "10.1126/sciadv.abb5735",
+   "release_date": "2021-03-03",
+   "institution": "Korea Advanced Institute of Science and Technology",
+   "paper_title": "Cerebellar 5HT-2A receptor mediates stress-induced onset of dystonia",
+   "year": "2021",
+   "press_text": "KAIST\u2019s neuroscientist and professor, Dr. Daesoo Kim attended the \u201cConference for Musicians with Dystonia\u201d supported by the World Health Organization (WHO) and the Carnegie Hall concert of legendary pianist Jo\u00e3o Carlos Martins, who is also a dystonia patient, to announce his team\u2019s recent advancements toward finding a cure for dystonia.\n\nOn November 19, 2022, a \u201cmiracle concert\u201d was held in Carnegie Hall. Jo\u00e3o Carlos Martins was a renowned world-class pianist in the 70s and 80s, but he had to put an end to his musical career due to focal dystonia in his fingers. But in 2020, he began using a bionic glove developed by industrial designer Ubirat\u00e3 Bizarro Costa and after years of hard work he was back in Carnegie Hall as an 82-year-old man.\n\nDuring the concert, he conducted the NOVUS NY orchestra in a performance of Bach, and later even played the piano himself. In particular, between his performances, he gave shout-outs to scientists studying dystonia including KAIST Professor Daesoo Kim, asking them to continue working towards curing rare diseases for musicians.\n\nMusician\u2019s dystonia affects 1-3% of musicians around the world and musicians make up approximately 5% of the total number of dystonia patients. Musicians who are no longer able to practice music due to the disease often experience stress and depression, which may even lead to suicide in extreme cases. Musicians are known to be particularly prone to such diseases due to excessive practice regimens, perfectionism, and even genetics. Currently, botulinum toxin (Botox) is used to suppress abnormal muscles, but muscle function suppression ultimately means that the musician is no longer able to play the instrument. Jo\u00e3o Carlos Martins himself underwent several Botox procedures and three brain surgeries, but saw no therapeutic results. This is why a new treatment was necessary.\n\nProfessor Daesoo Kim\u2019s research team at KAIST took note of the fact that abnormal muscle tension is caused by excessive stress, and developed NT-1, a treatment that blocks the development of the symptoms of dystonia from the brain, allowing patients to use their muscles as they normally would. The research team published their findings in Science Advances in 2021, and Jo\u00e3o Carlos Martins invited Professor Daesoo Kim to the UN conference and his concert after reading this paper.\n\nDuring the UN conference held the day prior to the Carnegie Hall concert, Dr. D\u00e9vora Kestel, Director of the Mental Health and Substance Use at WHO, said, \u201cAlthough dystonia is not as well-known, it is a common disease around the world, and needs our society\u2019s attention and the devotion of many researchers.\u201d Professor Daesoo Kim said, \u201cNT-1 is a drug that blocks the cause of dystonia in the brain, and will allow musicians to continue practicing music. We aim to attain clinical approval in Korea by 2024.\u201d\n\nNT-1 is currently under development by NeuroTobe, a faculty-led start-up company at KAIST, headed by Professor Daesoo Kim as the CEO. The synthesis of the drug for clinical testing has been successfully completed, and it has shown excellent efficacy and safety through various rounds of animal testing. Unlike Botox, which takes a few days to show its therapeutic effects after receiving the procedure from a hospital, NT-1 shows its therapeutic effects within an hour after taking it. As a so-called \u201cedible Botox\u201d, it is expected to help treat various muscular diseases and ailments.",
+   "abstract": "Stress is a key risk factor for dystonia, a debilitating motor disorder characterized by cocontractions of muscles leading to abnormal body posture. While the serotonin (5HT) system is known to control emotional responses to stress, its role in dystonia remains unclear. Here, we reveal that 5HT neurons in the dorsal raphe nuclei (DRN) send projections to the fastigial deep cerebellar nuclei (fDCN) and that photostimulation of 5HT-fDCN induces dystonia in wild-type mice. Moreover, we report that photoinhibition of 5HT-fDCN reduces dystonia in a1Atot/tot mice, a genetic model of stress-induced dystonia, and administration of a 5HT-2A receptor inverse agonist (MDL100907; 0.1 to 1 mg/kg) or shRNA-mediated knockdown of the ht2ar gene in fDCN can notably reduce the onset of dystonia in a1Atot/tot mice. These results support the serotonin theory of dystonia and suggest strategies for alleviating symptoms in human patients by blocking 5HT-2A receptors."
+  },
+  {
+   "euid": "549289",
+   "doi": "10.1038/s41380-018-0106-5",
+   "release_date": "2018-06-19",
+   "institution": "University of Alberta",
+   "paper_title": "Treatment response prediction and individualized identification of first-episode drug-na\u00efve schizophrenia using brain functional connectivity",
+   "year": "2018",
+   "press_text": "Could the diagnosis and treatment of mental health disorders one day be aided through the help of machine learning? New research from the University of Alberta is bringing us closer to that future through a study published in Molecular Psychiatry.\n\nThe research was led by Bo Cao at the U of A's Department of Psychiatry, with the collaboration of Xiang Yang Zhang at the University of Texas Health Science Center at Houston. They used a machine-learning algorithm to examine functional magnetic resonance imaging (MRI) images of both newly diagnosed, previously untreated schizophrenia patients and healthy subjects. By measuring the connections of a brain region called the superior temporal cortex to other regions of the brain, the algorithm successfully identified patients with schizophrenia at 78 per cent accuracy. It also predicted with 82 per cent accuracy whether or not a patient would respond positively to a specific antipsychotic treatment named risperidone.\n\n\"This is the first step, but ultimately we hope to find reliable biomarkers that can predict schizophrenia before the symptoms show up,\" said Cao, an assistant professor of psychiatry at the U of A. \"We also want to use machine learning to optimize a patient's treatment plan. It wouldn't replace the doctor. In the future, with the help of machine learning, if the doctor can select the best medicine or procedure for a specific patient at the first visit, it would be a good step forward.\"\n\nApproximately one in 100 people will be affected by schizophrenia at some point in their lives, a severe and disabling psychiatric disorder that comes with delusions, hallucinations and cognitive impairments. Most patients with schizophrenia develop the symptoms early in life and will struggle with them for decades.\n\nAccording to Cao, early diagnosis of schizophrenia and many mental disorders is an ongoing challenge. Coming up with the personalized treatment strategy at the first visit with a patient is also a challenge for clinicians. Current treatment of schizophrenia is still often determined by a trial-and-error style. If a drug is not working properly, the patient may suffer prolonged symptoms and side effects, and miss the best time window to get the disease controlled and treated.\n\nCao hopes to expand the work to include other mental illness such as major depressive and bipolar disorders. While the initial results of schizophrenia diagnosis and treatment are encouraging, Cao says that further validations on large samples will be necessary and more refinement is needed to increase accuracy before the work can be translated into a useful tool in a clinical environment.\n\n\"It will be a joint effort of the patients, psychiatrists, neuroscientists, computer scientists and researchers in other disciplines to build better tools for precise mental health,\" said Cao. \"We have a Computational Psychiatry group at U of A with a team of excellent clinicians and scientists to work collaboratively on this challenging problem.\"",
+   "abstract": "Identifying biomarkers in schizophrenia during the first episode without the confounding effects of treatment has been challenging. Leveraging these biomarkers to establish diagnosis and make individualized predictions of future treatment responses to antipsychotics would be of great value, but there has been limited progress. In this study, by using machine learning algorithms and the functional connections of the superior temporal cortex, we successfully identified the first-episode drug-naive (FEDN) schizophrenia patients (accuracy 78.6%) and predict their responses to antipsychotic treatment (accuracy 82.5%) at an individual level. The functional connections (FC) were derived using the mutual information and the correlations, between the blood-oxygen-level dependent signals of the superior temporal cortex and other cortical regions acquired with the resting-state functional magnetic resonance imaging. We also found that the mutual information and correlation FC was informative in identifying individual FEDN schizophrenia and prediction of treatment response, respectively. The methods and findings in this paper could provide a critical step toward individualized identification and treatment response prediction in first-episode drug-naive schizophrenia, which could complement other biomarkers in the development of precision medicine approaches for this severe mental disorder."
+  },
+  {
+   "euid": "922743",
+   "doi": "10.1038/s42003-020-01622-9",
+   "release_date": "2021-01-19",
+   "institution": "UK Dementia Research Institute",
+   "paper_title": "Organisational and neuromodulatory underpinnings of structural-functional connectivity decoupling in patients with Parkinson\u2019s disease",
+   "year": "2021",
+   "press_text": "Simple vision tests can predict which people with Parkinson's disease will develop cognitive impairment and possible dementia 18 months later, according to a new study by UCL researchers.\n\nThe study, published in Movement Disorders, adds to evidence that vision changes precede the cognitive decline that occurs in many, but not all, people with Parkinson's.\n\nIn another new study published today in Communications Biology, the same research team found that structural and functional connections of brain regions become decoupled throughout the entire brain in people with Parkinson's disease, particularly among people with vision problems.\n\nThe two studies together show how losses and changes to the brain's wiring underlie the cognitive impairment experienced by many people with Parkinson's disease.\n\nLead author Dr Angeliki Zarkali (Dementia Research Centre, UCL Queen Square Institute of Neurology) said: \"We have found that people with Parkinson's disease who have visual problems are more likely to get dementia, and that appears to be explained by underlying changes to their brain wiring.\n\n\"Vision tests might provide us with a window of opportunity to predict Parkinson's dementia before it begins, which may help us find ways to stop the cognitive decline before it's too late.\"\n\nFor the Movement Disorders paper, published earlier this month, the researchers studied 77 people with Parkinson's disease and found that simple vision tests predicted who would go on to get dementia after a year and a half.\n\nDementia is a common, debilitating aspect of Parkinson's disease, estimated to affect roughly 50% of people within 10 years of a Parkinson's diagnosis.\n\nThese longitudinal findings add weight to previous studies that were done at one time point, which had suggested that performance in vision tests, involving commonly used eye charts and skewed images of cats and dogs, was linked to the risk of cognitive decline.\n\nThe new study also found that those who went on to develop Parkinson's dementia had losses in the wiring of the brain, including in areas relating to vision and memory. The researchers used recently developed methods to analyse finely detailed MRI scans, enabling them to pick up the damage to the brain's white matter.\n\nThe researchers identified white matter damage to some of the long-distance wiring connecting the front and back of the brain, which helps the brain to function as a cohesive whole network.\n\nThe Communications Biology study involved 88 people with Parkinson's disease (33 of whom had visual dysfunction and were thus judged to have a high risk of dementia) and 30 healthy adults as a control group, whose brains were imaged using MRI scans.\n\nIn the healthy brain, there is a correlation between how strong the structural (physical) connections between two regions are, and how much those two regions are connected functionally. That coupling is not uniform across the brain, as there is some degree of decoupling in the healthy brain, particularly in areas involved in higher-order processing, which might provide the flexibility to enable abstract reasoning. Too much decoupling appears to be linked to poor outcomes.\n\nThe researchers found that people with Parkinson's disease exhibited a higher degree of decoupling across the whole brain. Areas at the back of the brain, and less specialised areas, had the most decoupling in Parkinson's patients.\n\nParkinson's patients with visual dysfunction had more decoupling in some, but not all brain regions, particularly in memory-related regions in the temporal lobe.\n\nThe research team also found changes to the levels of some neurotransmitters (chemical messengers) in people at risk of cognitive decline, suggesting that receptors for those transmitters may be potential targets for new drug treatments for Parkinson's dementia. Notably, while dopamine is known to be implicated in Parkinson's, the researchers found that other neurotransmitters - acetylcholine, serotonin and noradrenaline - were particularly affected in people at risk of cognitive decline.\n\nDr Angeliki said: \"The two papers together help us to understand what's going on in the brains of people with Parkinson's who experience cognitive decline, as it appears to be driven by a breakdown in the wiring that connects different brain regions.\"\n\nDr Rimona Weil (UCL Queen Square Institute of Neurology), senior author of both papers, said: \"Our findings could be valuable for clinical trials, by showing that vision tests can help us identify who we should be targeting for trials of new drugs that might be able to slow Parkinson's. And ultimately if effective treatments are found, then these simple tests may help us identify who will benefit from which treatments.\"",
+   "abstract": "Parkinson\u2019s dementia is characterised by changes in perception and thought, and preceded by visual dysfunction, making this a useful surrogate for dementia risk. Structural and functional connectivity changes are seen in humans with Parkinson\u2019s disease, but the organisational principles are not known. We used resting-state fMRI and diffusion-weighted imaging to examine changes in structural-functional connectivity coupling in patients with Parkinson\u2019s disease, and those at risk of dementia. We identified two organisational gradients to structural-functional connectivity decoupling: anterior-to-posterior and unimodal-to-transmodal, with stronger structural-functional connectivity coupling in anterior, unimodal areas and weakened towards posterior, transmodal regions. Next, we related spatial patterns of decoupling to expression of neurotransmitter receptors. We found that dopaminergic and serotonergic transmission relates to decoupling in Parkinson\u2019s overall, but instead, serotonergic, cholinergic and noradrenergic transmission relates to decoupling in patients with visual dysfunction. Our findings provide a framework to explain the specific disorders of consciousness in Parkinson\u2019s dementia, and the neurotransmitter systems that underlie these."
+  },
+  {
+   "euid": "1071191",
+   "doi": "10.1186/s42234-024-00163-4",
+   "release_date": "2025-01-20",
+   "institution": "Atkins (United States)",
+   "paper_title": "Next generation bioelectronic medicine: making the case for non-invasive closed-loop autonomic neuromodulation",
+   "year": "2025",
+   "press_text": "From the ancient Egyptians\u2019 use of electric fish to treat headaches to the invention of pacemakers to regulate heart rhythms in the 1950s, the field of bioelectronic medicine \u2014 which makes use of electrical signals instead of drugs to diagnose and treat disease \u2014 has advanced and is started to come into its own. Where is the field now? And what are the most promising opportunities for life-changing new therapies and diagnostics?\n\nNew research led by Imanuel Lerman, head of the Lerman Lab of the UC San Diego Qualcomm Institute and UC San Diego School of Medicine Department of Anesthesiology, as well as the VA Center of Excellence for Stress and Mental Health, provides some answers.\n\n\u201cThis paper is intended to be a roadmap to the future of the biomedicine field,\u201d Lerman said. \u201cWe\u2019re putting a flagpole in the ground and saying, \u2018This is what we\u2019re planning to do, and this is the story behind it.\u2019 That\u2019s why there are 180 references. We want to make sure that everybody has the resources they may need to be able to understand and read deeper if they want to.\u201d\n\nThe research, published today in the peer-reviewed journal Bioelectronic Medicine, was commissioned by Convergent Research, a nonprofit that addresses the need for focused, high-impact, multi-entity projects that might otherwise fall through the cracks of current funding mechanisms.\n\nEven beyond increasingly sophisticated pacemakers, bioelectronic medicine already has earned a place in modern medicine. Implantable devices have been approved by the US Food and Drug Administration for movement disorders such as Parkinson\u2019s disease (via deep brain stimulation); back pain and injury-related motor dysfunction (via spinal cord stimulation); and instances of epilepsy, depression, stroke and migraines (via stimulation of the vagus nerve, which helps control digestion, heart rate, mood and the body's inflammation response).\n\nMore recent developments have included noninvasive techniques, in which the nervous system can be stimulated by devices from outside of the body. Transcranial magnetic stimulation, for one, was approved for depression in 2008. Since then, its indications have expanded to include migraine-related pain, obsessive-compulsive disorder, smoking cessation and anxious depression.\n\nLerman and colleagues see much promise ahead.\n\nThe new paper highlights the advent of noninvasive bioelectronic techniques. Not only does this approach avoid surgery-related risks, but it also offers some distinct advantages over the pharmaceutical treatments we take for granted.\n\n\u201cNon-invasive neuromodulation is an emerging field where we believe there\u2019s a big opportunity,\u201d said Lerman, who is also a provider with UC San Diego Health. \u201cThe potential for scale is there, since a device doesn\u2019t have to be refrigerated. It\u2019s not a drug. All you need is electricity to run the device or a battery. And it can use the body\u2019s own system to tamp down inflammation.\u201d\n\nIn addition, pairing bioelectronic medical devices with sensors can create self-regulating \u201cclosed loop\u201d systems that can adjust according to the needs of the individual. No longer tied to a standard dose of a drug, bioelectronic devices could truly provide individualized medicine continuously adjusting doses based on feedback from a patient\u2019s biomarkers.\n\nWhile much work is still required to create such closed-loop systems, Lerman and colleagues see them as a potentially transformative approach to medical treatments.\n\nEven beyond this framework, bioelectronic medicine may introduce revolutionary new capabilities.\n\nOne tantalizing possibility is using bioelectronic medicine as a diagnostic tool. Previous research has suggested that the body produces a unique response to each infectious agent over time. Thus, these \u201ctime-series\u201d patterns can accurately predict the disease-causing agent and could be used to guide effective treatment.\n\n\u201cThe goal is to build a pathogen library,\u201d Lerman said, \u201cwhere we would be able to identify the signature of each pathogen and then try to intervene with the correct amount of neuromodulation to impede the inflammation associated with that infection and to make that infection less severe.\u201d\n\nDisease signatures have been shown in waveform data (EEG, respirogram, temperature), but Lerman and colleagues suggest that monitoring the activity of the vagus and other nerves in the autonomic (involuntary) nervous system could provide key information for this effort.\n\nAnother area where bioelectronic medicine could have an oversized impact is mental health. Recent research has highlighted inflammation and the immune system as key players in a host of mental health conditions.\n\n\u201cMental health disorders \u2014 including post-traumatic stress disorder, major depression disorder and general anxiety disorder \u2014 are all at the core very much related to the \u2018neuro-immune axis\u2019 and regulation of inflammation,\u201d Lerman said. \u201cFurther pathological processes within the vagus nerve are known to occur with certain neuroinflammatory disorders such as long COVID and certain types of Parkinson\u2019s disease.\u201d Many different viruses and/or pathogen constituents can transmit from the gut via the vagus nerve to the brain, or, because of the inflammation in the gut, result in peripheral inflammation that also causes problems in the brain.\n\nLerman suggests bioelectronic medicine could assess brain inflammation to measure the severity of mental health disorders and be tapped to treat them with the precise dosage needed. Autonomic neurography or ANG is poised to be especially useful in clinical trials; it will objectively stratify mental health severity providing clinical trials with a precision medicine measure that can guide specific treatments.\n\nProjects supported by U.S. Defense Advanced Research Projects Agency, National Institutes of Health, Biological Advanced Research & Development Authority, as well as the Office of Science and Technology Policy and other sources of funding and advocacy have brought bioelectronic medicine to this point, Lerman acknowledges.\n\n\u201cThere is still a lot of work ahead of us,\u201d he said, \u201cbut these next-generation systems have much potential for new avenues of individualized and adaptive treatment.\u201d\n\nThe paper, \u201cNext Generation Bioelectronic Medicine: Making the Case for Non-Invasive Closed Loop Autonomic Neuromodulation,\u201d is authored by Lerman, Yifeng Bu and of InflammaSense; Harold Silverman of Wolf Greenfield Biotechnology Practice Group; Anuj Bhardwaj of SecondWave Systems Inc.; Alex J. Mann of hVIVO Limited; Alik Widge of the University of Minnesota; Joseph Palin of Convergent Research Inc.; Christopher Puleo of Rensselaer Polytechnic Institute; and Hubert Lim of SecondWave Systems Inc. and the University of Minnesota. It is available at https://bioelecmed.biomedcentral.com/articles/10.1186/s42234-024-00163-4.",
+   "abstract": "The field of bioelectronic medicine has advanced rapidly from rudimentary electrical therapies to cutting-edge closed-loop systems that integrate real-time physiological monitoring with adaptive neuromodulation. Early innovations, such as cardiac pacemakers and deep brain stimulation, paved the way for these sophisticated technologies. This review traces the historical and technological progression of bioelectronic medicine, culminating in the emerging potential of closed-loop devices for multiple disorders of the brain and body. We emphasize both invasive techniques, such as implantable devices for brain, spinal cord and autonomic regulation, while we introduce new prospects for non-invasive neuromodulation, including focused ultrasound and newly developed autonomic neurography enabling precise detection and titration of inflammatory immune responses. The case for closed-loop non-invasive autonomic neuromodulation (incorporating autonomic neurography and splenic focused ultrasound stimulation) is presented through its applications in conditions such as sepsis and chronic inflammation, illustrating its capacity to revolutionize personalized healthcare. Today, invasive or non-invasive closed-loop systems have yet to be developed that dynamically modulate autonomic nervous system function by responding to real-time physiological and molecular signals; it represents a transformative approach to therapeutic interventions and major opportunity by which the bioelectronic field may advance. Knowledge gaps remain and likely contribute to the lack of available closed loop autonomic neuromodulation systems, namely, (1) significant exogenous and endogenous noise that must be filtered out, (2) potential drift in the signal due to temporal change in disease severity and/or therapy induced neuroplasticity, and (3) confounding effects of exogenous therapies (e.g., concurrent medications that dysregulate autonomic nervous system functions). Leveraging continuous feedback and real-time adjustments may overcome many of these barriers, and these next generation systems have the potential to stand at the forefront of precision medicine, offering new avenues for individualized and adaptive treatment."
+  },
+  {
+   "euid": "1007488",
+   "doi": "10.1098/rspb.2023.1514",
+   "release_date": "2023-10-11",
+   "institution": "Trinity College Dublin",
+   "paper_title": "No link between handedness and spatial navigation: evidence from over 400 000 participants in 41 countries",
+   "year": "2023",
+   "press_text": "It\u2019s been debated for decades, but now researchers at the University of York and University College London have suggested that left-handedness is not linked to better spatial skills.\n\nBy asking participants to download and play a video game that captured user information and tracked navigational challenges, researchers were able to measure demographic data \u2013 including hand preference - and activity from more than 420,000 international participants, across 41 different countries. They found that left handers were neither better nor worse than right handers at the tasks, clarifying a long-running debate about the links between handedness and spatial skills.\n\nThe brain has two hemispheres, controlling the opposite sides of the body; so in right handers, the left hemisphere controls the dominant right hand, whereas the situation is reversed in left-handers. Many cognitive abilities are also dominated by one of the two brain hemispheres, while right and left handers also show different patterns of lateralisation \u2013 the specialisation of a particular area. As a result, many debates about cognitive differences related to handedness are also debates about the effects of brain lateralisation on cognitive abilities.\n\nSpatial cognition, the ability of humans to perceive and navigate our physical environment, is a fundamental set of brain-based skills. It is also not clearly dominated by either hemisphere, leaving scientists unclear as to whether it has any link to handedness.\n\nSome, inconclusive, research has suggested that left-handers might be better at navigating virtual and real games and left-handed athletes are known to be over-represented in the in professional sports requiring rapid and accurate responses.\n\nHowever, it\u2019s been a tricky issue to research, partly because handedness prevalence changes from culture to culture, and partly because testing for handedness effects requires a large number of participants. Using the video game Sea Hero Quest, the researchers were able to overcome both challenges.\n\nDr Pablo Fernandez-Velasco, a researcher at the Department of Philosophy at the University of York, who co-led the study, said: \u201cRecruiting participants in our study through a video game is a new approach, which allowed us to standardise a test across a very large sample. We found no reliable evidence for any difference in spatial ability between left and right handers, across all countries. Moreover, that large data sample allowed us to confirm that factors like age, gender and education don\u2019t play a part in the relationship between hand preference and spatial ability.\u201d\n\nThe users in the study downloaded and played Sea Hero Quest, a free app that measures spatial navigational ability and was originally designed to contribute to research on dementia. It asks participants to view a map featuring both their current position and their goal locations, and they are then asked to navigate a boat as quickly as possible towards goal locations in a specified order. Only participants reaching level 11 of the game were included.\n\nInformed in-app consent was obtained from all participants. Left handers in the sample made up an average of 9.94% of the participants, with more males using their left hand compared with women, similar to what had previously been found in the general population.\n\nDr Fernandez-Velasco adds: \u201cWe\u2019re still finding out so much about cognition, and although we\u2019ve shown that large-scale spatial skills aren\u2019t affected by left and right handedness, perhaps further research will find some differences based on handedness when it comes to navigation styles, or to preferences for different types of environments\u201d",
+   "abstract": "There is an active debate concerning the association of handedness and spatial ability. Past studies used small sample sizes. Determining the effect of handedness on spatial ability requires a large, cross-cultural sample of participants and a navigation task with real-world validity. Here, we overcome these challenges via the mobile app Sea Hero Quest. We analysed the navigation performance from 422 772 participants from 41 countries and found no reliable evidence for any difference in spatial ability between left- and right-handers across all countries. A small but growing gap in performance appears for participants over 64 years old, with left-handers outperforming right-handers. Further analysis, however, suggests that this gap is most likely due to selection bias. Overall, our study clarifies the factors associated with spatial ability and shows that left-handedness is not associated with either a benefit or a deficit in spatial ability."
+  },
+  {
+   "euid": "521344",
+   "doi": "10.1016/j.chb.2021.106782",
+   "release_date": "2021-03-18",
+   "institution": "University of Limerick",
+   "paper_title": "The effect of expertise, training and neurostimulation on sensory-motor skill in esports",
+   "year": "2021",
+   "press_text": "Limerick, Ireland, 26 March 2020: Researchers at Lero, the Science Foundation Ireland Research Centre for Software and University of Limerick (UL), have found video gamers can significantly improve their esport skills by training for just 10 minutes a day.\n\nThe research team at Lero's Esports Science Research Lab (ESRL) at UL also found novice gamers benefited most when they wore a custom headset delivering transcranial Direct Current Stimulation (tDCS) for 20 minutes before training sessions.\n\nDr Mark Campbell, director of Lero's Esports Science Research Lab (ESRL) and senior lecturer in sports psychology at UL, said their work showed that neurostimulation could accelerate motor performance improvements specifically in novice esports participants and that this effect was confined to more complex sensory-motor actions.\n\n\"One of the original and most prominent esports over the past 20 years has been the first-person shooter (FPS) game, Counter-Strike: Global Offensive (CS:GO). We asked participants to shoot and eliminate enemy targets as quickly and accurately as possible during their training sessions in the study,\" added researcher Dr Adam Toth.\n\nParticipants wore a custom headset (HALO Neuroscience\u2122) designed to deliver transcranial Direct Current Stimulation (tDCS). However, some received no stimulation, others just a 'sham' treatment, while the remainder received a 20-minute exposure.\n\n\"Our study found that novice gamers who received tDCS over their motor cortex before training improved their performance on the specific task over five days, significantly more than novices who trained following no such stimulus,\" explained Dr Campbell.\n\nCuriously, according to Dr Toth, when they examined the effect of tDCS on training compared to non-stimulated groups, they observed a significant effect of tDCS on training for left and right targets, but not centre targets.\n\n\"The fact that tDCS exerted an influence on training performance specifically for targets requiring a larger controlled movement (left and right targets) corroborates the assertion that tDCS may be better able to accelerate performance improvements for complex motor movements rather than simple reactions,\" Dr Toth added.\n\nThe Lero team, whose work has just been published in Computers in Human Behavior, a scholarly journal dedicated to examining the use of computers from a psychological perspective, believes their work could lead to benefits outside the world of esports.\n\nDr Campbell said that in light of the team's findings, tDCS may be especially beneficial during the initial stages of task learning.\n\n\"Stroke patients, for example, could benefit from tDCS at the start of their rehabilitation process when re-learning complex movements that were once automatic\", concluded Dr Campbell.\n\nProfessor Brian Fitzgerald, Director of Lero, stated: \"Connected health and human performance is an area of enormous growth and software has a key role to play within that. At Lero, our research in this sector extends from using artificial intelligence to improve cancer detection to the delivery of software as a medical device. It is an area in which we are continually expanding our capabilities and our industry partnerships\".",
+   "abstract": "Recently, increased attention has been directed to the brain to better understand how motor skill expertise develops. One promising technique purported to accelerate motor skill improvement is transcranial direct current stimulation (tDCS). While simple fine motor tasks involving the hands and fingers are most frequently used to investigate the role of tDCS on motor skill learning, less work has examined the role of tDCS on complex sensori-motor tasks applicable to occupational, sport, and daily living activities. Esports require a high degree of sensori-motor control and have become one of the most popular forms of digital entertainment worldwide. Currently, no research has quantified the development of motor skill expertise in esports or whether tDCS can enhance skill improvement. The current study aimed to first differentiate the sensorimotor performance of a key gameplay skill among esports players of different skill levels. Secondly, we quantified the training effect on performance. Finally, we investigated the effect of tDCS on performance improvements. We hypothesized that esport players would perform superiorly compared to novice gamers, that all groups would be able to improve their performance through training, and that tDCS would enhance training induced performance improvements. We found that performance on a single fundamental esport skill can differentiate expertise among novice and skilled players, that training can significantly improve performance among all expertise levels and that tDCS preferentially accelerates the performance improvements of novice players. The implications of this work, specifically regarding the temporal application of tDCS during complex motor skill learning and rehabilitation, are discussed."
+  },
+  {
+   "euid": "975512",
+   "doi": "10.1152/jn.00459.2022",
+   "release_date": "2022-12-28",
+   "institution": "University of Iowa",
+   "paper_title": "Electrocorticography reveals the dynamics of famous voice responses in human fusiform gyrus",
+   "year": "2022",
+   "press_text": "PITTSBURGH, January 3, 2023 \u2014 To recognize a famous voice, human brains use the same center that lights up when the speaker\u2019s face is presented, finds a clever neuroscience study where participants were asked to identify U.S. presidents.\n\nThe new study, published last week in the Journal of Neurophysiology, suggests that voice and face recognition are linked even more intimately than previously thought. It offers an intriguing possibility that visual and auditory information relevant to identifying someone feeds into a common brain center, allowing for more robust, well-rounded recognition by integrating separate modes of sensation.\n\n\u201cFrom behavioral research, we know that people can identify a familiar voice faster and more accurately when they can associate it with the speaker\u2019s face, but we never had a good explanation of why that happens,\u201d said senior author Taylor Abel, M.D., associate professor of neurological surgery at the University of Pittsburgh School of Medicine. \u201cIn the visual cortex, specifically in the part that typically processes faces, we also see electrical activity in response to famous people\u2019s voices, highlighting how deeply the two systems are interlinked.\u201d\n\nEven though the interplay between the auditory and the visual brain processing systems has been widely acknowledged and investigated by various teams of neuroscientists all over the world, those systems were traditionally thought to be structurally and spatially distinct.\n\nUntil recently, few studies attempted to directly measure activity from the brain center \u2014 the primary role of which is to consolidate and process visual information \u2014 to determine whether this center is also engaged when participants are exposed to famous voice stimuli.\n\nResearchers at Pitt had a unique opportunity to study that interaction in patients with epilepsy who, as part of their medical care, were temporarily implanted with electrodes measuring brain activity to determine the source of their seizures.\n\nFive adult patients consented to participate in the study, where Abel and his team showed participants photographs of three U.S. presidents \u2014 Bill Clinton, George W. Bush and Barack Obama \u2014 or played short recordings of their voices, and asked participants to identify them.\n\nRecordings of the electrical activity from the region of the brain responsible for processing visual cues \u2014 called the fusiform gyri, or FG \u2014 showed that the same region became active when participants heard familiar voices, though that response was lower in magnitude and slightly delayed.\n\n\u201cThis is important because it shows that auditory and visual areas interact very early when we identify people, and that they don\u2019t work in isolation,\u201d said Abel. \u201cIn addition to enriching our understanding of the basic functioning of the brain, our study explains the mechanisms behind disorders where voice or face recognition is compromised, such as in some dementias or related disorders.\u201d\n\nAriane Rhone, Ph.D., of the University of Iowa, and Kyle Rupp, Ph.D., of Pitt, are co-first authors. Additional authors of the study are Dan Tranel, Ph.D., and Matthew Howard, III, Ph.D., both of the University of Iowa; and Jasmine Hect, Ph.D., and Emily Harford, Ph.D., both of Pitt.",
+   "abstract": "Voice and face processing occur through convergent neural systems that facilitate speaker recognition. Neuroimaging studies suggest that familiar voice processing engages early visual cortex, including the bilateral fusiform gyrus (FG) on the basal temporal lobe. However, what role the FG plays in voice processing and whether it is driven by bottom-up or top-down mechanisms is unresolved. In this study we directly examined neural responses to famous voices and faces in human FG with direct cortical surface recordings (electrocorticography) in epilepsy surgery patients. We tested the hypothesis that neural populations in human FG respond to famous voices and investigated the temporal properties of voice responses in FG. Recordings were acquired from five adult participants during a person identification task using visual and auditory stimuli from famous speakers (U.S. Presidents Barack Obama, George W. Bush, and Bill Clinton). Patients were presented with images of presidents or clips of their voices and asked to identify the portrait/speaker. Our results demonstrate that a subset of face-responsive sites in and near FG also exhibit voice responses that are both lower in magnitude and delayed (300\u2013600 ms) compared with visual responses. The dynamics of voice processing revealed by direct cortical recordings suggests a top-down feedback-mediated response to famous voices in FG that may facilitate speaker identification. NEW & NOTEWORTHY Interactions between auditory and visual cortices play an important role in person identification, but the dynamics of these interactions remain poorly understood. We performed direct brain recordings of fusiform face cortex in human epilepsy patients performing a famous voice naming task, revealing the dynamics of famous voice processing in human fusiform face cortex. The findings support a model of top-down interactions from auditory to visual cortex to facilitate famous voice recognition."
+  },
+  {
+   "euid": "930082",
+   "doi": "10.1016/j.neuron.2021.09.003",
+   "release_date": "2021-10-05",
+   "institution": "University College London",
+   "paper_title": "Flexible inhibitory control of visually evoked defensive behavior by the ventral lateral geniculate nucleus",
+   "year": "2021",
+   "press_text": "London, UK \u2013 5 October 2021 \u2013 Researchers at the Sainsbury Wellcome Centre have discovered a brain mechanism that enables mice to override their instincts based on previous experience.\n\nThe study, published today in Neuron, identifies a new brain circuit in the ventral lateral geniculate nucleus (vLGN), an inhibitory structure in the brain. The neuroscientists found that when activity in this brain region was suppressed, animals were more likely to seek safety and escape from perceived danger, whereas activation of vLGN neurons completely abolished escape responses to imminent threats.\n\nWhile it is normal to experience fear or anxiety in certain situations, we can adjust our fear responses depending on our knowledge or circumstances. For example, being woken up by loud blasts and bright lights nearby might evoke a fear reaction. But if you have experienced fireworks before, your knowledge will likely prevent such reactions and allow you to watch without fear. On the other hand, if you happen to be in a war zone, your fear reaction might be strongly increased.\n\nWhile many brain regions have previously been shown to be involved in processing perceived danger and mediating fear reactions, the mechanisms of how these reactions are controlled are still unclear. Such control is crucial since its impairment can lead to anxiety disorders such as phobias or post-traumatic stress disorders (PTSD), in which the circuits in the brain associated with fear and anxiety are thought to become overactive, leading to pathologically increased fear responses.\n\nThe new study from the research group of Professor Sonja Hofer at the Sainsbury Wellcome Centre at University College London, took advantage of an established experimental paradigm in which mice escape to a shelter in response to an overhead expanding dark shadow. This looming stimulus simulates a predator moving towards the animal from above.\n\nThe researchers found that the vLGN could control escape behaviour depending on the animal\u2019s knowledge gained through previous experience, and on its assessment of risk in its current environment. When mice were not expecting a threat and felt safe, the activity of a subset of inhibitory neurons in the vLGN was high, which in turn could inhibit threat reactions. In contrast, when mice expected danger, activity in these neurons was low, which made the animals more likely to escape and seek safety.\n\n\u201cWe think the vLGN may be acting as an inhibitory gate that sets a threshold for the sensitivity to a potentially threatening stimulus depending on the animal\u2019s knowledge,\u201d said Alex Fratzl, PhD student in the Hofer lab and first author of the paper.\n\nThe next piece of the puzzle the researchers are focusing on is determining which other brain regions the vLGN interacts with to achieve this inhibitory control of defensive reactions. They have already identified one such brain region, the superior colliculus in the midbrain.\n\n\u201cWe found that the vLGN specifically inhibits neurons in the superior colliculus that respond to visual threats and thereby specifically blocks the pathway in the brain that mediates reactions to such threats \u2013 something the animal sees that could pose a danger like an approaching predator,\u201d said Sonja Hofer, Professor at the Sainsbury Wellcome Centre and corresponding author on the paper.\n\nWhile humans do not have to worry much about predators, they also have instinctive fear reactions in certain situations. The hope is therefore, that clinical scientists may one day be able to ascertain if the corresponding brain circuits in humans have a similar function, with clinical implications for the treatment of PTSD and other anxiety-related disorders in the future.\n\nRead the full paper in Neuron: \u2018Flexible inhibitory control of visually-evoked defensive behaviour by the ventral lateral geniculate nucleus\u2019 DOI:10.1016/j.neuron.2021.09.003",
+   "abstract": "Animals can choose to act upon, or to ignore, sensory stimuli, depending on circumstance and prior knowledge. This flexibility is thought to depend on neural inhibition, through suppression of inappropriate and disinhibition of appropriate actions. Here, we identified the ventral lateral geniculate nucleus (vLGN), an inhibitory prethalamic area, as a critical node for control of visually evoked defensive responses in mice. The activity of vLGN projections to the medial superior colliculus (mSC) is modulated by previous experience of threatening stimuli, tracks the perceived threat level in the environment, and is low prior to escape from a visual threat. Optogenetic stimulation of the vLGN abolishes escape responses, and suppressing its activity lowers the threshold for escape and increases risk-avoidance behavior. The vLGN most strongly affects visual threat responses, potentially via modality-specific inhibition of mSC circuits. Thus, inhibitory vLGN circuits control defensive behavior, depending on an animal\u2019s prior experience and its anticipation of danger in the environment."
+  },
+  {
+   "euid": "520683",
+   "doi": "10.1016/j.amjmed.2019.02.015",
+   "release_date": "2019-08-01",
+   "institution": "Beth Israel Deaconess Medical Center",
+   "paper_title": "Prospective Cohort Study of Caffeinated Beverage Intake as a Potential Trigger of Headaches among Migraineurs",
+   "year": "2019",
+   "press_text": "Philadelphia, August 8, 2019 - Drinking three or more servings of caffeinated beverages a day is associated with the onset of a headache on that or the following day in patients with episodic migraine, according to a new study in The American Journal of Medicine, published by Elsevier. Results are consistent even after accounting for daily changes in alcohol intake, stress, sleep, physical activity, and menstruation, although there was some variation evident with oral contraception use.\n\n\"Based on our study, drinking one or two caffeinated beverages in a day does not appear to be linked to developing a migraine headache, however, three or more servings may be associated with a higher odds of developing a headache,\" noted lead investigator Elizabeth Mostofsky, ScD, Cardiovascular Epidemiology Research Unit, Beth Israel Deaconess Medical Center, and Department of Epidemiology, Harvard T.H. Chan School of Public Health, Boston, MA, USA.\n\nMigraine is a disabling primary headache disorder affecting approximately 1.04 billion adults worldwide and representing the most common pain condition causing lost productivity and significant direct and indirect costs. Despite widespread anecdotal belief that caffeinated beverages may trigger migraine headaches and relieve headaches once they have begun, there is limited scientific evidence to assess the potential association between changes in daily intake and the onset of headaches after accounting for other changes in lifestyle such as physical activity and anxiety. Common anecdotal evidence also suggests that migraine can be immediately triggered by weather or lifestyle factors, such as sleep disturbance and skipping meals.\n\nApproximately 87 percent of Americans consume caffeine daily, with an average intake of 193 mg per day. Whereas some behavioral and environmental factors may only have potential harmful effects on migraine risk, the role of caffeine is particularly complex because the impact depends on dose and frequency. It may trigger an attack, but also has an analgesic effect.\n\nInvestigators analyzed data from 98 adults who suffer from episodic migraines. Participants completed electronic diaries twice a day for six weeks reporting on their caffeinated beverage intake, other lifestyle factors, and the timing and characteristics of each migraine headache. The study compared each participant's incidence of migraines on days they consumed caffeinated beverage intake to the incidence of migraines on days they did not. Baseline data had indicated that participants typically experienced an average of five headaches per month; 66 percent of them usually consumed one to two servings of caffeinated beverages daily, and 12 percent consumed three or more cups. During the six-week study period in 2016-17, participants experienced an average of 8.4 headaches. All reported having caffeinated beverages on at least one day during the study, with an average of 7.9 servings per week.\n\n\"To date, there have been few prospective studies on the immediate risk of migraine headaches with daily changes in caffeinated beverage intake. Our study was unique in that we captured detailed daily information on caffeine, headache, and other factors of interest for six weeks,\" commented Suzanne M. Bertisch, MD, MPH, principal investigator of the study, of the Division of Sleep and Circadian Disorders, Brigham and Women's Hospital and Harvard Medical School, Boston, MA, USA.\n\nThese findings suggest that the impact of caffeinated beverages on headache risk was only apparent for three or more servings on that day, and that patients with episodic migraine did not experience a higher risk of migraine when consuming one to two caffeinated beverages per day. Additional research is needed to examine the potential effect of caffeine on symptom onset in the subsequent hours and the interplay of sleep, caffeine, anxiety, environmental factors, and migraine.",
+   "abstract": "We aimed to evaluate the role of caffeinated beverage intake as a potential trigger of migraine headaches on that day or on the following day. In this prospective cohort study, 101 adults with episodic migraine completed electronic diaries every morning and evening. 98 participants completed at least six weeks of diaries in March 2016-October 2017. Every day, participants reported caffeinated beverage intake, other lifestyle factors and the timing and characteristics of each migraine headache. We compared a participant\u2019s incidence of migraines on days with caffeinated beverage intake to the incidence of migraines among the same individual on days with no intake, accounting for day of week. We used conditional logistic regression to estimate odds ratios (OR) and 95% confidence intervals (CI). Among 98 participants (86 women, 12 men) with mean age 35.1 years, 83% White, and 10% Hispanic or Latino, the average age when headaches started was 16.3 years. In total, the participants reported 825 migraines during 4,467 days of observation. There was a statistically significant nonlinear association between the number of caffeinated beverages and the odds of migraine headache occurrence on that day (p-quadratic trend=0.024), though estimates for each level of intake were not statistically significant. The associations varied according to habitual intake and oral contraceptive use. There was a nonlinear association between caffeinated beverage intake and the odds of migraine headache occurrence on that day. This suggests that high levels of caffeinated beverage intake may be a trigger of migraine headaches on that day."
+  },
+  {
+   "euid": "476973",
+   "doi": "10.7554/elife.46179",
+   "release_date": "2019-06-18",
+   "institution": "Alzheimer's Association",
+   "paper_title": "Family history of Alzheimer\u2019s disease alters cognition and is modified by medical and genetic factors",
+   "year": "2019",
+   "press_text": "PHOENIX, Ariz. -- June 18, 2019 -- Results from a study of nearly 60,000 individuals suggest those at higher risk of developing Alzheimer's disease due to family history may demonstrate changes in memory performance as early as their 20s.\n\nResearchers from the Translational Genomics Research Institute (TGen), an affiliate of City of Hope, and the University of Arizona gathered the data through an online word-pair memory test called MindCrowd, one of the world's largest scientific assessments of how healthy brains function.\n\nPublished today in the scientific journal eLife, study data suggests that those with a family history of Alzheimer's disease, and who are younger than 65, on average do not perform as well as their peers who do not have a family history of Alzheimer's, the most common form of dementia.\n\nThe study results suggest that the family history effect is particularly pronounced among men, as well as those with lower educational attainment, diabetes, and carriers of a common genetic change in APOE, a gene long associated with Alzheimer's disease risk.\n\nWhile family history has previously been associated with the risk of Alzheimer's, this is the first study of its kind, and in these numbers, that indicates this risk can be detected up to four decades before the typical age of onset. The study looked at 59,571 MindCrowd participants aged 18-85, and the effect of family history was shown across every age group, up until age 65.\n\n\"In this study we show that family history is associated with reduced paired-associate learning performance as many as four decades before the typical onset of Alzheimer's disease,\" said Dr. Matt Huentelman, TGen Professor of Neurogenomics, and the study's senior author\n\nBecause there is no cure or proven way of slowing progressive memory-loss among those with Alzheimer's, early indicators of the disease can help those at risk to focus on ways to help stave off dementia.\n\n\"Risk reduction for Alzheimer's disease is now more critical than ever due to the continued lack of a cure or effective disease-slowing treatment,\" said Dr. Joshua S. Talboom, a Postdoctoral Fellow in TGen's Neurogenomics Division, and a member of Dr. Huentelman's lab.\n\n\"This study supports recommendations underscoring the importance of living a healthy lifestyle and properly treating disease states such as diabetes,\" said Dr. Talboom, the study's lead author. \"Our findings specifically highlight the positive effects of such interventions for those with a family history risk of Alzheimer's, opening the door to the development of more targeted risk-reduction approaches to combat the disease.\"\n\nIn addition, this study underscores the utility of web-based participant recruitment to research studies like MindCrowd, facilitating large sample sizes in a cost- and time-effective fashion, said Dr. Lee Ryan, a University of Arizona Alzheimer's researcher, who along with the UA's Dr. Betty Glisky, helped Dr. Huentelman develop MindCrowd. Drs. Ryan and Glisky were contributing authors to the study.\n\n\"It should be acknowledged that that web-based studies are not without concerns. However, we propose that the advantage of considerably larger sample sizes and enriched participant diversity in online research mostly diminishes the potential disadvantages,\" Dr. Ryan said.\n\nThe MindCrowd study began in 2013. By August 2018, it had nearly 60,000 qualified participants, whose performance is reflected in the study. Today, more than 115,000 people, aged 18-95 -- from all 50 states and 150 nations around the world -- have completed the MindCrowd assessment.\n\nMindCrowd cannot tell you if you have Alzheimer's. What it does give researchers is a set of data baselines about how people not suffering from the disease perform at different ages; among men and women, among those with quick and slow physical responses, among those who smoke and those who don't, and among many other demographic, lifestyle and health factors.\n\nEstablishing these baselines will help researchers to more properly evaluate Alzheimer's patients and usher in a new era of what the MindCrowd developers describe as Precision Aging.\n\nAlzheimer's is a progressive neurological disorder that typically presents clinically as deficits in memory and thinking. It is estimated that more than 5 million Americans are living with Alzheimer's, and that by 2050 that number will nearly triple to almost 14 million.",
+   "abstract": "In humans, a first-degree family history of dementia (FH) is a well-documented risk factor for Alzheimer\u2019s disease (AD); however, the influence of FH on cognition across the lifespan is poorly understood. To address this issue, we developed an internet-based paired-associates learning (PAL) task and tested 59,571 participants between the ages of 18\u201385. FH was associated with lower PAL performance in both sexes under 65 years old. Modifiers of this effect of FH on PAL performance included age, sex, education, and diabetes. The Apolipoprotein E \u03b54 allele was also associated with lower PAL scores in FH positive individuals. Here we show, FH is associated with reduced PAL performance four decades before the typical onset of AD; additionally, several heritable and non-heritable modifiers of this effect were identified."
+  },
+  {
+   "euid": "854388",
+   "doi": "10.1177/0141076819899299",
+   "release_date": "2020-01-23",
+   "institution": "Bangor University",
+   "paper_title": "Antidepressants and sexual dysfunction: a history",
+   "year": "2020",
+   "press_text": "A psychiatrist specialising in sexual dysfunction caused by antidepressants is calling for greater recognition of the problems that can endure after treatment stops. Professor David Healy, writing in the Journal of the Royal Society of Medicine, said problems may begin after only a few doses and leave someone affected for life, or a relatively mild dysfunction can worsen dramatically when the person stops treatment.\n\nCalled Post-SSRI Sexual Dysfunction (PSSD), the core features of the condition are genital numbing, loss or muting of orgasm and loss of libido. According to Professor Healy many patients are just as concerned by additional features like emotional numbing or derealisation. Both sexes, all ages and every ethnic group can be affected.\n\nProfessor Healy, of Bangor University, said: \"10% of people of sexually active years in developed countries are on antidepressants chronically. Nearly 20% of the population, therefore, may not be able to make love the way they want. In some deprived areas, the figure may be much higher. Some likely comfort themselves with the thought that once they stop treatment, they will get back to normal, when in fact they may be even less able to function.\"\n\nIn June 2019, in response to a petition lodged by Professor Healy and colleagues in 2018, the European Medicines Agency asked pharmaceutical companies to warn that sexual dysfunction can endure after antidepressant treatment stops.\n\nProfessor Healy said: \"There is a great need to recognise these treatment-related enduring sexual dysfunctions and pinpoint how they arise and might be treated.\"",
+   "abstract": "The effect of antidepressants on sex was first noted in 1960 by Frank Ayd, a psychiatrist and the discoverer of amitriptyline, who linked amitriptyline treatment to a sexual dysfunction distinct from the loss of libido that the melancholic states it was being used to treat can cause. In the 1970s, George Beaumont, working for Geigy Pharmaceuticals, had the job of finding a niche for clomipramine, now regarded as the most potent antidepressant, but then another molecule in a crowded field. He placed articles in newspapers featuring a minor celebrity, thrilled that her boyfriend\u2019s premature ejaculation problem could be managed by 10mg of clomipramine taken 30 minutes before intercourse \u2013 the standard antidepressant dose is 150mg. Beaumont also established clomipramine as the premier drug treatment for Obsessive-Compulsive Disorder. As clomipramine use encroached on behaviour therapy for Obsessive-Compulsive Disorder in the 1980s, in public lectures, Isaac Marks, the leading proponent of behaviour therapy, drew attention to the persistent orgasms a patient of his, a nun, experienced after withdrawal from clomipramine. This may be a first linkage of what is now called persistent genital arousal disorder to withdrawal from a serotonin reuptake inhibitor. In 2001, Sandra Leiblum formally described persistent genital arousal disorder. Although a psychotherapist, she was convinced the persistent arousal four of her patients had was organic rather than psychological. Persistent genital arousal disorder primarily affects women and is now linked to hormonal changes around the menopause as well as discontinuation from serotonin reuptake inhibitor drugs \u2013 which include many antibiotics, antihistamines and analgesics in addition to antidepressants. The women affected have turned to perineal nerve ablation, clitoridectomy, electroconvulsive therapy and other drastic remedies, without benefit. The Selective Serotonin Reuptake Inhibitor (SSRI) group of antidepressants is derived from clomipramine and was launched in the years around 1990. SSRIs are relatively ineffective for melancholia, a rare disorder compared to the nervous problems for which doctors around 1990 were giving benzodiazepines. The marketing need for the SSRIs was to transform cases of Valium, rather than cases of clomipramine, into cases of Prozac. Doctors began to hear they could be sued for prescribing benzodiazepines which cause dependence. The real need they were told was to treat the underlying depression, with antidepressants, which did not cause dependence, rather than treat the superficial anxiety with dependence-producing drugs. In the 1980s, prior to marketing, healthy volunteers in phase 1 studies of SSRIs, however, had become dependent on SSRIs and were left anxious and depressed afterwards. Within three years of paroxetine being on the market, there were more reports in Britain about dependence on it than there had been in 20 years from all benzodiazepines combined. The initial labels for all SSRIs when these drugs were launched clinically stated that less than 5% of patients in clinical trials reported sexual dysfunction. But in some unpublished phase 1 trials, over 50% of healthy volunteers had severe sexual dysfunction that in some cases lasted after treatment stopped. Over 50% becomes less than 5% primarily because in clinical trials investigators have innumerable boxes to tick, almost entirely devoted to the question of whether the drug works, and minimal space and time to record adverse events. They may not, therefore, record a problem, in particular one that can be passed off as a feature of the illness. Phase 1 trials also offer companies a clear view of a drug\u2019s adverse effects making it possible to design trials that will not find the problem. In a trial, comparing paroxetine to clomipramine in Journal of the Royal Society of Medicine; 2020, Vol. 113(4) 133\u2013135"
+  }
+ ],
+ "cross": [
+  {
+   "shared": [
+    "gene expression (HAS_OUTCOME)"
+   ],
+   "paper_a": {
+    "doi": "10.1016/j.tins.2019.11.001",
+    "euid": "714064",
+    "abstract": "Studies have shown that gamma oscillations (30-100 Hz) are relevant for neurocircuit function, behavior, and memory. To examine a possible causal contribution of gamma oscillations to cognitive function, recent studies have employed various types of brain stimulation to induce gamma oscillations. Techniques such as optogenetics or sensory stimulation appear to engage canonical neurocircuits that encompass excitatory and inhibitory interneurons, similarly to those driven by sensory experience, to induce gamma entrainment. Sensory evoked gamma entrainment improves cognitive function in mouse models. Oscillations have traditionally been studied at the neurophysiological level; however, sensory evoked gamma entrainment is able to induce gene expression changes in multiple cell types including neurons and microglia. Furthermore, evidence suggests that chronic gamma entrainment offers neuroprotective effects.",
+    "press_text": "The sweeping extent to which increasing 40Hz \"gamma\" rhythm power in the brain can affect the pathology and symptoms of Alzheimer's disease in mouse models has been surprising, even to the MIT neuroscientists who've pioneered the idea. So surprising, in fact, they can't yet explain why it happens.\n\nIn three papers, including two this year in Cell and Neuron, they've demonstrated that exposing mice to light flickering or sound buzzing at 40Hz, a method dubbed \"GENUS\" for Gamma ENtrainment Using Sensory stimuli, strengthens the rhythm across the brain and changes the gene expression and activity of multiple brain cell types. Pathological amyloid and tau protein buildups decline, neurons and their circuit connections are protected from degeneration and learning and memory endure significantly better than in disease model mice who do not receive GENUS.\n\nIn a new review article in Trends in Neurosciences two researchers leading those efforts lay out the few knowns and many unknowns that must be understood to determine how the widespread effects take place. It's a challenge they relish because the answers could both break new scientific ground and help them improve how GENUS could become a therapeutic or preventative approach for people.\n\n\"While we know it affects pathology in mice, we want to understand how because that will help us understand and refine potential treatment,\" said lead author Chinnakkaruppan Adaikkan, a postdoc in the lab of senior author Li-Huei Tsai, Picower Professor of Neuroscience and director of The Picower Institute for Learning and Memory.\n\nAdaikkan has been interested in understanding how neural activity produces brain rhythms since his doctoral research. At MIT, he is channeling that passion into understanding how sensory stimulation can entrain oscillations.\n\n\"That's what drives me to come to the lab every day to study these mechanisms,\" Adaikkan said. \"When we got the data from the first mouse where we recorded from the visual cortex, the hippocampus and the prefrontal cortex we were surprised to see that visual stimulation entrains in these brain regions. That was very exciting but we have a very long way to go to understand how this happens.\"\n\nThe new paper raises that question and many others for the field. What cells underlie the brain's response to GENUS? How do gamma rhythms engage non-neuronal cells such as astrocytes and microglia? How does it propagate beyond the brain regions responsible for perception? How extensively can enhancing gamma affect cognition? Does long-term stimulation affect brain circuit connections and how they change?\n\nStudies of how groups of neurons engage in coherent oscillations of electrical activity have yielded two models to explain gamma rhythms. Both involve an interplay between excitatory and inhibitory neurons but differ on which type leads the interaction, Adaikkan and Tsai wrote. In his work, Adaikkan is attempting to dissect the roles of specific neuron types in GENUS and how closely those patterns mirror other sources of gamma, such as that invoked by cognitive tasks.\n\nGENUS affects more than neurons. Tsai's lab has found that microglia change their gene expression, their physical form, their protein-consuming behavior and their inflammatory response depending on the Alzheimer's model involved. Work from another group showed that blocking vesicle release in astrocytes can hinder gamma power in mice and Tsai's group found that auditory GENUS recruits an increase reactive astrocytes, which are more inclined to consume pathological proteins.\n\nThe new paper offers three hypotheses about how such \"glial\" cells are involved: They might contribute directly to gamma entrainment by regulating the flow of ions that carry electrical charge; even if they don't contribute to rhythms, their ionic sensitivity may still make them responsive to gamma changes; they might instead be affected by changes in levels of neurotransmitters as a result of gamma.\n\nMoreover, different glia may also become involved because of their proximity to electrical couplings between neurons called synapses, or because of how their activity is otherwise governed by neural activity.\n\nThat GENUS extends to the hippocampus, which is key for memory, and the prefrontal cortex, which is key for cognition, is likely a factor in how it preserves brain function. But again there are competing models for how increased gamma could facilitate multi-regional communication. In one, the authors write, coherence at the same frequency optimizes communication, while in the other model, one region's gamma activity directly drives activity in regions downstream. New experiments that directly manipulate inter-regional circuits, they argue, could help resolve which model better explains gamma entrainment's effects.\n\nFinally, the effects of GENUS on brain function and behavior also aren't fully explained. The Tsai lab's has shown significant effects on spatial memory and some effects on other forms of memory, depending on the stimulation method. Other studies have shown that stimulating brain rhythms by other means, such as via genetic or optogenetic manipulations in mice, or via transcranial stimulation in humans, can also improve functions such as working memory. Adaikkan is interested in closing a gap between those studies and the Tsai lab's work: Most studies measure cognitive performance during stimulation, while the Tsai lab has done so after the conclusion of repeated stimulation. He said he'd like to also test how mice perform while GENUS is actively underway.\n\n\"Our lab is excited to tackle these many hypotheses and to see how the field tackles many more,\" Tsai said. \"GENUS has created many intriguing new questions for neuroscience.\""
+   },
+   "paper_b": {
+    "doi": "10.1038/s41398-023-02438-x",
+    "euid": "990763",
+    "abstract": "Compelling evidence demonstrates that some individuals suffering from major depressive disorder (MDD) exhibit increased levels of inflammation. Most studies focus on inflammation-related proteins, such as serum or plasma C-reactive protein (CRP). However, the immune-related modifications associated with MDD may be not entirely captured by CRP alone. Analysing mRNA gene expression levels, we aimed to identify broader molecular immune-related phenotypes of MDD. We examined 168 individuals from the non-interventional, case\u2013control, BIODEP study, 128 with a diagnosis of MDD and 40 healthy controls. Individuals with MDD were further divided according to serum high-sensitivity (hs)CRP levels (n = 59 with CRP <1, n = 33 with CRP 1\u20133 and n = 36 with CRP >3 mg/L). We isolated RNA from whole blood and performed gene expression analyses using RT-qPCR. We measured the expression of 16 immune-related candidate genes: A2M, AQP4, CCL2, CXCL12, CRP, FKBP5, IL-1-beta, IL-6, ISG15, MIF, GR, P2RX7, SGK1, STAT1, TNF-alpha and USP18. Nine of the 16 candidate genes were differentially expressed in MDD cases vs. controls, with no differences between CRP-based groups. Only CRP mRNA was clearly associated with serum CRP. In contrast, plasma (proteins) IL-6, IL-7, IL-8, IL-10, IL-12/IL-23p40, IL-16, IL-17A, IFN-gamma and TNF-alpha, and neutrophils counts, were all differentially regulated between CRP-based groups (higher in CRP >3 vs. CRP <1 and/or controls), reflecting the gradient of CRP values. Secondary analyses on MDD individuals and controls with CRP values <1 mg/L (usually interpreted as 'no inflammation') confirmed MDD cases still had significantly different mRNA expression of immune-related genes compared with controls. These findings corroborate an immune-related molecular activation in MDD, which appears to be independent of serum CRP levels. Additional biological mechanisms may then be required to translate this mRNA signature into inflammation at protein and cellular levels. Understanding these mechanisms will help to uncover the true immune abnormalities in depression, opening new paths for diagnosis and treatment."
+   }
+  },
+  {
+   "shared": [
+    "Alzheimer's disease (HAS_OUTCOME)",
+    "dementia (HAS_OUTCOME)"
+   ],
+   "paper_a": {
+    "doi": "10.1002/acn3.50854",
+    "euid": "591913",
+    "abstract": "To determine the association between plasma insulin\u2010like growth factor binding protein 2 (IGFBP\u20102) and cognitive outcomes. We measured plasma IGFBP\u20102 levels in 1596 (53% women, mean age 68.7 [SD 5.7] years) dementia\u2010free Framingham Offspring cohort participants between 1998 and 2001. Multivariable Cox proportional hazards models related plasma IGFBP\u20102 to subsequent risk of incident dementia and Alzheimer\u2019s disease. MRI brain measures and cognitive performance were included as secondary outcomes. During a median follow\u2010up of 11.8 (Q1, Q3: 7.1, 13.3) years, 131 participants developed incident dementia, of whom 98 were diagnosed with Alzheimer\u2019s disease. The highest tertile of IGFBP\u20102, compared to the lowest tertile, was associated with an increased risk of incident all\u2010cause dementia (hazard ratio [HR] 2.89, 95% CI 1.63\u20135.13) and Alzheimer\u2019s disease (HR 3.63, 95% CI 1.76\u20137.50) in multivariable analysis. Higher circulating IGFBP2 levels were also cross\u2010sectionally associated with poorer performance on tests of abstract reasoning but not with MRI\u2010based outcomes. After adding plasma IGFBP\u20102 levels to a conventional dementia prediction model, 32% of individuals with dementia were correctly assigned a higher predicted risk, while 8% of individuals without dementia were correctly assigned a lower predicted risk (overall net reclassification improvement index, 0.40, 95% CI 0.22\u20130.59). Elevated circulating IGFBP\u20102 levels were associated with an increased risk of both all\u2010cause dementia and Alzheimer\u2019s disease. Addition of IGFBP2 plasma levels to a model of traditional risk factors significantly improved dementia risk classification. Manipulation of insulin\u2010like growth factor signaling via IGFBP\u20102 may be a promising therapeutic target for dementia.",
+    "press_text": "Identifying individuals who are at risk for developing dementia, including Alzheimer's disease, is critical for the development of new therapies and interventions to slow or reverse cognitive symptoms. But current strategies are limited, both in terms of accuracy and the ability to incorporate them into routine practice. Unlike cerebrospinal fluid biomarkers that require a spinal tap, plasma biomarkers can be extracted from the blood, making their collection much less invasive and much more appealing. In a new study led by investigators from Brigham and Women's Hospital, researchers have measured circulating levels of insulin-like growth factor binding protein 2 (IGFBP-2), a potential biomarker for dementia. In a paper published in Annals of Clinical and Translational Neurology, the team reports that IGFBP-2 levels were associated with an increased risk of both all-cause dementia and Alzheimer's disease dementia. When added to a model of traditional risk factors for dementia, IGFBP-2 significantly improved dementia risk classification, suggesting that it may be a useful biomarker for predicting dementia risk.\n\n\"Identifying biomarkers for dementia could improve our ability to predict a person's risk of dementia and his or her future outcomes,\" said corresponding author Emer McGrath, MD, PhD, an associate neurologist in the Brigham's Neurology Department and an investigator with the Framingham Heart Study. \"Novel biomarkers could also inform our understanding of complex biological pathways underlying the development of dementia, help to more accurately define disease subgroups and inform future clinical trials.\"\n\nRecently, researchers have begun to focus on the role of metabolic dysfunction and insulin resistance in the brain in the development of dementia. The insulin-like growth factor (IGF) signaling system is known to play a role in neuroregeneration, neuronal survival and proliferation. IGFBP-2 is thought to impair IGF signaling, thereby inhibiting the neuroprotection and proliferation.\n\nIn the current study, investigators measured levels of IGFBP-2 in plasma samples from almost 1,600 participants from the Framingham Offspring cohort. The team analyzed risk of dementia, cognitive performance and structural MRI brain measures predictive of dementia.\n\nThey found that elevated circulating IGFBP-2 levels were associated with an increased risk of both all-cause dementia and Alzheimer's disease dementia, as well as poorer performance on tests of abstract reasoning. Addition of IGFBP2 plasma levels to a model of traditional risk factors significantly improved dementia risk classification: based on the net reclassification improvement (NRI) index, 32 percent of individuals with dementia were correctly assigned a higher predicted risk, while 8 percent of individuals without dementia were correctly assigned a lower predicted risk.\n\nThe authors note that the Framingham Offspring cohort is predominantly Caucasian, potentially limiting the generalizability of the findings to more diverse populations. They were also unable to explore the association between cerebrospinal fluid levels of IGFBP-2 or Tau levels with IGFBP-2 plasma levels and cognitive outcomes.\n\n\"There is increasing interest in manipulating insulin sensitivity and IGF signaling in the brain to help target cognitive decline and dementia,\" said McGrath. \"Our work suggests that manipulating IGF-signaling pathways via IGFBP-2 may be a promising therapeutic target for dementia prevention.\""
+   },
+   "paper_b": {
+    "doi": "10.1186/s13195-023-01308-4",
+    "euid": "1003387",
+    "abstract": "Chronic stress and depression are potential risk factors for mild cognitive impairment and dementia, including Alzheimer disease. The aim was to investigate whether any such risk is additive. Cohort study including 1 362 548 people (665 997 women, 696 551 men) with records in the Region Stockholm administrative healthcare database (VAL). Exposure was a recorded ICD-10 diagnosis of chronic stress, depression, or both, recorded in 2012 or 2013. Outcome was a diagnosis of Alzheimer disease, other dementia, or mild cognitive impairment recorded from 2014 through 2022. Odds ratios with 99% confidence intervals (CI) adjusted for age, sex, neighborhood socioeconomic status, diabetes, and cardiovascular disorders were calculated. During the exposure period, 4 346 patients were diagnosed with chronic stress, 40 101 with depression, and 1 898 with both. The average age at baseline was around 40 years in all groups. In the fully adjusted model, the odds ratio of Alzheimer disease was 2.45 (99% CI 1.22\u20134.91) in patients with chronic stress, 2.32 (99% CI 1.85\u20132.90) in patients with depression, and 4.00 (99% CI 1.67\u20139.58) in patients with chronic stress and depression. The odds ratio of mild cognitive impairment was 1.87 (99% CI 1.20\u20132.91) in patients with chronic stress, 2.85 (99% CI 2.53\u20133.22) in patients with depression, and 3.87 (99% CI 2.39\u20136.27) in patients with both. When other dementia was analyzed, the odds ratio was significant only in patients with depression, 2.39 (99% CI 1.92\u20132.96). Documented chronic stress increased the risk of mild cognitive impairment and Alzheimer disease. The same was seen with depression. The novel finding is the potential additive effect of chronic stress to depression, on risk of MCI and AD."
+   }
+  },
+  {
+   "shared": [
+    "COVID-19 (HAS_EXPOSURE)"
+   ],
+   "paper_a": {
+    "doi": "10.1080/14992027.2021.1896793",
+    "euid": "486650",
+    "abstract": "The aim was to systematically review the literature to December 2020, in order to provide a timely summary of evidence on SARS-CoV-2, COVID-19 and audio-vestibular symptoms. The protocol was registered in the International Prospective Register of Systematic Reviews. The methods were developed in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-analyses guidelines. Risk of bias was assessed using the National Institutes of Heath quality assessment tools. After rejecting 850 records, 28 case reports/series and 28 cross-sectional studies met the inclusion criteria. There are multiple reports of hearing loss (e.g. sudden sensorineural), tinnitus and rotatory vertigo in adults having a wide range of COVID-19 symptom severity. The pooled estimate of prevalence based primarily on retrospective recall of symptoms, was 7.6% (CI: 2.5-15.1), 14.8% (CI: 6.3-26.1) and 7.2% (CI: 0.01-26.4), for hearing loss, tinnitus and rotatory vertigo, respectively. However, these could be an over-estimate because it was not always clear that studies report a change in symptom. There are multiple reports of audio-vestibular symptoms associated with COVID-19. However, there is a dearth of high-quality studies comparing COVID-19 cases and controls. Prospective Register of Systematic Reviews (PROSPERO); registration number CRD42020227038).",
+    "press_text": "Hearing loss and other auditory problems are strongly associated with Covid-19 according to a systematic review of research evidence led by University of Manchester and NIHR Manchester Biomedical Research Centre (BRC) scientists.\n\nProfessor Kevin Munro and PhD researcher Ibrahim Almufarrij found 56 studies that identified an association between COVID-19 and auditory and vestibular problems.\n\nThey pooled data from 24 of the studies to estimate that the prevalence of hearing loss was 7.6%, tinnitus was 14.8% and vertigo was 7.2%.\n\nThey publish their findings in the International Journal of Audiology.\n\nHowever, the team - who followed up their review carried out a year ago - described the quality of the studies as fair.\n\nTheir data primarily used self-reported questionnaires or medical records to obtain COVID- 7 19-related symptoms, rather than the more scientifically reliable hearing tests.\n\nKevin Munro, Professor of Audiology at The University of Manchester and Manchester BRC Hearing Health Lead said: \"There is an urgent need for a carefully conducted clinical and diagnostic study to understand the long-term effects of COVID-19 on the auditory system.\n\n\"It is also well-known that viruses such as measles, mumps and meningitis can cause hearing loss; little is understood about the auditory effects of the SARS-CoV-2 virus.\"\n\n\"Though this review provides further evidence for an association, the studies we looked at were of varying quality so more work needs to be done.\"\n\nProfessor Munro, is currently leading a year-long UK study to investigate the possible long-term impact of COVID-19 on hearing among people who have been previously treated in hospital for the virus.\n\nHis team hope to accurately estimate the number and severity of COVID-19 related hearing disorders in the UK, and discover what parts of the auditory system might be affected\n\nThey will also explore the association between these and other factors such as lifestyle, the presence of one or more additional conditions and critical care interventions.\n\nA recent study led by Professor Munro, suggested that more than 13 per cent of patients who were discharged from a hospital reported a change in their hearing.\n\nIbrahim Almufarrij said: \"Though the evidence is of varying quality, more and more studies are being carried out so the evidence base is growing. What we really need are studies that compare COVID-19 cases with controls, such as patients admitted to hospital with other health conditions.\n\n\"Though caution needs to be taken, we hope this study will add to the weight of scientific evidence that there is a strong association between Covid-19 and hearing problems.\"\n\nProfessor Munro added: \"Over the last few months I have received numerous emails from people who reported a change in their hearing, or tinnitus after having COVID-19.\n\n\"While this is alarming, caution is required as it is unclear if changes to hearing are directly attributed to COVID-19 or to other factors, such as treatments to deliver urgent care.\""
+   },
+   "paper_b": {
+    "doi": "10.1186/s13195-021-00850-3",
+    "euid": "798073",
+    "abstract": "Dementia-like cognitive impairment is an increasingly reported complication of SARS-CoV-2 infection. However, the underlying mechanisms responsible for this complication remain unclear. A better understanding of causative processes by which COVID-19 may lead to cognitive impairment is essential for developing preventive and therapeutic interventions. In this study, we conducted a network-based, multimodal omics comparison of COVID-19 and neurologic complications. We constructed the SARS-CoV-2 virus-host interactome from protein-protein interaction assay and CRISPR-Cas9-based genetic assay results and compared network-based relationships therein with those of known neurological manifestations using network proximity measures. We also investigated the transcriptomic profiles (including single-cell/nuclei RNA-sequencing) of Alzheimer\u2019s disease (AD) marker genes from patients infected with COVID-19, as well as the prevalence of SARS-CoV-2 entry factors in the brains of AD patients not infected with SARS-CoV-2. We found significant network-based relationships between COVID-19 and neuroinflammation and brain microvascular injury pathways and processes which are implicated in AD. We also detected aberrant expression of AD biomarkers in the cerebrospinal fluid and blood of patients with COVID-19. While transcriptomic analyses showed relatively low expression of SARS-CoV-2 entry factors in human brain, neuroinflammatory changes were pronounced. In addition, single-nucleus transcriptomic analyses showed that expression of SARS-CoV-2 host factors (BSG and FURIN) and antiviral defense genes (LY6E, IFITM2, IFITM3, and IFNAR1) was elevated in brain endothelial cells of AD patients and healthy controls relative to neurons and other cell types, suggesting a possible role for brain microvascular injury in COVID-19-mediated cognitive impairment. Overall, individuals with the AD risk allele APOE E4/E4 displayed reduced expression of antiviral defense genes compared to APOE E3/E3 individuals. Our results suggest significant mechanistic overlap between AD and COVID-19, centered on neuroinflammation and microvascular injury. These results help improve our understanding of COVID-19-associated neurological manifestations and provide guidance for future development of preventive or treatment interventions, although causal relationship and mechanistic pathways between COVID-19 and AD need future investigations. The online version contains supplementary material available at 10.1186/s13195-021-00850-3."
+   }
+  },
+  {
+   "shared": [
+    "Tinnitus (HAS_OUTCOME)"
+   ],
+   "paper_a": {
+    "doi": "10.1080/14992027.2021.1896793",
+    "euid": "486650",
+    "abstract": "The aim was to systematically review the literature to December 2020, in order to provide a timely summary of evidence on SARS-CoV-2, COVID-19 and audio-vestibular symptoms. The protocol was registered in the International Prospective Register of Systematic Reviews. The methods were developed in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-analyses guidelines. Risk of bias was assessed using the National Institutes of Heath quality assessment tools. After rejecting 850 records, 28 case reports/series and 28 cross-sectional studies met the inclusion criteria. There are multiple reports of hearing loss (e.g. sudden sensorineural), tinnitus and rotatory vertigo in adults having a wide range of COVID-19 symptom severity. The pooled estimate of prevalence based primarily on retrospective recall of symptoms, was 7.6% (CI: 2.5-15.1), 14.8% (CI: 6.3-26.1) and 7.2% (CI: 0.01-26.4), for hearing loss, tinnitus and rotatory vertigo, respectively. However, these could be an over-estimate because it was not always clear that studies report a change in symptom. There are multiple reports of audio-vestibular symptoms associated with COVID-19. However, there is a dearth of high-quality studies comparing COVID-19 cases and controls. Prospective Register of Systematic Reviews (PROSPERO); registration number CRD42020227038).",
+    "press_text": "Hearing loss and other auditory problems are strongly associated with Covid-19 according to a systematic review of research evidence led by University of Manchester and NIHR Manchester Biomedical Research Centre (BRC) scientists.\n\nProfessor Kevin Munro and PhD researcher Ibrahim Almufarrij found 56 studies that identified an association between COVID-19 and auditory and vestibular problems.\n\nThey pooled data from 24 of the studies to estimate that the prevalence of hearing loss was 7.6%, tinnitus was 14.8% and vertigo was 7.2%.\n\nThey publish their findings in the International Journal of Audiology.\n\nHowever, the team - who followed up their review carried out a year ago - described the quality of the studies as fair.\n\nTheir data primarily used self-reported questionnaires or medical records to obtain COVID- 7 19-related symptoms, rather than the more scientifically reliable hearing tests.\n\nKevin Munro, Professor of Audiology at The University of Manchester and Manchester BRC Hearing Health Lead said: \"There is an urgent need for a carefully conducted clinical and diagnostic study to understand the long-term effects of COVID-19 on the auditory system.\n\n\"It is also well-known that viruses such as measles, mumps and meningitis can cause hearing loss; little is understood about the auditory effects of the SARS-CoV-2 virus.\"\n\n\"Though this review provides further evidence for an association, the studies we looked at were of varying quality so more work needs to be done.\"\n\nProfessor Munro, is currently leading a year-long UK study to investigate the possible long-term impact of COVID-19 on hearing among people who have been previously treated in hospital for the virus.\n\nHis team hope to accurately estimate the number and severity of COVID-19 related hearing disorders in the UK, and discover what parts of the auditory system might be affected\n\nThey will also explore the association between these and other factors such as lifestyle, the presence of one or more additional conditions and critical care interventions.\n\nA recent study led by Professor Munro, suggested that more than 13 per cent of patients who were discharged from a hospital reported a change in their hearing.\n\nIbrahim Almufarrij said: \"Though the evidence is of varying quality, more and more studies are being carried out so the evidence base is growing. What we really need are studies that compare COVID-19 cases with controls, such as patients admitted to hospital with other health conditions.\n\n\"Though caution needs to be taken, we hope this study will add to the weight of scientific evidence that there is a strong association between Covid-19 and hearing problems.\"\n\nProfessor Munro added: \"Over the last few months I have received numerous emails from people who reported a change in their hearing, or tinnitus after having COVID-19.\n\n\"While this is alarming, caution is required as it is unclear if changes to hearing are directly attributed to COVID-19 or to other factors, such as treatments to deliver urgent care.\""
+   },
+   "paper_b": {
+    "doi": "10.3171/2019.4.jns19347",
+    "euid": "743217",
+    "abstract": "The object of this open-label, nonrandomized trial was to evaluate efficacy and safety of bilateral caudate nucleus deep brain stimulation (DBS) for treatment-resistant tinnitus. Six participants underwent DBS implantation. One participant was removed from the study for suicidality unrelated to brain stimulation. Participants underwent a stimulation optimization period that ranged from 5 to 13 months, during which the most promising stimulation parameters for tinnitus reduction for each individual were determined. These individual optimal stimulation parameters were then used during the 24 weeks of continuous caudate stimulation to reach endpoint. The primary outcome for efficacy was the Tinnitus Functional Index (TFI) and executive function safety was a composite z-score from multiple neuropsychological tests (EF-score). The secondary outcome for efficacy was the Tinnitus Handicap Inventory (THI), neuropsychiatric safety was the Frontal Systems Behavior Scale (FrSBe), and hearing safety was pure tone audiometry at 0.5, 1, 2, 3, 4, and 6 kHz and word recognition score (WRS). Other monitored outcomes included surgical and device adverse events. Five participants provided full analyzable data sets. Primary and secondary outcomes were based on differences in measurements between baseline and endpoint. The treatment effect size of caudate DBS for tinnitus by TFI mean (SE) = 23.3 (12.4) and THI = 30.8 (10.4), both were statistically significant (Wilcoxon Signed Rank Test, one-tailed, alpha=0.05). Based on clinically significant treatment response categorical analysis, there were 3 responders by TFI (\u2265 13 point decrease) and 4 responders by THI (\u2265 20 point decrease). Safety outcomes by EF-score, FrSBe, audiometric thresholds, and WRS showed no significant change with chronic caudate stimulation. Surgical and device adverse events were expected, transient, and reversible. There was only one serious adverse event, a suicide attempt unrelated to caudate neuromodulation in a participant who was OFF stimulation for 2 months prior to the event. Bilateral caudate nucleus neuromodulation by DBS for severe, refractory tinnitus in this phase I trial showed very encouraging results. Primary and secondary outcomes revealed a highly variable treatment effect size and 60\u201380% treatment response rate for clinically significant benefit, and no safety concerns. The design of a phase II trial may benefit from targeting refinement for final DBS lead placement to decrease stimulation optimization period duration and to increase treatment effect size uniformity. \">NCT01988688 (clinicaltrials.gov)"
+   }
+  },
+  {
+   "shared": [
+    "dementia (HAS_OUTCOME)"
+   ],
+   "paper_a": {
+    "doi": "10.1001/jamaophthalmol.2023.2854",
+    "euid": "997403",
+    "abstract": "Estimates of the association between visual impairment (VI) and dementia in the US population are based on self-reported survey data or measures of visual function that are at least 15 years old. Older adults are at high risk of VI and dementia so there is a need for up-to-date national estimates based on objective assessments. To estimate the association between VI and dementia in older US adults based on objective visual and cognitive function testing. This secondary analysis of the 2021 National Health and Aging Trends Study (NHATS), a population-based, nationally representative panel study, included 3817 respondents 71 years and older. Data were analyzed from January to March 2023. In 2021, NHATS incorporated tablet-based tests of distance and near visual acuity and contrast sensitivity (CS) with habitual correction. VI was defined as distance visual acuity more than 0.30 logMAR, near visual acuity more than 0.30 logMAR, and CS more than 1 SD below the sample mean. Dementia was defined as scoring 1.5 SDs or more below the mean in 1 or more cognitive domains, an AD8 Dementia Screening Interview Score indicating probable dementia, or diagnosed dementia. Poisson regression estimated dementia prevalence ratios adjusted for covariates. Of 2967 included participants, 1707 (weighted percentage, 55.3%) were female, and the median (IQR) age was 76.9 (77-86) years. The weighted prevalence of dementia was 12.3% (95% CI, 10.9-13.7) and increased with near VI (21.5%; 95% CI, 17.7-25.3), distance VI (mild: 19.1%; 95% CI, 13.0-25.2; moderate, severe, or blind: 32.9%; 95% CI, 24.1- 41.8), and CS impairment (25.9%; 95% CI, 20.5-31.3). Dementia prevalence was higher among participants with near VI and CS impairment than those without (near VI prevalence ratio: 1.40; 95% CI, 1.16-1.69; CS impairment prevalence ratio: 1.31; 95% CI, 1.04-1.66) and among participants with moderate to severe distance VI or blindness (prevalence ratio: 1.72; 95% CI, 1.26-2.35) after adjustment for covariates. In this survey study, all types of objectively measured VI were associated with a higher dementia prevalence. As most VI is preventable, prioritizing vision health may be important for optimizing cognitive function.",
+    "press_text": "Losing the ability to see clearly, and losing the ability to think or remember clearly, are two of the most dreaded, and preventable, health issues associated with getting older.\n\nNow, a new study lends further weight to the idea that vision problems and dementia are linked.\n\nIn a sample of nearly 3,000 older adults who took vision tests and cognitive tests during home visits, the risk of dementia was much higher among those with eyesight problems \u2013 including those who weren\u2019t able to see well even when they were wearing their usual eyeglasses or contact lenses.\n\nThe research was published recently in JAMA Ophthalmology by a team from the Kellogg Eye Center at Michigan Medicine, the University of Michigan\u2019s academic medical center.\n\nBased on data from a nationally representative study of older adults conducted in 2021 through the U-M Institute for Social Research, it adds to a growing pile of studies that have suggested a link between vision and dementia.\n\nAll of the older adults in the study were over the age of 71, with an average age of 77. They had their up-close and distance vision, and their ability to see letters that didn\u2019t contrast strongly with their background, tested by a visiting team member using a digital tablet. They also took tests of memory and thinking ability, and provided health information including any existing diagnosis of Alzheimer\u2019s disease or another form of dementia.\n\nJust over 12% of the whole group had dementia. But that percentage was higher \u2013 nearly 22% -- among those who had impaired vision for seeing up close.\n\nIn addition, one-third (33%) of those with moderate or severe distance vision impairment, including those who were blind, had signs of dementia. So did 26% of those who had trouble seeing letters that didn\u2019t contrast strongly against a background.\n\nEven among those with a mild distance vision issue, 19% had dementia.\n\nAfter the researchers adjusted for other differences in health status and personal characteristics, people with moderate to severe distance vision issues were 72% more likely than those with no vision issues to have dementia.\n\nThe gaps were smaller, but still large, for other types of vision impairment -- except mild problems with distance vision, where there was no statistical difference.\n\nThose who had more than one kind of vision impairment were also 35% more likely to have dementia than those with normal vision.\n\nThe new study builds on previous studies that had similar findings but relied on self-reported vision abilities rather than objective testing, or that were not representative of the U.S. population.\n\nIt also builds on previous work about cataract surgery that showed lower rates of dementia over time in adults who had had their distance vision restored by having surgery.\n\nThe authors, led by ophthalmologists Olivia Killeen, M.D., M.S. and Joshua Ehrlich, M.D., M.P.H., write, \u201cPrioritizing vision health may be key to optimizing both sight and overall health and well-being. Randomized trials are warranted to determine whether optimizing vision is a viable strategy to slow cognitive decline and reduce dementia risk.\u201d\n\nBut in the meantime, in an accompanying editorial, Sheila West, Ph.D., of the Wilmer Eye Institute at Johns Hopkins Medicine, wrote that the new study adds to accumulating evidence about the link between vision and cognitive issues.\n\n\u201cEquitable access to vision care services that prevent, reverse, or at least stave off progression of loss of sight is a worthy goal regardless of the potential impact on dementia and may be especially critical for those experiencing cognitive decline,\u201d she wrote.\n\nThe study is based on data from the National Health and Aging Trends Study, which is based at the U-M Institute for Social Research and the Johns Hopkins University Bloomberg School of Public Health.\n\nLast year, Ehrlich and colleagues published a paper in JAMA Neurology that used another ISR-based survey of older adults \u2013 the Health and Retirement Study \u2013 to estimate the percentage of Americans with dementia whose condition is likely related to their vision loss. They calculated that 1.8 percent of all cases are vision-related, equating to more than 100,000 of the 6 million Americans with dementia. This study suggested that vision impairment should be considered alongside other more commonly recognized modifiable dementia risk factors. That study was funded by the U-M Center to Accelerate Population Research in Alzheimer's (CAPRA) through funding from the National Institute on Aging.\n\nKilleen recently completed the National Clinician Scholars Program at the U-M Institute for Healthcare Policy and Innovation and is now at Duke University. Ehrlich is an assistant professor of Ophthalmology and Visual Sciences at Michigan Medicine and a research assistant professor at ISR, where he is a co-investigator of NHATS, as well as a member of IHPI.\n\nIn addition to Killeen and Ehrlich, the study\u2019s authors also include Yunshu Zhou, M.S.\n\nIn addition to the National Institute on Aging grant that supports NHATS, and the U-M funding that supports the National Clinician Scholars Program, the study was funded by an unrestricted grant to the U-M Department of Ophthalmology and Visual Sciences by Research to Prevent Blindness.\n\nObjectively Measured Visual Impairment and Dementia Prevalence in Older Adults, JAMA Ophthalmology, doi:10.1001/jamaophthalmol.2023.2854"
+   },
+   "paper_b": {
+    "doi": "10.1093/ofid/ofac115",
+    "euid": "949999",
+    "abstract": "Case series without control groups suggest that severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection may result in cognitive deficits and dementia in the postinfectious period. Adult pneumonia patients with SARS-CoV-2 infection (index hospitalization) and age-, gender-, and race/ethnicity-matched contemporary control pneumonia patients without SARS-CoV-2 infection were identified from 110 healthcare facilities in United States. The risk of new diagnosis of dementia following >30 days after the index hospitalization event without any previous history of dementia was identified using logistic regression analysis to adjust for potential confounders. Among 10 403 patients with pneumonia associated with SARS-CoV-2 infection, 312 patients (3% [95% confidence interval {CI}, 2.7%\u20133.4%]) developed new-onset dementia over a median period of 182 days (quartile 1 = 113 days, quartile 3 = 277 days). After adjustment for age, gender, race/ethnicity, hypertension, diabetes mellitus, hyperlipidemia, nicotine dependence/tobacco use, alcohol use/abuse, atrial fibrillation, previous stroke, and congestive heart failure, the risk of new-onset dementia was significantly higher with pneumonia associated with SARS-CoV-2 infection compared with pneumonia unrelated to SARS-CoV-2 infection (odds ratio [OR], 1.3 [95% CI, 1.1\u20131.5]). The association remained significant after further adjustment for occurrence of stroke, septic shock, and intubation/mechanical ventilation during index hospitalization (OR, 1.3 [95% CI, 1.1\u20131.5]). Approximately 3% of patients with pneumonia associated with SARS-CoV-2 infection developed new-onset dementia, which was significantly higher than the rate seen with other pneumonias."
+   }
+  },
+  {
+   "shared": [
+    "Cognitive Dysfunction (HAS_OUTCOME)"
+   ],
+   "paper_a": {
+    "doi": "10.1001/jamaneurol.2020.1741",
+    "euid": "720990",
+    "abstract": "Quadruple misfolded proteins (tau neurofibrillary tangles, amyloid-\u03b2 [A\u03b2], \u03b1-synuclein, and transactive response DNA-binding protein 43 [TDP-43]) in the same brain are relatively common in aging. However, the clinical presentation, associated factors, frequency in community-based cohorts, genetic characteristics, and cognitive trajectories associated with the quadruple misfolded proteins phenotype are not well understood. To describe the quadruple misfolded proteins phenotype, including the trajectories of global cognition, in an autopsy cohort. This retrospective cohort study used brain autopsy data from the University of Kentucky Alzheimer Disease Center (UK-ADC) Brain Bank. Participants were deceased individuals who were enrolled in a longitudinal community-based cohort study of aging and dementia in central Kentucky conducted by the UK-ADC. Included participants were enrolled in the UK-ADC cohort between January 1, 1989, and December 31, 2017; aged 55 years or older at baseline; and followed up for a mean duration of 10.4 years. The participants had Alzheimer disease pathology (tau and A\u03b2), \u03b1-synuclein, and TDP-43 data, along with Braak neurofibrillary tangle stage I to VI. Data analysis was conducted between February 1, 2019, and September 30, 2019. Frequency of quadruple misfolded proteins was estimated, and proteinopathy group characteristics and associations with global cognition were evaluated. Multinomial logistic regression was used to estimate the association of proteinopathy group with participant characteristics, including age at death, sex, and apolipoprotein \u03b54 (APOE \u03b54) allele. Generalized estimating equations were used to estimate the probability of obtaining Mini-Mental State Examination (MMSE) scores within the normal cognition (27-30 points) and severe impairment (\u226413 points) ranges during the 12 years before death. The final sample included 375 individuals (mean [SD] age at death, 86.9 [8.0] years); 232 women [61.9%]). Quadruple misfolded proteins were detected in 41 of 214 individuals with dementia (19.2%). Overall, 46 individuals (12.3%) had quadruple misfolded proteins, whereas 143 individuals (38.1%) had 3 proteinopathies. Dementia frequency was highest among those with quadruple misfolded proteins (41 [89.1%]), and participants with quadruple misfolded proteins had the lowest final mean (SD) MMSE scores of 13.4 (9.8) points. Adjusting for age at death and sex, the APOE \u03b54 allele was associated with higher odds of quadruple misfolded proteins (adjusted odds ratio, 2.55; 95% CI, 1.16- 5.62; P = .02). The quadruple misfolded proteins group had both the lowest probability of obtaining MMSE scores in the normal cognition range, even 12 years before death, and the highest probability of having MMSE scores in the severe impairment range. Quadruple misfolded proteins appear to be a common substrate for cognitive impairment and to be associated with an aggressive course of disease that typically ends with severe dementia. The prevalence of comorbid \u03b1-synuclein and TDP-43 with Alzheimer disease pathology (tau and A\u03b2) may complicate efforts to identify therapies to treat and prevent Alzheimer disease.",
+    "press_text": "The long-running study on aging and brain health at the University of Kentucky's Sanders-Brown Center on Aging Alzheimer's Disease Center has once again resulted in important new findings - highlighting a complex and under-recognized form of dementia. The work was recently published in the Journal of the American Medical Association (JAMA): Neurology.\n\n\"One of the things that we've learned in the last decade or so is that a lot of people that we think have dementia from Alzheimer's disease, actually don't. There are other brain diseases that cause the same kind of symptoms as Alzheimer's, including some that we only recently figured out existed,\" said Erin Abner an associate professor at the University of Kentucky's Sanders-Brown Center on Aging (SBCoA) and College of Public Health, who helped lead the recent study.\n\nAbner collaborated with several of her colleagues at SBCoA for the study, which used brain autopsy data from 375 older adults within the University of Kentucky Alzheimer Disease Center Brain Bank. This work builds on the work done last year by Dr. Pete Nelson and his team to discover another form of dementia caused by TDP-43 proteinopathy now known as LATE.\n\nAbner refers to misfolded TDP-43 protein, which was discovered in 2006, as the \"newest brain bad guy.\" She says although TDP-43 exists normally in a non-disease causing form, it is seen in multiple debilitating diseases in addition to LATE, including ALS and frontotemporal dementia. She says as she and the team at SBCoA reviewed clinical and brain autopsy data for research participants, they noticed there were significantly more people than expected that had not only Alzheimer's pathology but also pathology indicating Lewy bodies (alpha synuclein), and the \"newest brain bad guy\" - TDP-43.\n\n\"They had every neurodegeneration causing pathology that we know about. There was not a name for this, so we came up with one: quadruple misfolded proteins, or QMP,\" stated Abner.\n\nThe group then obtained more data to conduct a study of how often QMP occurred and what that meant for the participant with QMP. The study found that about 20% of the participants with dementia had QMP, and their dementia was the most severe.\n\n\"This is not great news, because it means that even if we could completely cure Alzheimer's disease, we still have to deal with TDP-43 and alpha synuclein, and they are common in old age. But, we have to understand exactly what we are up against as we try to stop dementia. We still have so much to learn,\" said Abner."
+   },
+   "paper_b": {
+    "doi": "10.3390/nu14081619",
+    "euid": "952424",
+    "abstract": "Late-life dementia typically develops over a period of many years beginning in midlife. Prevalence of metabolic disturbance also accelerates in middle age and is a prominent risk factor for dementia. Preliminary studies indicate that blueberry supplementation can improve cognitive performance and influence metabolism and brain function and therefore may have a role in early intervention to prevent neurodegeneration. In a randomized controlled trial, we investigated the effects of daily blueberry supplementation in a middle-aged sample of insulin-resistant participants with elevated risk for future dementia. We enrolled overweight men and women, aged 50 to 65 years, with subjective cognitive decline (SCD) and performed pre- and post-intervention assessments of cognition and metabolism and exploratory measures of peripheral mitochondrial function. We observed improved performances for the blueberry group on measures of lexical access, p = 0.003, and memory interference, p = 0.04, and blueberry-treated participants reported reduced memory encoding difficulty in daily life activities, p = 0.03. The blueberry-treated group also exhibited correction of peripheral hyperinsulinemia, p = 0.04, and a modest trend for increased mitochondrial uncoupling, p = 0.11. The cognitive findings indicated improved executive ability in this middle-aged sample. In addition, the changes in metabolic and bioenergetic measures imply potential mechanistic factors associated with anthocyanin and proanthocyanidin actions. The demonstration of these benefits in middle-aged individuals with insulin resistance and SCD suggests that ongoing blueberry supplementation may contribute to protection against cognitive decline when implemented early in at-risk individuals."
+   }
+  },
+  {
+   "shared": [
+    "Cognitive Dysfunction (HAS_OUTCOME)"
+   ],
+   "paper_a": {
+    "doi": "10.1007/s00415-021-10618-2",
+    "euid": "925966",
+    "abstract": "Cognitive impairment is a common and debilitating symptom in multiple sclerosis (MS). There is limited evidence that disease-modifying therapies are effective in treating cognitive dysfunction. Cognitive rehabilitation is a promising approach to treat cognitive dysfunction in MS, gaining empirical support over the last 10 years. The current review will provide a brief overview of cognitive rehabilitation in MS. Overall, there is evidence that cognitive rehabilitation programs (either restorative or compensatory) are efficacious in treating MS-related cognitive dysfunction. Clinicians should consider this low-cost, low-risk, yet effective treatment approach for their patients.",
+    "press_text": "19East Hanover, NJ. August 19, 2021. In a review of recent literature, a team of researchers from Kessler Foundation conclude that cognitive rehabilitation programs are efficacious in treating multiple sclerosis-related cognitive dysfunction, and urge clinicians to consider this low-cost, low-risk, yet effective treatment approach for their patients.\n\nThe article, \u201cNeurological update: cognitive rehabilitation in multiple sclerosis\u201d (doi: 10.1007/s00415-021-10618-2) was published in Journal of Neurology on May 24, 2021. The authors are Michelle H. Chen, PhD, Nancy D. Chiaravalloti, PhD, and John DeLuca, PhD, of Kessler Foundation. The authors have academic appointments at Rutgers New Jersey Medical School.\n\nCognitive impairment is a common and debilitating symptom of multiple sclerosis (MS), affecting as many as two-thirds of people with the disease. Symptoms of cognitive impairment vary among individuals, but often include slow information processing speed and inefficient learning and memory. Such deficits can be extremely disruptive to everyday life, affecting a person\u2019s ability to manage their disease, complete commonplace errands, and maintain employment. Unfortunately, there is no gold-standard treatment for MS-related cognitive impairment, as medications approved to treat MS have shown limited efficacy in treating cognitive dysfunction.\n\nOne promising treatment approach is cognitive rehabilitation, in which behavioral interventions are used to improve cognition. There are two general approaches to cognitive rehabilitation: restorative and compensatory. Restorative cognitive rehabilitation (also known as cognitive remediation) aims to reinforce, strengthen, and recover cognitive skills, typically through repetitive cognitive exercises using computer-assisted paradigms. In contrast, compensatory cognitive rehabilitation does not aim to restore lost cognitive skills. Rather, it helps patients compensate for their cognitive difficulties using various strategies such as visualization and reminders.\n\nIn their review, the Kessler team summarized the current state of cognitive rehabilitation research, both restorative and compensatory, among people with MS. Based on available evidence, they suggest that cognitive rehabilitation is an effective approach to improving MS-related cognitive impairment, as demonstrated by 81 published studies, most of which were published since 2011.\n\n\u201cCognitive rehabilitation should be part of a comprehensive treatment plan for people with MS who experience cognitive deficits,\u201d said co-author Dr. DeLuca, Senior Vice President for Research and Training at Kessler Foundation. \u201cGiven the lack of approved pharmacological treatments, behavioral approaches are the best treatment options that clinicians can currently offer,\u201d he stressed. \u201cPatients generally report enjoying treatment, which would be conducive to compliance. Furthermore, computer-based treatments can be easily delivered at home, making this low-cost effective intervention more convenient and accessible to individuals in need.\u201d"
+   },
+   "paper_b": {
+    "doi": "10.1523/jneurosci.2506-18.2019",
+    "euid": "606960",
+    "abstract": "Obesity and insulin resistance elicit blood\u2013brain barrier (BBB) breakdown in humans and animal models, but the relative contributions of the two pathologies remain poorly understood. These studies initially addressed the temporal progression of cerebrovascular dysfunction relative to dietary obesity or diet-induced insulin resistance in male mice. Obesity increased BBB permeability to the low molecular weight fluorophore sodium fluorescein (NaFl), whereas diet-induced insulin resistance increased permeability to both NaFl and Evans blue, which forms a high molecular weight complex with serum albumin. Serial section transmission electron microscopy analysis of hippocampal capillaries revealed that diabetes promotes involution of tight junctions, fenestration of endothelial cells, and pericyte regression. Chronic activation of adenosine receptor 2a (Adora2a) erodes tight junctions between endothelial cells of the cerebral vasculature in other models of chronic neuropathology, and we observed that acute Adora2a antagonism normalized BBB permeability in wild-type mice with diet-induced insulin resistance. Experiments in mice with inducible deletion of Adora2a in endothelial cells revealed protection against BBB breakdown with diet-induced insulin resistance, despite comparable metabolic dysfunction relative to nontransgenic littermates. Protection against BBB breakdown was associated with decreased vascular inflammation, recovery of hippocampal synaptic plasticity, and restoration of hippocampus-dependent memory. These findings indicate that Adora2a-mediated signaling in vascular endothelial cells disrupts the BBB in dietary obesity, and implicate cerebrovascular dysfunction as the underlying mechanism for deficits in synaptic plasticity and cognition with obesity and insulin resistance. STATEMENT The blood\u2013brain barrier (BBB) restricts the entry of circulating factors into the brain, but obesity promotes BBB breakdown in humans and animal models. We used transgenic mice with resistance to BBB breakdown to investigate the role of neurovascular dysfunction in high-fat diet (HFD)-induced cognitive impairment. Transgenic mice with inducible ablation of Adora2a in endothelial cells were protected against BBB breakdown on HFD, despite comparable metabolic impairments relative to normal mice. Transgenic mice were also resistant to HFD-induced cognitive dysfunction and were protected against deficits in hippocampal synaptic plasticity. These findings indicate that Adora2a-mediated signaling in endothelial cells mediates obesity-induced BBB breakdown, and implicate cerebrovascular dysfunction as the mechanism for deficits in synaptic plasticity and cognition with obesity and diabetes."
+   }
+  },
+  {
+   "shared": [
+    "cognitive performance (HAS_OUTCOME)"
+   ],
+   "paper_a": {
+    "doi": "10.3233/jad-210502",
+    "euid": "944307",
+    "abstract": "Hispanics in the United States are disproportionately affected by Alzheimer's disease and related dementias. Little is known about the impact of acculturation on cognitive performance. This study examined the association between acculturation and cognitive performance among older Hispanics. We analyzed cross-sectional data of 616 Hispanic participants in the National Health and Nutrition Examination Survey (NHANES) 2011-2014 [average age = 67.15 years, %Female = 51.46, %less than high-school graduate = 52.60]. Cognitive performance was measured by two neuropsychological tests: Animal Fluency Test (AFT) and Digit Symbol Substitution Test (DSST). We used two single-item proxy measures to quantify acculturation: nativity status (non-US-born residing < 15 years in the US (low acculturation), non-US-born residing \u226515 years in the US, and US-born (high acculturation)); and language acculturation (only/mostly Spanish (low acculturation), Spanish and English, only/mostly English (high acculturation)). We used adjusted linear regression to evaluate associations between acculturation and cognitive performance. Results indicated poorer cognitive performance among the low-acculturated groups for both nativity and linguistic measures. Participants who were non-US-born living \u226515 years (p = 0.02) and speaking only/mostly Spanish or Spanish and English (p = 0.01 and 0.006 respectively) had significantly lower AFT scores compared to US-born and only/mostly English-speaking groups. Participants who were non-US-born living < 15 years (p < 0.0001) or non-US-born living \u226515 years (p < 0.0001) and speaking only/mostly Spanish (p = 0.0008) scored lower on the DSST than the US-born and only/mostly English-speaking participants. In summary, low acculturation is associated with poorer cognitive performance among older Hispanics. Acculturation might be an important attribute to help understand cognitive decline and dementias among Hispanics.",
+    "press_text": "CHAMPAIGN, Ill. \u2014 A new study on culture and cognition found that long-term Hispanic immigrants who were less acculturated to the U.S. performed significantly worse on cognitive function tests than their highly acculturated peers.\n\nA team of researchers led by scientists at the University of Illinois Urbana-Champaign assessed the acculturation levels and cognitive function of more than 600 Hispanics age 60 or older who were born in or had immigrated to the U.S.\n\nTheir acculturation level was assessed using two measures \u2013 nativity status, which included place of birth and length of residence in the U.S.; and language acculturation, which documented whether participants were bilingual or spoke primarily Spanish or English at home.\n\nHispanic older adults in the study who spoke only or mostly English at home and were born in the U.S. were considered highly acculturated, while immigrants born in other countries and had lived in the U.S. less than 15 years, were bilingual or spoke primarily Spanish at home were considered to be less acculturated.\n\n\u201cOur study confirms the existence of within-group health and sociocultural disparities that are dependent on the degree of acculturation,\u201d said Rifat B. Alam, a graduate student at the U. of I. and first author of the research. \u201cOur findings suggest that low acculturation in terms of both nativity status and language acculturation is associated with lower scores on cognitive performance tests. The study also underscores the complex effects of cultural factors in the development of dementia.\u201d\n\nParticipants\u2019 cognitive performance was measured with two commonly used neuropsychological tests: The Animal Fluency Test, which assesses verbal semantic fluency, a component of executive functioning, by asking participants to recall as many animals as they can within one minute; and the Digit Symbol Substitution Test, a written test that measures attention processing and working memory by having test-takers match a set of symbols to a row of numbers within a two-minute period.\n\nThe AFT can detect mild to severe forms of cognitive impairment while the DSST measures test-takers\u2019 ability to perform everyday activities, skills that are impaired in people with dementia and other mental diseases, according to the study.\n\n\u201cIn the crude models, participants\u2019 scores on these tests were significantly associated with nativity status and language acculturation,\u201d Alam said. \u201cAfter controlling for sociodemographic and health factors, we found that Hispanics who had low levels of acculturation on both nativity status and language showed poorer cognitive performance than their highly acculturated U.S.-born peers.\u201d\n\nHispanics\u2019 risk of developing Alzheimer\u2019s disease is 1.5 times greater than that of non-Hispanic whites in the U.S. Some prior research has attributed this disparity to a greater incidence of diabetes, cardiovascular disease and lifestyle factors such as tobacco use and consumption of junk food \u2013 factors that also have been associated with high acculturation.\n\nHowever, in other studies, high acculturation was associated with greater levels of protective factors such as increased physical activity, health insurance and health care utilization.\n\n\u201cThe role of acculturation is an important factor in the cognitive health of racially and ethnically underrepresented groups that should be explored further,\u201d said kinesiology and community health professor and co-author Andiara Schwingel. \u201cThe migration experiences \u2013 including age at arrival and reasons for migration, socioeconomic disadvantage, social support and bilingualism \u2013 all appear to be important factors that impact cognition.\u201d\n\n\u201cOur research underscores the importance of cultural factors in dementia development and the need for culturally sensitive low-cost programs for Hispanics to mitigate health disparities and address challenges in health practices, such as prioritizing of groups seeking dementia treatment,\u201d Schwingel said.\n\nU. of I. kinesiology and community health professors Chelsea R. Singleton and Susan Agui\u00f1aga, and Graduate College dean Wojtek Chodzko-Zajko were co-authors, along with Dr. Nilufer A. Jahan, then a professor of geriatric and organic psychiatry at the National Institute of Mental Health in Dhaka, Bangladesh.\n\nU. of I. then-doctoral student Adeyosola Oke also co-wrote the study."
+   },
+   "paper_b": {
+    "doi": "10.3389/fendo.2021.660181",
+    "euid": "509020",
+    "abstract": "Increasing evidence indicates that physical activity and exercise training may delay or prevent the onset of Alzheimer\u2019s disease (AD). However, systemic biomarkers that can measure exercise effects on brain function and that link to relevant metabolic responses are lacking. To begin to address this issue, we utilized blood samples of 23 asymptomatic late middle-aged adults, with familial and genetic risk for AD (mean age 65 years old, 50% female) who underwent 26 weeks of supervised treadmill training. Systemic biomarkers implicated in learning and memory, including the myokine Cathepsin B (CTSB), brain-derived neurotrophic factor (BDNF), and klotho, as well as metabolomics were evaluated. Here we show that aerobic exercise training increases plasma CTSB and that changes in CTSB, but not BDNF or klotho, correlate with cognitive performance. BDNF levels decreased with exercise training. Klotho levels were unchanged by training, but closely associated with change in VO2peak. Metabolomic analysis revealed increased levels of polyunsaturated free fatty acids (PUFAs), reductions in ceramides, sphingo- and phospholipids, as well as changes in gut microbiome metabolites and redox homeostasis, with exercise. Multiple metabolites (~30%) correlated with changes in BDNF, but not CSTB or klotho. The positive association between CTSB and cognition, and the modulation of lipid metabolites implicated in dementia, support the beneficial effects of exercise training on brain function. Overall, our analyses indicate metabolic regulation of exercise-induced plasma BDNF changes and provide evidence that CTSB is a marker of cognitive changes in late middle-aged adults at risk for dementia."
+   }
+  }
+ ],
+ "aggregate": {
+  "by_year": [
+   {
+    "year": "2017",
+    "releases": 2,
+    "scored": 7,
+    "overstated": 1,
+    "aligned": 3,
+    "understated": 3
+   },
+   {
+    "year": "2018",
+    "releases": 55,
+    "scored": 142,
+    "overstated": 30,
+    "aligned": 93,
+    "understated": 19
+   },
+   {
+    "year": "2019",
+    "releases": 70,
+    "scored": 188,
+    "overstated": 35,
+    "aligned": 133,
+    "understated": 20
+   },
+   {
+    "year": "2020",
+    "releases": 58,
+    "scored": 149,
+    "overstated": 26,
+    "aligned": 108,
+    "understated": 15
+   },
+   {
+    "year": "2021",
+    "releases": 67,
+    "scored": 206,
+    "overstated": 35,
+    "aligned": 145,
+    "understated": 26
+   },
+   {
+    "year": "2022",
+    "releases": 46,
+    "scored": 133,
+    "overstated": 35,
+    "aligned": 88,
+    "understated": 10
+   },
+   {
+    "year": "2023",
+    "releases": 62,
+    "scored": 172,
+    "overstated": 17,
+    "aligned": 128,
+    "understated": 27
+   },
+   {
+    "year": "2024",
+    "releases": 55,
+    "scored": 162,
+    "overstated": 22,
+    "aligned": 123,
+    "understated": 17
+   },
+   {
+    "year": "2025",
+    "releases": 17,
+    "scored": 49,
+    "overstated": 6,
+    "aligned": 36,
+    "understated": 7
+   }
+  ],
+  "by_institution": [
+   {
+    "institution": "Boston University",
+    "releases": 4,
+    "scored": 13,
+    "overstated": 3,
+    "aligned": 10,
+    "understated": 0
+   },
+   {
+    "institution": "Brigham and Women's Hospital",
+    "releases": 3,
+    "scored": 12,
+    "overstated": 2,
+    "aligned": 10,
+    "understated": 0
+   },
+   {
+    "institution": "Broad Institute",
+    "releases": 4,
+    "scored": 9,
+    "overstated": 3,
+    "aligned": 6,
+    "understated": 0
+   },
+   {
+    "institution": "Children's Hospital of Philadelphia",
+    "releases": 3,
+    "scored": 15,
+    "overstated": 1,
+    "aligned": 14,
+    "understated": 0
+   },
+   {
+    "institution": "Columbia University",
+    "releases": 3,
+    "scored": 5,
+    "overstated": 3,
+    "aligned": 2,
+    "understated": 0
+   },
+   {
+    "institution": "Cornell University",
+    "releases": 3,
+    "scored": 7,
+    "overstated": 4,
+    "aligned": 3,
+    "understated": 0
+   },
+   {
+    "institution": "Duke University",
+    "releases": 5,
+    "scored": 13,
+    "overstated": 0,
+    "aligned": 10,
+    "understated": 3
+   },
+   {
+    "institution": "Harvard University",
+    "releases": 10,
+    "scored": 24,
+    "overstated": 4,
+    "aligned": 19,
+    "understated": 1
+   },
+   {
+    "institution": "Korea Advanced Institute of Science and Technology",
+    "releases": 3,
+    "scored": 6,
+    "overstated": 2,
+    "aligned": 4,
+    "understated": 0
+   },
+   {
+    "institution": "Lund University",
+    "releases": 3,
+    "scored": 9,
+    "overstated": 3,
+    "aligned": 6,
+    "understated": 0
+   },
+   {
+    "institution": "Max Planck Institute for Human Cognitive and Brain Sciences",
+    "releases": 3,
+    "scored": 4,
+    "overstated": 1,
+    "aligned": 3,
+    "understated": 0
+   },
+   {
+    "institution": "Medical University of South Carolina",
+    "releases": 3,
+    "scored": 5,
+    "overstated": 0,
+    "aligned": 5,
+    "understated": 0
+   },
+   {
+    "institution": "New York University",
+    "releases": 3,
+    "scored": 4,
+    "overstated": 2,
+    "aligned": 2,
+    "understated": 0
+   },
+   {
+    "institution": "Northwestern University",
+    "releases": 3,
+    "scored": 4,
+    "overstated": 1,
+    "aligned": 3,
+    "understated": 0
+   },
+   {
+    "institution": "RIKEN Center for Brain Science",
+    "releases": 3,
+    "scored": 12,
+    "overstated": 3,
+    "aligned": 5,
+    "understated": 4
+   },
+   {
+    "institution": "Ruhr University Bochum",
+    "releases": 3,
+    "scored": 5,
+    "overstated": 1,
+    "aligned": 2,
+    "understated": 2
+   },
+   {
+    "institution": "Rutgers, The State University of New Jersey",
+    "releases": 6,
+    "scored": 15,
+    "overstated": 4,
+    "aligned": 10,
+    "understated": 1
+   },
+   {
+    "institution": "Salk Institute for Biological Studies",
+    "releases": 3,
+    "scored": 7,
+    "overstated": 2,
+    "aligned": 5,
+    "understated": 0
+   },
+   {
+    "institution": "UK Dementia Research Institute",
+    "releases": 3,
+    "scored": 3,
+    "overstated": 0,
+    "aligned": 3,
+    "understated": 0
+   },
+   {
+    "institution": "University of California, Irvine",
+    "releases": 4,
+    "scored": 8,
+    "overstated": 4,
+    "aligned": 4,
+    "understated": 0
+   },
+   {
+    "institution": "University of California, Los Angeles",
+    "releases": 4,
+    "scored": 15,
+    "overstated": 3,
+    "aligned": 11,
+    "understated": 1
+   },
+   {
+    "institution": "University of California, San Francisco",
+    "releases": 3,
+    "scored": 8,
+    "overstated": 2,
+    "aligned": 6,
+    "understated": 0
+   },
+   {
+    "institution": "University of Cambridge",
+    "releases": 6,
+    "scored": 18,
+    "overstated": 0,
+    "aligned": 16,
+    "understated": 2
+   },
+   {
+    "institution": "University of Chicago",
+    "releases": 3,
+    "scored": 5,
+    "overstated": 0,
+    "aligned": 4,
+    "understated": 1
+   },
+   {
+    "institution": "University of Copenhagen",
+    "releases": 3,
+    "scored": 12,
+    "overstated": 1,
+    "aligned": 11,
+    "understated": 0
+   },
+   {
+    "institution": "University of Florida",
+    "releases": 3,
+    "scored": 4,
+    "overstated": 1,
+    "aligned": 3,
+    "understated": 0
+   },
+   {
+    "institution": "University of Helsinki",
+    "releases": 3,
+    "scored": 5,
+    "overstated": 2,
+    "aligned": 2,
+    "understated": 1
+   },
+   {
+    "institution": "University of Illinois Urbana-Champaign",
+    "releases": 3,
+    "scored": 10,
+    "overstated": 1,
+    "aligned": 5,
+    "understated": 4
+   },
+   {
+    "institution": "University of Michigan",
+    "releases": 7,
+    "scored": 21,
+    "overstated": 1,
+    "aligned": 19,
+    "understated": 1
+   },
+   {
+    "institution": "University of Pittsburgh",
+    "releases": 5,
+    "scored": 7,
+    "overstated": 1,
+    "aligned": 5,
+    "understated": 1
+   },
+   {
+    "institution": "University of Toronto",
+    "releases": 6,
+    "scored": 20,
+    "overstated": 1,
+    "aligned": 15,
+    "understated": 4
+   },
+   {
+    "institution": "University of Zurich",
+    "releases": 3,
+    "scored": 12,
+    "overstated": 2,
+    "aligned": 8,
+    "understated": 2
+   },
+   {
+    "institution": "Washington University in St. Louis",
+    "releases": 3,
+    "scored": 11,
+    "overstated": 0,
+    "aligned": 9,
+    "understated": 2
+   }
+  ],
+  "by_entity": [
+   {
+    "entity": "Alzheimer's disease",
+    "role": "exposure",
+    "releases": 6,
+    "scored": 5,
+    "overstated": 2,
+    "aligned": 3,
+    "understated": 0
+   },
+   {
+    "entity": "Alzheimer's disease",
+    "role": "outcome",
+    "releases": 9,
+    "scored": 11,
+    "overstated": 1,
+    "aligned": 8,
+    "understated": 2
+   },
+   {
+    "entity": "COVID-19",
+    "role": "exposure",
+    "releases": 11,
+    "scored": 29,
+    "overstated": 7,
+    "aligned": 22,
+    "understated": 0
+   },
+   {
+    "entity": "Cognition",
+    "role": "outcome",
+    "releases": 14,
+    "scored": 16,
+    "overstated": 2,
+    "aligned": 13,
+    "understated": 1
+   },
+   {
+    "entity": "Cognitive Dysfunction",
+    "role": "exposure",
+    "releases": 1,
+    "scored": 1,
+    "overstated": 0,
+    "aligned": 1,
+    "understated": 0
+   },
+   {
+    "entity": "Cognitive Dysfunction",
+    "role": "outcome",
+    "releases": 23,
+    "scored": 24,
+    "overstated": 3,
+    "aligned": 17,
+    "understated": 4
+   },
+   {
+    "entity": "Parkinson's disease",
+    "role": "exposure",
+    "releases": 5,
+    "scored": 5,
+    "overstated": 0,
+    "aligned": 5,
+    "understated": 0
+   },
+   {
+    "entity": "Parkinson's disease",
+    "role": "outcome",
+    "releases": 8,
+    "scored": 4,
+    "overstated": 0,
+    "aligned": 2,
+    "understated": 2
+   },
+   {
+    "entity": "Sleep",
+    "role": "exposure",
+    "releases": 6,
+    "scored": 12,
+    "overstated": 4,
+    "aligned": 7,
+    "understated": 1
+   },
+   {
+    "entity": "Sleep",
+    "role": "outcome",
+    "releases": 4,
+    "scored": 6,
+    "overstated": 2,
+    "aligned": 2,
+    "understated": 2
+   },
+   {
+    "entity": "aging",
+    "role": "exposure",
+    "releases": 6,
+    "scored": 18,
+    "overstated": 1,
+    "aligned": 16,
+    "understated": 1
+   },
+   {
+    "entity": "dementia",
+    "role": "exposure",
+    "releases": 1,
+    "scored": 0,
+    "overstated": 0,
+    "aligned": 0,
+    "understated": 0
+   },
+   {
+    "entity": "dementia",
+    "role": "outcome",
+    "releases": 14,
+    "scored": 16,
+    "overstated": 1,
+    "aligned": 15,
+    "understated": 0
+   },
+   {
+    "entity": "depressive disorder",
+    "role": "exposure",
+    "releases": 3,
+    "scored": 4,
+    "overstated": 0,
+    "aligned": 2,
+    "understated": 2
+   },
+   {
+    "entity": "depressive disorder",
+    "role": "outcome",
+    "releases": 6,
+    "scored": 11,
+    "overstated": 2,
+    "aligned": 8,
+    "understated": 1
+   },
+   {
+    "entity": "long COVID",
+    "role": "exposure",
+    "releases": 5,
+    "scored": 5,
+    "overstated": 2,
+    "aligned": 3,
+    "understated": 0
+   },
+   {
+    "entity": "long COVID",
+    "role": "outcome",
+    "releases": 9,
+    "scored": 26,
+    "overstated": 5,
+    "aligned": 18,
+    "understated": 3
+   }
+  ]
+ },
+ "global": [
+  {
+   "community_id": 34,
+   "title": "Cortisol levels associated with acute myocardial infarction and dscaml1 deficiency",
+   "dois": [
+    "10.1038/s41598-020-80559-9",
+    "10.3389/fcell.2023.1113675"
+   ],
+   "abstracts": {
+    "10.1038/s41598-020-80559-9": "Long term stress exposure is typical for modern societies and might trigger different diseases. This case\u2013control study reveals that persons who had suffered an acute myocardial infarction (AMI) had elevated cortisol concentrations in the month before the acute event. Middle-aged patients admitted to cardiology clinics with acute myocardial infarction (AMI) (n = 174) were compared to 3156 controls from a population-based cohort in southeast Sweden. The median Hair Cortisol Concentrations (HCC) for those who had suffered an AMI was 53.2 pg/mg compared to 22.2 pg/mg for the control group (p < 0.001). In bivariate analysis, higher levels of HCC were strongly (OR = 5.69) and statistically significantly associated with current AMI status. The discrimination of cases with AMI from controls remained statistically significant (OR = 5.04) even after controlling for established cardiovascular risk factors in a multivariate analysis. Middle-aged persons with acute myocardial infarction had significantly elevated cortisol levels during the month before the cardiac event. This was evident for both men and women. The biomarker cortisol concentration was independently and statistically significantly related to AMI. Chronic stress seems to be a new promising risk factor for AMI.",
+    "10.3389/fcell.2023.1113675": "The corticotropin-releasing hormone (CRH)-expressing neurons in the hypothalamus are critical regulators of the neuroendocrine stress response pathway, known as the hypothalamic-pituitary-adrenal (HPA) axis. As developmental vulnerabilities of CRH neurons contribute to stress-associated neurological and behavioral dysfunctions, it is critical to identify the mechanisms underlying normal and abnormal CRH neuron development. Using zebrafish, we identified Down syndrome cell adhesion molecule like-1 (dscaml1) as an integral mediator of CRH neuron development and necessary for establishing normal stress axis function. In dscaml1 mutant animals, hypothalamic CRH neurons had higher crhb (the CRH homolog in zebrafish) expression, increased cell number, and reduced cell death compared to wild-type controls. Physiologically, dscaml1 mutant animals had higher baseline stress hormone (cortisol) levels and attenuated responses to acute stressors. Together, these findings identify dscaml1 as an essential factor for stress axis development and suggest that HPA axis dysregulation may contribute to the etiology of human DSCAML1-linked neuropsychiatric disorders."
+   }
+  },
+  {
+   "community_id": 83,
+   "title": "Axon pathology and axon length across concussion and motor neuron disease",
+   "dois": [
+    "10.1007/s00401-020-02133-x",
+    "10.1007/s00401-024-02735-9"
+   ],
+   "abstracts": {
+    "10.1007/s00401-020-02133-x": "In amyotrophic lateral sclerosis (ALS) and spinal muscular atrophy (SMA), spinal and lower brainstem motor neurons degenerate, but some motor neuron subtypes are spared, including oculomotor neurons (OMNs). The mechanisms responsible for this selective degeneration are largely unknown, but the molecular signatures of resistant and vulnerable motor neurons are distinct and offer clues to neuronal resilience and susceptibility. Here, we demonstrate that healthy OMNs preferentially express Synaptotagmin 13 (SYT13) compared to spinal motor neurons. In end-stage ALS patients, SYT13 is enriched in both OMNs and the remaining relatively resilient spinal motor neurons compared to controls. Overexpression of SYT13 in ALS and SMA patient motor neurons in vitro improves their survival and increases axon lengths. Gene therapy with Syt13 prolongs the lifespan of ALS mice by 14% and SMA mice by 50% by preserving motor neurons and delaying muscle denervation. SYT13 decreases endoplasmic reticulum stress and apoptosis of motor neurons, both in vitro and in vivo. Thus, SYT13 is a resilience factor that can protect motor neurons and a candidate therapeutic target across motor neuron diseases.",
+    "10.1007/s00401-024-02735-9": "Although human females appear be at a higher risk of concussion and suffer worse outcomes than males, underlying mechanisms remain unclear. With increasing recognition that damage to white matter axons is a key pathologic substrate of concussion, we used a clinically relevant swine model of concussion to explore potential sex differences in the extent of axonal pathologies. At 24 h post-injury, female swine displayed a greater number of swollen axonal profiles and more widespread loss of axonal sodium channels than males. Axon degeneration for both sexes appeared to be related to individual axon architecture, reflected by a selective loss of small caliber axons after concussion. However, female brains had a higher percentage of small caliber axons, leading to more extensive axon loss after injury compared to males. Accordingly, sexual dimorphism in axonal size is associated with more extensive axonal pathology in females after concussion, which may contribute to worse outcomes."
+   }
+  },
+  {
+   "community_id": 29,
+   "title": "Ageing and reduced brain fluid clearance and glycocalyx dysregulation",
+   "dois": [
+    "10.1038/s41586-019-1419-5",
+    "10.1038/s41586-025-08589-9"
+   ],
+   "abstracts": {
+    "10.1038/s41586-019-1419-5": "Recent work has shown that meningeal lymphatic vessels (mLVs), mainly in the dorsal part of the skull, are involved in the clearance of cerebrospinal fluid (CSF), but the precise route of CSF drainage is still unknown. Here we reveal the importance of mLVs in the basal part of the skull for this process by visualizing their distinct anatomical location and characterizing their specialized morphological features, which facilitate the uptake and drainage of CSF. Unlike dorsal mLVs, basal mLVs have lymphatic valves and capillaries located adjacent to the subarachnoid space in mice. We also show that basal mLVs are hotspots for the clearance of CSF macromolecules and that both mLV integrity and CSF drainage are impaired with ageing. Our findings should increase the understanding of how mLVs contribute to the neuropathophysiological processes that are associated with ageing.",
+    "10.1038/s41586-025-08589-9": "The blood\u2013brain barrier (BBB) is highly specialized to protect the brain from harmful circulating factors in the blood and maintain brain homeostasis1,2. The brain endothelial glycocalyx layer, a carbohydrate-rich meshwork composed primarily of proteoglycans, glycoproteins and glycolipids that coats the BBB lumen, is a key structural component of the BBB3,4. This layer forms the first interface between the blood and brain vasculature, yet little is known about its composition and roles in supporting BBB function in homeostatic and diseased states. Here we find that the brain endothelial glycocalyx is highly dysregulated during ageing and neurodegenerative disease. We identify significant perturbation in an underexplored class of densely O-glycosylated proteins known as mucin-domain glycoproteins. We demonstrate that ageing- and disease-associated aberrations in brain endothelial mucin-domain glycoproteins lead to dysregulated BBB function and, in severe cases, brain haemorrhaging in mice. Finally, we demonstrate that we can improve BBB function and reduce neuroinflammation and cognitive deficits in aged mice by restoring core 1 mucin-type O-glycans to the brain endothelium using adeno-associated viruses. Cumulatively, our findings provide a detailed compositional and structural mapping of the ageing brain endothelial glycocalyx layer and reveal important consequences of ageing- and disease-associated glycocalyx dysregulation on BBB integrity and brain health."
+   }
+  },
+  {
+   "community_id": 5,
+   "title": "2-Deoxyglucose and CLC-3 disruption linked to reduced epileptiform activity",
+   "dois": [
+    "10.1172/jci.insight.126506",
+    "10.1186/s13041-019-0465-0"
+   ],
+   "abstracts": {
+    "10.1172/jci.insight.126506": "Traumatic brain injury (TBI) causes cortical dysfunction and can lead to posttraumatic epilepsy. Multiple studies demonstrate that GABAergic inhibitory network function is compromised following TBI, which may contribute to hyperexcitability and motor, behavioral, and cognitive deficits. Preserving the function of GABAergic interneurons, therefore, is a rational therapeutic strategy to preserve cortical function after TBI and prevent long-term clinical complications. Here, we explored an approach based on the ketogenic diet, a neuroprotective and anticonvulsant dietary therapy that results in reduced glycolysis and increased ketosis. Utilizing a pharmacologic inhibitor of glycolysis (2-deoxyglucose, or 2-DG), we found that acute in vitro application of 2-DG decreased the excitability of excitatory neurons, but not inhibitory interneurons, in cortical slices from naive mice. Employing the controlled cortical impact (CCI) model of TBI in mice, we found that in vitro 2-DG treatment rapidly attenuated epileptiform activity seen in acute cortical slices 3\u20135 weeks after TBI. One week of in vivo 2-DG treatment immediately after TBI prevented the development of epileptiform activity, restored excitatory and inhibitory synaptic activity, and attenuated the loss of parvalbumin-expressing inhibitory interneurons. In summary, 2-DG may have therapeutic potential to restore network function following TBI.",
+    "10.1186/s13041-019-0465-0": "Neonatal seizures are different from adult seizures, and many antiepileptic drugs that are effective in adults often fail to treat neonates. Here, we report that gluconate inhibits neonatal seizure by inhibiting CLC-3 chloride channels. We detect a voltage-dependent outward rectifying Cl- current mediated by CLC-3 Cl- channels in early developing brains but not adult mouse brains. Blocking CLC-3 Cl- channels by gluconate inhibits seizure activity both in neonatal brain slices and in neonatal animals with in vivo EEG recordings. Consistently, neonatal neurons of CLC-3 knockout mice lack the outward rectifying Cl- current and show reduced epileptiform activity upon stimulation. Mechanistically, we demonstrate that activation of CLC-3 Cl- channels alters intracellular Cl- homeostasis and enhances GABA excitatory activity. Our studies suggest that gluconate can suppress neonatal seizure activities through inhibiting CLC-3 Cl- channels in developing brains."
+   }
+  },
+  {
+   "community_id": 76,
+   "title": "Frontal and medial temporal neural activity linked to moral and perceptual responses",
+   "dois": [
+    "10.1038/s41467-018-03749-0",
+    "10.3389/fnint.2017.00034"
+   ],
+   "abstracts": {
+    "10.1038/s41467-018-03749-0": "Identifying the neuronal basis of spontaneous changes in conscious experience in the absence of changes in the external environment is a major challenge. Binocular rivalry, in which two stationary monocular images lead to continuously changing perception, provides a unique opportunity to address this issue. We studied the activity of human single neurons in the medial temporal and frontal lobes while patients were engaged in binocular rivalry. Here we report that internal changes in the content of perception are signaled by very early (~-2000 ms) nonselective medial frontal activity, followed by selective activity of medial temporal lobe neurons that precedes the perceptual change by ~1000 ms. Such early activations are not found for externally driven perceptual changes. These results suggest that a medial fronto-temporal network may be involved in the preconscious internal generation of perceptual transitions.",
+    "10.3389/fnint.2017.00034": "The dual process model of moral decision-making suggests that decisions to reject causing harm on moral dilemmas (where causing harm saves lives) reflect concern for others. Recently, some theorists have suggested such decisions actually reflect self-focused concern about causing harm, rather than witnessing others suffering. We examined brain activity while participants witnessed needles pierce another person\u2019s hand, versus similar non-painful stimuli. More than a month later, participants completed moral dilemmas where causing harm either did or did not maximize outcomes. We employed process dissociation to independently assess harm-rejection (deontological) and outcome-maximization (utilitarian) response tendencies. Activity in the posterior inferior frontal cortex (pIFC) while participants witnessed others in pain predicted deontological, but not utilitarian, response tendencies. Previous brain stimulation studies have shown that the pIFC seems crucial for sensorimotor representations of observed harm. Hence, these findings suggest that deontological response tendencies reflect genuine other-oriented concern grounded in sensorimotor representations of harm."
+   }
+  }
+ ]
+}

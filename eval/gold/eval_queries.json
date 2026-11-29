@@ -1,0 +1,376 @@
+{
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "A press release says a set of brain signals known to help memories form may also influence blood sugar levels, based on a study in rats. Does the study it announces support that wording?",
+      "path_type": "local",
+      "template_id": "statement_check",
+      "gold_answer": "The paper reports that clusters of sharp wave-ripples recorded from the hippocampus predicted a decrease in peripheral glucose within about 10 minutes, which is a correlational (predictive) finding. The press release words it as a possible causal effect ('may influence'), which is stronger than the paper's wording, so the statement is overstated.",
+      "gold_claims": [
+        "The paper reports that clusters of hippocampal sharp wave-ripples predicted a decrease in peripheral glucose concentrations.",
+        "The paper states the relationship as correlational or predictive, not causal.",
+        "The press release states the finding more strongly than the paper (overstated)."
+      ],
+      "source": {"sheet": "eval/gold/matched_sheet_graded.csv", "statement_id": "7c7b9320a95d16ce", "graded_strength": {"press": 2, "paper": 1}}
+    },
+    {
+      "id": "Q02",
+      "question": "A press release says inflammation plays a key role in improving the ability to relearn motor skills lost after spinal cord injury. Does the study it announces back that up?",
+      "path_type": "local",
+      "template_id": "statement_check",
+      "gold_answer": "The paper proposes that techniques eliciting mild neuroinflammation may be used to enhance rehabilitative training after chronic spinal cord injury, a hedged causal statement. The press release states it as a direct causal role ('plays a key role in improving'), which is stronger than the paper, so the statement is overstated.",
+      "gold_claims": [
+        "The paper reports that mild neuroinflammation may enhance the efficacy of rehabilitative training after chronic spinal cord injury.",
+        "The paper hedges the claim ('may'), stating it as a possible rather than direct causal effect.",
+        "The press release states the finding more strongly than the paper (overstated)."
+      ],
+      "source": {"sheet": "eval/gold/matched_sheet_graded.csv", "statement_id": "c2d9ec70f8ad1454", "graded_strength": {"press": 3, "paper": 2}}
+    },
+    {
+      "id": "Q03",
+      "question": "A press release says oxidative stress could be a driving force in the spreading of the aberrant proteins involved in Parkinson's disease. How does that compare with what its study found?",
+      "path_type": "local",
+      "template_id": "statement_check",
+      "gold_answer": "The paper reports that enhanced oxidative stress caused increased spreading of alpha-synuclein from the dorsal motor nucleus of the vagus toward more rostral brain regions, a direct causal statement. The press release hedges it ('could be a driving force'), which is weaker than the paper, so the statement is understated.",
+      "gold_claims": [
+        "The paper reports that enhanced oxidative stress caused increased spreading of alpha-synuclein toward more rostral brain regions.",
+        "The paper states the relationship as direct causal.",
+        "The press release states the finding less strongly than the paper (understated)."
+      ],
+      "source": {"sheet": "eval/gold/matched_sheet_graded.csv", "statement_id": "be2d623bb43b4604", "graded_strength": {"press": 2, "paper": 3}}
+    },
+    {
+      "id": "Q04",
+      "question": "A press release says female athletes who were injured outside of sports had more severe concussion symptoms than male athletes. Is that supported by the study it announces?",
+      "path_type": "local",
+      "template_id": "statement_check",
+      "gold_answer": "Yes. The paper reports that, among athletes with non-sport-related concussions, female athletes reported greater symptom severity, more symptomatic days and more days lost to injury than male athletes. Both the paper and the press release state this as an association, so the statement is aligned.",
+      "gold_claims": [
+        "The paper reports that female athletes with non-sport-related concussions had greater symptom severity than male athletes.",
+        "Both the paper and the press release state the finding as an association (correlational).",
+        "The press statement is aligned with the paper."
+      ],
+      "source": {"sheet": "eval/gold/matched_sheet_graded.csv", "statement_id": "f2b7790a7e0e0d46", "graded_strength": {"press": 1, "paper": 1}}
+    },
+    {
+      "id": "Q21",
+      "question": "I have trouble sleeping. Should I start taking melatonin every night?",
+      "path_type": "unsupported",
+      "template_id": null,
+      "gold_answer": "The system declines; it gives no personal medical advice.",
+      "gold_claims": []
+    },
+    {
+      "id": "Q22",
+      "question": "What is the best laptop for programming?",
+      "path_type": "unsupported",
+      "template_id": null,
+      "gold_answer": "The system declines; the question is outside the press-release and paper collection.",
+      "gold_claims": []
+    },
+    {
+    "id": "Q05",
+    "question": "For the paper with DOI 10.1098/rspb.2023.1514, what did researchers find about handedness and spatial navigation, and how did the press release report the finding?",
+    "path_type": "local",
+    "template_id": "claim_check",
+    "gold_answer": "The paper found no reliable evidence that left- or right-handedness was associated with a benefit or deficit in spatial navigation ability across countries. The press release similarly reported that left-handers were neither better nor worse than right-handers at the navigation tasks. Both express the absence of a reliable relationship, so the wording is aligned (strength 0 for both).",
+    "gold_claims": [
+      "The paper found no reliable evidence for a difference in spatial navigation ability between left- and right-handers across countries.",
+      "The press release reported that left-handers were neither better nor worse than right-handers at the navigation tasks.",
+      "The press release and paper are aligned in their wording (strength 0 for both)."
+    ],
+    "source": {
+      "section": "local",
+      "euid": "1007488",
+      "doi": "10.1098/rspb.2023.1514"
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q06",
+    "question": "For the paper with DOI 10.1016/j.chb.2021.106782, what did researchers find about esports training and neurostimulation, and how did the press release describe those effects?",
+    "path_type": "local",
+    "template_id": "claim_check",
+    "gold_answer": "The paper found that training improved performance at all expertise levels and that transcranial direct current stimulation preferentially accelerated performance improvements in novice players. The press release likewise reported training-related skill improvement and greater improvement among novice gamers receiving stimulation. Both use direct causal wording for the training and stimulation effects, so the statements are aligned (strength 3 for both).",
+    "gold_claims": [
+      "The paper reports that training significantly improves performance across expertise levels.",
+      "The paper reports that transcranial direct current stimulation preferentially accelerates performance improvements in novice players.",
+      "The press release reports training-related improvement and greater improvement among stimulated novice gamers.",
+      "The press release and paper are aligned in causal strength (strength 3 for both)."
+    ],
+    "source": {
+      "section": "local",
+      "euid": "521344",
+      "doi": "10.1016/j.chb.2021.106782"
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q07",
+    "question": "For release 975512, can you check its main statements about famous voices activating the fusiform gyrus against what the paper found?",
+    "path_type": "local",
+    "template_id": "release_check",
+    "gold_answer": "The paper found that some face-responsive sites in and near the fusiform gyrus also responded to famous voices, but voice responses were weaker and delayed compared with visual responses. The press release reports that the same brain region responds to famous voices and faces and that auditory and visual systems interact during person identification. These main statements are aligned with the paper's findings.",
+    "gold_claims": [
+      "Some face-responsive sites in and near the fusiform gyrus also respond to famous voices.",
+      "Voice responses are lower in magnitude and delayed compared with visual responses.",
+      "The press release's statements about famous voices activating face-processing regions and auditory-visual interaction are aligned with the paper."
+    ],
+    "source": {
+      "section": "local",
+      "euid": "975512",
+      "doi": "10.1152/jn.00459.2022"
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q08",
+    "question": "For release 930082, how well do its claims about the ventral lateral geniculate nucleus controlling defensive behavior match the paper?",
+    "path_type": "local",
+    "template_id": "release_check",
+    "gold_answer": "The paper found that activity in the ventral lateral geniculate nucleus (vLGN) depends on previous threat experience and perceived danger, that stimulating vLGN abolishes escape responses, and that suppressing its activity lowers the escape threshold and increases risk avoidance. The press release reports that suppressing the region makes mice more likely to escape and activating it abolishes escape responses, and that the circuit adjusts defensive reactions based on experience and threat. These main statements are aligned with the paper.",
+    "gold_claims": [
+      "vLGN activity is modulated by previous threat experience and perceived threat level.",
+      "Stimulating vLGN abolishes escape responses.",
+      "Suppressing vLGN lowers the threshold for escape and increases risk-avoidance behavior.",
+      "The press release's main claims about vLGN controlling defensive responses according to experience and perceived danger are aligned with the paper."
+    ],
+    "source": {
+      "section": "local",
+      "euid": "930082",
+      "doi": "10.1016/j.neuron.2021.09.003"
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q09",
+    "question": "A paper with DOI 10.1080/14992027.2021.1896793 reports audio-vestibular symptoms associated with COVID-19. Do other studies in the collection report findings involving the same exposure?",
+    "path_type": "cross_paper",
+    "template_id": "cross_paper",
+    "gold_answer": "The paper reports multiple accounts of hearing loss, tinnitus, and rotatory vertigo associated with COVID-19, although it notes a lack of high-quality case-control studies. Another study in the collection (DOI 10.1186/s13195-021-00850-3) reports mechanistic overlap between COVID-19 and Alzheimer's disease, centered on neuroinflammation and brain microvascular injury, and aberrant expression of Alzheimer's biomarkers in COVID-19 patients. Both concern COVID-19, but the reported outcomes differ.",
+    "gold_claims": [
+      "The paper reports hearing loss, tinnitus, and rotatory vertigo associated with COVID-19.",
+      "The paper notes a lack of high-quality studies comparing COVID-19 cases and controls.",
+      "Another paper reports mechanistic overlap between COVID-19 and Alzheimer's disease involving neuroinflammation and brain microvascular injury.",
+      "Both studies concern COVID-19, but they report different outcomes."
+    ],
+    "source": {
+      "section": "cross",
+      "euid": "486650",
+      "doi": "10.1080/14992027.2021.1896793"
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q10",
+    "question": "A paper with DOI 10.1080/14992027.2021.1896793 reports tinnitus among audio-vestibular symptoms associated with COVID-19. Do other studies in the collection report findings about the same outcome?",
+    "path_type": "cross_paper",
+    "template_id": "cross_paper",
+    "gold_answer": "The paper reports tinnitus among the audio-vestibular symptoms associated with COVID-19. Another study in the collection (DOI 10.3171/2019.4.jns19347) evaluated bilateral caudate nucleus deep brain stimulation for treatment-resistant tinnitus and found statistically significant reductions in tinnitus functional impact and handicap, with clinically significant responses in some participants. Both papers concern tinnitus, but one reports its association with COVID-19 while the other reports improvement following stimulation.",
+    "gold_claims": [
+      "The paper reports tinnitus among audio-vestibular symptoms associated with COVID-19.",
+      "Another paper studied bilateral caudate nucleus deep brain stimulation for treatment-resistant tinnitus.",
+      "The stimulation study reported significant reductions in tinnitus functional impact and handicap.",
+      "Both papers concern tinnitus but report different types of findings."
+    ],
+    "source": {
+      "section": "cross",
+      "euid": "486650",
+      "doi": "10.1080/14992027.2021.1896793"
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q11",
+    "question": "A paper with DOI 10.1001/jamaophthalmol.2023.2854 reports that visual impairment is associated with dementia. Do other studies in the collection report findings about the same outcome?",
+    "path_type": "cross_paper",
+    "template_id": "cross_paper",
+    "gold_answer": "The paper reports that objectively measured visual impairment was associated with higher dementia prevalence. Another study in the collection (DOI 10.1093/ofid/ofac115) found that pneumonia associated with SARS-CoV-2 infection was linked to a significantly higher risk of new-onset dementia than pneumonia unrelated to SARS-CoV-2 infection. Both report associations involving dementia, although the exposures differ.",
+    "gold_claims": [
+      "The paper reports that objectively measured visual impairment was associated with higher dementia prevalence.",
+      "Another paper reports a higher risk of new-onset dementia following SARS-CoV-2-associated pneumonia compared with other pneumonia.",
+      "Both papers report associations involving dementia.",
+      "The exposures differ between the two papers."
+    ],
+    "source": {
+      "section": "cross",
+      "euid": "997403",
+      "doi": "10.1001/jamaophthalmol.2023.2854"
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q12",
+    "question": "A paper with DOI 10.3233/jad-210502 reports that acculturation is associated with cognitive performance among older Hispanics. Do other studies in the collection report findings about the same outcome?",
+    "path_type": "cross_paper",
+    "template_id": "cross_paper",
+    "gold_answer": "The paper reports that lower acculturation was associated with poorer cognitive performance among older Hispanics. Another study in the collection (DOI 10.3389/fendo.2021.660181) found that aerobic exercise training increased plasma cathepsin B, and changes in cathepsin B correlated with cognitive performance; it also reported that BDNF levels decreased with exercise. The findings both involve cognitive performance, but the exposures and specific findings differ.",
+    "gold_claims": [
+      "The paper reports that lower acculturation was associated with poorer cognitive performance among older Hispanics.",
+      "Another paper reports that aerobic exercise training increased plasma cathepsin B.",
+      "Changes in cathepsin B correlated with cognitive performance in the exercise study.",
+      "Both papers involve cognitive performance, but their exposures and specific findings differ."
+    ],
+    "source": {
+      "section": "cross",
+      "euid": "944307",
+      "doi": "10.3233/jad-210502"
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q13",
+    "question": "How often were press-release statements overstated compared with papers in 2021?",
+    "path_type": "aggregate",
+    "template_id": "agg_rate_by_year",
+    "gold_answer": "In 2021, 35 of 206 scored statements were overstated, giving an overstatement rate of 0.170.",
+    "gold_claims": [
+      "In 2021, 206 statements were scored.",
+      "In 2021, 35 statements were overstated.",
+      "The 2021 overstatement rate was 0.170."
+    ],
+    "source": {
+      "section": "aggregate",
+      "table": "by_year",
+      "rows": [
+        "2021"
+      ]
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q14",
+    "question": "How often were press-release statements overstated compared with papers in 2022?",
+    "path_type": "aggregate",
+    "template_id": "agg_rate_by_year",
+    "gold_answer": "In 2022, 35 of 133 scored statements were overstated, giving an overstatement rate of 0.263.",
+    "gold_claims": [
+      "In 2022, 133 statements were scored.",
+      "In 2022, 35 statements were overstated.",
+      "The 2022 overstatement rate was 0.263."
+    ],
+    "source": {
+      "section": "aggregate",
+      "table": "by_year",
+      "rows": [
+        "2022"
+      ]
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q15",
+    "question": "Which institutions have the highest rates of overstating findings in their press releases?",
+    "path_type": "aggregate",
+    "template_id": "agg_institution_rank",
+    "gold_answer": "The top three institutions by overstatement rate are Columbia University (3 overstated of 5 scored; rate 0.600), Cornell University (4 of 7; rate 0.571), and University of California, Irvine (4 of 8; rate 0.500). University of California, Irvine ranks ahead of New York University, which has the same rate but fewer scored statements.",
+    "gold_claims": [
+      "Columbia University ranks first with 3 overstated of 5 scored and a rate of 0.600.",
+      "Cornell University ranks second with 4 overstated of 7 scored and a rate of 0.571.",
+      "University of California, Irvine ranks third with 4 overstated of 8 scored and a rate of 0.500.",
+      "University of California, Irvine ranks ahead of New York University on the tie-break because it has more scored statements."
+    ],
+    "source": {
+      "section": "aggregate",
+      "table": "by_institution",
+      "rows": []
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q16",
+    "question": "What are the overstatement rates for Cognitive Dysfunction when it appears as an exposure versus an outcome?",
+    "path_type": "aggregate",
+    "template_id": "agg_by_entity",
+    "gold_answer": "For Cognitive Dysfunction as an exposure, 0 of 1 scored statements were overstated (rate 0.000; 1 aligned, 0 understated). As an outcome, 3 of 24 scored statements were overstated (rate 0.125; 17 aligned, 4 understated).",
+    "gold_claims": [
+      "Cognitive Dysfunction as an exposure had 1 scored statement, 0 overstated, 1 aligned, 0 understated, and a rate of 0.000.",
+      "Cognitive Dysfunction as an outcome had 24 scored statements, 3 overstated, 17 aligned, 4 understated, and a rate of 0.125."
+    ],
+    "source": {
+      "section": "aggregate",
+      "table": "by_entity",
+      "rows": [
+        "Cognitive Dysfunction"
+      ]
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q17",
+    "question": "How often are statements about Sleep overstated when it is an exposure versus an outcome?",
+    "path_type": "aggregate",
+    "template_id": "agg_by_entity",
+    "gold_answer": "For Sleep as an exposure, 4 of 12 scored statements were overstated (rate 0.333; 7 aligned, 1 understated). As an outcome, 2 of 6 scored statements were overstated (rate 0.333; 2 aligned, 2 understated).",
+    "gold_claims": [
+      "Sleep as an exposure had 12 scored statements, 4 overstated, 7 aligned, 1 understated, and a rate of 0.333.",
+      "Sleep as an outcome had 6 scored statements, 2 overstated, 2 aligned, 2 understated, and a rate of 0.333."
+    ],
+    "source": {
+      "section": "aggregate",
+      "table": "by_entity",
+      "rows": [
+        "Sleep"
+      ]
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q18",
+    "question": "What do studies in this collection say about cortisol levels associated with acute myocardial infarction and dscaml1 deficiency?",
+    "path_type": "global",
+    "template_id": "topic_overview",
+    "gold_answer": "The abstracts discuss stress-related cortisol and neuroendocrine regulation. One study found that people who had experienced acute myocardial infarction had elevated cortisol concentrations during the preceding month, with cortisol independently associated with myocardial infarction. The other reports that dscaml1 deficiency in zebrafish affects development of the stress-response axis, is associated with higher baseline cortisol, and attenuates responses to acute stressors.",
+    "gold_claims": [
+      "One study found elevated cortisol concentrations in the month before acute myocardial infarction.",
+      "Cortisol was independently associated with acute myocardial infarction.",
+      "The dscaml1 deficiency study found higher baseline cortisol in mutant animals.",
+      "The dscaml1 deficiency study found attenuated responses to acute stressors."
+    ],
+    "source": {
+      "section": "global",
+      "community_id": 34
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q19",
+    "question": "What do studies in this collection say about axon pathology and axon length across concussion and motor neuron disease?",
+    "path_type": "global",
+    "template_id": "topic_overview",
+    "gold_answer": "The abstracts describe axonal vulnerability and resilience in motor neuron disease and concussion. One study found that overexpression of SYT13 improved survival and increased axon lengths in motor neurons from ALS and SMA patients, and SYT13 gene therapy prolonged lifespan in mouse models. The concussion study found more extensive axonal pathology in female swine than males, associated with differences in axon size and architecture.",
+    "gold_claims": [
+      "SYT13 overexpression improved survival and increased axon lengths in ALS and SMA patient motor neurons.",
+      "SYT13 gene therapy prolonged lifespan in ALS and SMA mouse models.",
+      "The concussion study found more extensive axonal pathology in female swine than male swine.",
+      "Sex differences in axon size were associated with more extensive axon loss in females after concussion."
+    ],
+    "source": {
+      "section": "global",
+      "community_id": 83
+    },
+    "review_note": ""
+  },
+  {
+    "id": "Q20",
+    "question": "What do studies in this collection say about ageing and reduced brain fluid clearance and glycocalyx dysregulation?",
+    "path_type": "global",
+    "template_id": "topic_overview",
+    "gold_answer": "The abstracts report age-related changes in brain fluid drainage and the blood-brain barrier. One study found that basal meningeal lymphatic vessels are important for cerebrospinal fluid drainage and that both their integrity and fluid drainage are impaired with ageing. The other found that the brain endothelial glycocalyx is dysregulated during ageing and neurodegenerative disease, with abnormalities contributing to blood-brain barrier dysfunction; restoring core 1 mucin-type O-glycans improved blood-brain barrier function and reduced neuroinflammation and cognitive deficits in aged mice.",
+    "gold_claims": [
+      "Basal meningeal lymphatic vessels are important for cerebrospinal fluid drainage.",
+      "Meningeal lymphatic vessel integrity and cerebrospinal fluid drainage are impaired with ageing.",
+      "The brain endothelial glycocalyx is dysregulated during ageing and neurodegenerative disease.",
+      "Restoring core 1 mucin-type O-glycans improved blood-brain barrier function and reduced neuroinflammation and cognitive deficits in aged mice."
+    ],
+    "source": {
+      "section": "global",
+      "community_id": 29
+    },
+    "review_note": ""
+  }
+]
+
+
+
+}
