@@ -1,0 +1,143 @@
+{
+  "ned_precision": {
+    "k": 77,
+    "n": 100,
+    "p": 0.77,
+    "ci95": [
+      0.678,
+      0.842
+    ]
+  },
+  "ned_precision_by_method": {
+    "exact_lexicon": {
+      "k": 46,
+      "n": 47,
+      "p": 0.979,
+      "ci95": [
+        0.889,
+        0.996
+      ]
+    },
+    "llm_select": {
+      "k": 31,
+      "n": 53,
+      "p": 0.585,
+      "ci95": [
+        0.451,
+        0.707
+      ]
+    }
+  },
+  "ned_error_types": {
+    "related_concept": 16,
+    "broader": 6,
+    "narrower": 1
+  },
+  "match_precision": {
+    "k": 88,
+    "n": 100,
+    "p": 0.88,
+    "ci95": [
+      0.802,
+      0.93
+    ]
+  },
+  "label_accuracy_given_match": {
+    "k": 77,
+    "n": 88,
+    "p": 0.875,
+    "ci95": [
+      0.79,
+      0.929
+    ]
+  },
+  "label_precision_by_pipeline_label": {
+    "aligned": {
+      "k": 67,
+      "n": 69,
+      "p": 0.971,
+      "ci95": [
+        0.9,
+        0.992
+      ]
+    },
+    "overstated": {
+      "k": 6,
+      "n": 10,
+      "p": 0.6,
+      "ci95": [
+        0.313,
+        0.832
+      ]
+    },
+    "understated": {
+      "k": 4,
+      "n": 9,
+      "p": 0.444,
+      "ci95": [
+        0.189,
+        0.733
+      ]
+    }
+  },
+  "label_confusion_pipeline_x_graded": {
+    "aligned": {
+      "aligned": 67,
+      "overstated": 4,
+      "understated": 4
+    },
+    "overstated": {
+      "aligned": 1,
+      "overstated": 6,
+      "understated": 1
+    },
+    "understated": {
+      "aligned": 1,
+      "overstated": 0,
+      "understated": 4
+    }
+  },
+  "no_match_accuracy_R3": {
+    "k": 23,
+    "n": 40,
+    "p": 0.575,
+    "ci95": [
+      0.422,
+      0.715
+    ]
+  },
+  "no_match_accuracy_by_reason": {
+    "llm_none": {
+      "k": 16,
+      "n": 28,
+      "p": 0.571,
+      "ci95": [
+        0.391,
+        0.735
+      ]
+    },
+    "no_candidates": {
+      "k": 5,
+      "n": 9,
+      "p": 0.556,
+      "ci95": [
+        0.267,
+        0.811
+      ]
+    },
+    "no_finding": {
+      "k": 2,
+      "n": 3,
+      "p": 0.667,
+      "ci95": [
+        0.208,
+        0.939
+      ]
+    }
+  },
+  "unfilled_rows": {
+    "ned": 0,
+    "matched": 0,
+    "nomatch": 0
+  }
+}

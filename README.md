@@ -8,6 +8,7 @@ Course project: CS 6399 / CS 6338, Fall 2026.
 
 ## Setup
 - Python 3.10+, Neo4j 5.26 with Graph Data Science (needed only for `communities`), an Anthropic API key.
+- Embedding models (all-MiniLM-L6-v2, MedEmbed-base-v0.1) download from Hugging Face on first use.
 
 ```bash
 pip install -r requirements.txt
@@ -26,12 +27,16 @@ run.py                 the runner: stage order lives here
 config.py              settings (no secrets)
 core/                  shared: db.py (SQLite + Neo4j), llm.py (cached Claude calls), embed.py, text.py, types.py
 s1_corpus/             s1a_pool, s1b_topics, s1c_sample, s1d_crawl, s1e_enrich, s1f_abstracts, s1g_corpus; eureka.py (helpers)
-s2_setup/              s2a_schema.py (Neo4j schema), s2b_doid.py, s2c_hetionet.py, cypher/schema.cypher
+s2_setup/              s2a_schema.py (Neo4j schema), s2b_doid.py, s2c_hetionet.py, s2d_mesh.py, s2e_cogat.py, cypher/schema.cypher
 s3_ingest/             s3a_build_units.py (no network), text.py (cleaning, numbering, abstract parsing and choice rules)
 s4_extract/            s4a_extract.py (findings), s4b_ned.py (entity linking), prompts.py, schemas.py
 s5_reconcile/          s5a_score.py (statement -> claim, labels), matching.py, prompts.py, schemas.py
 s6_graph/              s6a_load.py, s6b_verify.py, reset.py, cypher/verify_load.cypher
-s7_analysis/           s7a_communities.py (Leiden), s7b_summaries.py (community reports), prompts.py, schemas.py
+s7_analysis/           s7a_anchor.py (broader anchors), s7b_communities.py (Leiden), s7c_summaries.py (community reports),
+                       prompts.py, schemas.py
+s8_qa/                 s8a_embed.py (vector indexes), graphrag.py (router, Cypher templates, citation check), prompts.py, schemas.py
+ask.py                 command-line question answering over the graph
+eval/                  sample_eval.py (NED and matching sheets), eval_qa.py, export_qa_candidates.py; gold/ (graded sheets)
 tests/                 unit tests (no database or network)
 data/                  (not tracked) raw inputs and pipeline.db
 results/               run summaries written by the stages
@@ -41,9 +46,11 @@ results/               run summaries written by the stages
 ```bash
 python run.py list                    # stages and groups
 python run.py corpus                  # 1. build data/raw/corpus.csv from eurekalert_2025.sqlite (see below; set SCOPE first)
-python run.py setup                   # 2. schema + DOID + Hetionet, once per Neo4j database
+python run.py setup                   # 2. schema + DOID + Hetionet + MeSH + Cognitive Atlas, once per Neo4j database
 python run.py pipeline                # 3. units -> extract -> ned -> score -> load -> verify (only Claude goes online)
-python run.py analysis                # 4. communities -> summaries -> verify
+python run.py analysis                # 4. anchor -> communities -> summaries -> verify
+python run.py qa                      # 5. vector indexes for question answering, then: python ask.py "..." [--debug] [--baseline]
+python run.py all                     # setup, pipeline, analysis and qa in one go (corpus excluded)
 python run.py extract ned             # any stages, in the order given; numbers work too: python run.py 4a 4b
 python run.py summaries -- --dry-run  # arguments after "--" go to a single stage
 python run.py reset                   # clear derived data before a re-run (keeps ontology, LLM cache, abstracts)
@@ -62,7 +69,7 @@ crawled. The stages add their own `s1_*` tables and new rows; they never drop th
 `SCOPE["fields"]` can name more than one OpenAlex field; the default is brain and mind across Medicine and Neuroscience.
 
 ```bash
-python run.py 1a                 # pool: SCOPE fields + years, every stage-1 field present (title, date, abstract, journal, authors)
+python run.py 1a                 # pool: SCOPE fields + years, every stage-1 field present (titles, dates, journal, authors; not the abstract)
 python run.py 1b                 # OpenAlex subfield/topic per pool DOI (~350 calls for 35,000 DOIs)
 python run.py 1c -- --list       # releases per subfield in your pool -> choose SCOPE["subfields"]
 python run.py 1c -- --list-topics   # optional: topics inside the chosen subfields -> SCOPE["topics"]
@@ -95,6 +102,8 @@ fields (release_title, post_time, release_institution, release_article_title, me
 |---|---|---|
 | `doid.owl` | https://purl.obolibrary.org/obo/doid.owl | `doid` |
 | `hetionet-v1.0-nodes.tsv` | https://github.com/hetio/hetionet (`hetnet/tsv`; nodes only) | `hetionet` |
+| `d<year>.bin` | NLM MeSH ASCII descriptors, https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/asciimesh/ (downloaded if missing) | `mesh` |
+| `cogat_concept.json`, `cogat_task.json` | Cognitive Atlas API, https://www.cognitiveatlas.org/api/v-alpha/ (downloaded if missing; CC BY-SA 3.0 US) | `cogat` |
 
 ## Stages
 | # | Stage | Script | Output |
@@ -107,21 +116,23 @@ fields (release_title, post_time, release_institution, release_article_title, me
 | 1f | `corpus-abstracts` | `s1_corpus/s1f_abstracts.py` | PMC / PubMed rows in `abstract_sources`; `s1_abstracts` verdicts; backfilled `papers.abstract` |
 | 1g | `corpus-export` | `s1_corpus/s1g_corpus.py` | `data/raw/corpus.csv`, `data/raw/abstract_sources.csv`, `results/sample_report.json` |
 | 2a | `schema` | `s2_setup/s2a_schema.py` | Neo4j constraints and indexes |
-| 2b, 2c | `doid`, `hetionet` | `s2_setup/s2b_doid.py`, `s2c_hetionet.py` | `OntologyTerm` nodes |
+| 2b–2e | `doid`, `hetionet`, `mesh`, `cogat` | `s2_setup/s2b_doid.py`, `s2c_hetionet.py`, `s2d_mesh.py`, `s2e_cogat.py` | `OntologyTerm` nodes; `results/*_profile.json` |
 | 3a | `units` | `s3_ingest/s3a_build_units.py` | `records`, `chunks`, `sentences`; `results/ingest_summary.json` |
 | 4a | `extract` | `s4_extract/s4a_extract.py` | `findings`, `triples`, `rejections`: minimal head-concept entities with types |
 | 4b | `ned` | `s4_extract/s4b_ned.py` | `ned`; `results/ned_summary.json`: type-routed linking (`NED_KINDS_BY_TYPE`) |
 | 5a | `score` | `s5_reconcile/s5a_score.py` | `exaggeration*` tables; `results/exaggeration_summary.json` |
 | 6a | `load` | `s6_graph/s6a_load.py` | Neo4j nodes and edges |
-| 6b | `verify` | `s6_graph/s6b_verify.py` | `results/load_verification.json` (also run after 7a–7b) |
-| 7a | `communities` | `s7_analysis/s7a_communities.py` | `Community` nodes; `results/community_summary.json` |
-| 7b | `summaries` | `s7_analysis/s7b_summaries.py` | community reports; `results/community_review.csv` |
+| 6b | `verify` | `s6_graph/s6b_verify.py` | `results/load_verification.json` (also run after 7a–7c) |
+| 7a | `anchor` | `s7_analysis/s7a_anchor.py` | `anchors` table, `ANCHORED_TO` edges; `results/anchor_summary.json` |
+| 7b | `communities` | `s7_analysis/s7b_communities.py` | `Community` nodes; `results/community_summary.json` |
+| 7c | `summaries` | `s7_analysis/s7c_summaries.py` | community reports; `results/community_reports.json`, `results/community_review.csv` |
+| 8a | `embed` | `s8_qa/s8a_embed.py` | Neo4j vector indexes; `results/embedding_summary.json` |
 | – | `reset` | `s6_graph/reset.py` | clears derived data before a re-run |
 
 ## Reproducibility
 - Every LLM response is cached in `data/pipeline.db`, keyed by model, the stage's prompt version, effort, tag and prompt
   text. Each `prompts.py` holds its own version (`EXTRACT_VERSION`, `NED_VERSION`, `ADJUDICATE_VERSION`,
-  `COMMUNITY_VERSION`): bump it after editing that file, and only that stage's cached responses are invalidated.
+  `ANCHOR_VERSION`, `COMMUNITY_VERSION`, `ROUTER_VERSION`, `GENERATOR_VERSION`): bump it after editing that file, and only that stage's cached responses are invalidated.
 - Fixed seeds: study sample (`SAMPLE_SEED`), dev sample (42), Leiden (`COMM_SEED`).
 - Neo4j writes use `UNWIND` + `MERGE` on constrained keys, so every stage can be re-run.
 - `exaggeration` holds one row per press statement and mode (`embed` baseline, `llm`); the load stage reads `EX_MODE`'s rows.
@@ -130,3 +141,49 @@ fields (release_title, post_time, release_institution, release_article_title, me
 ```bash
 python tests/test_corpus.py && python tests/test_ingest.py && python tests/test_schemas.py && python tests/test_exaggeration.py
 ```
+
+## Evaluation (`eval/`)
+```bash
+python eval/sample_eval.py            # blind NED / matched / no-match sheets -> results/*_sheet.csv (no LLM calls)
+python eval/sample_eval.py --score    # read the filled sheets -> results/eval_sheets_summary.json (Wilson 95% CIs)
+python eval/eval_qa.py [--fresh]      # GraphRAG vs. vector-only baseline; needs eval/gold/eval_queries.json
+```
+The graded sheets are kept in `eval/gold/`. Pilot releases, and mentions already graded in `results/ned_precision_v7.csv`,
+are held out of the sheets.
+
+## AI Usage Disclosure
+Required by the CS 6399 AI Use Policy (section 5). Inline IDE auto-complete is not listed (minor-usage exemption).
+
+### Tools
+| Tool | Used for |
+|---|---|
+| Claude (Anthropic), Opus-class models, via claude.ai Projects and Claude Code | Design brainstorming, code scaffolding, debugging, prompt drafting and review, code explanation, porting, report drafting support |
+| ChatGPT (OpenAI), [model] | Independent drafting of extraction gold-set labels (reconciled with Claude, adjudicated by me) |
+
+### Primary prompts and tasks given to AI
+| Area | Task | Files |
+|---|---|---|
+| Design | Brainstorm the v2 design (graph model, requirements wording, related-work organization), compare alternatives (truth discovery, embedding models, Neo4j syntax) | Design document, `config.py` settings |
+| Scaffolding | Generate the clean v2 rebuild: numbered stage folders, `run.py` runner, stage scripts, schemas | `run.py`, `core/`, `s1_corpus/` – `s7_analysis/` |
+| Prompts | Draft and review the LLM prompts; consistency fix making a hedged association rate 1 in adjudication (v7) | `s4_extract/prompts.py`, `s5_reconcile/prompts.py`, `s7_analysis/prompts.py`, `s8_qa/prompts.py` |
+| Debugging | Diagnose errors from pipeline runs (e.g., Neo4j `CALL () {` deprecation) and add the anchor confidence cutoff | `s7_analysis/s7a_anchor.py`, `s7_analysis/s7b_communities.py` |
+| Porting | Port the v1 GraphRAG question answering (router, Cypher templates, citation check, vector indexes, evaluation) into v2, minimal version; switch QA embeddings to MedEmbed | `s8_qa/`, `ask.py`, `eval/`, `core/embed.py` |
+| Evaluation | Draft labels for NED, anchor and gold sets (all adjudicated by me); write evaluation scripts | `eval/`, `results/*precision*.csv` |
+| Reporting | Outline and draft progress-report text (PR4), reviewed and edited by me | Progress reports |
+
+### My modifications and decisions
+- Design decisions (mine): narrowed scope to brain and mind; strict NED rule (NIL over loose links); rebuilt from a clean codebase; added MeSH and the Cognitive Atlas; moved anchors into analysis with a manual stoplist; chose MedEmbed for question answering only; set the anchor cutoff at 0.6; accepted adjudication v7 after checking the pilot; froze prompts before the 500-release run; kept 498 records after the FR-1 check.
+- Code changes I made to AI-generated output: [TODO: list refactors, fixes, renames, comments added]
+- Output I rejected or replaced: [TODO]
+
+### Verification
+- Unit tests in `tests/`; pilot run checks (20 releases) before the 500-release run.
+- Held-out precision for NED links and anchors, hand-adjudicated, with Wilson 95% confidence intervals.
+- Question answering evaluated with `eval/eval_qa.py` (faithfulness, relevancy, recall, citation check, latency).
+- Refactors checked with cache-only re-runs (`LLM_CACHE_ONLY=1`) and table-by-table output comparison.
+
+### LLMs as system components
+Separate from development help: Claude models run inside the pipeline (extraction, entity linking, scoring, anchors,
+community summaries; question-answering router, generator and evaluation judge), and sentence-transformers models
+provide embeddings (all-MiniLM-L6-v2 for scoring, MedEmbed-base-v0.1 for question answering). These are described in
+the report's Methods section.

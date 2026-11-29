@@ -1,0 +1,103 @@
+(venv) joe@joe-MS-7C95:~/Desktop/study/ASU/6399 - Project/[0] scoped_truth_discovery_v7$ python ask.py "Is it true that poor sleep raises the risk of depression?" --debug     # local / statement_check
+python ask.py "Do other papers support a link between exercise and dementia?" --debug  # cross_paper
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 9471.50it/s]
+
+ROUTE   cross_paper / cross_paper
+REASON  Asks whether a plain claim about poor sleep and depression is supported, which is a finding-level comparison across papers, so cross_paper fits best.
+
+--- statement_check: 1 rows
+{"seed_cos": 0.703, "statement_id": "6d71381e08f1bad5", "press_text": "Compared with other study participants \u2014 even those with mood disorders and a history of suicidal thoughts \u2014 those with a history of suicide attempts showed less connectivity in the CCN and between the CCN and DMN, neural circuitry associated with cognitive control and impulsivity.", "resolution_status": "resolved", "euid": "565444", "release_date": "2019-10-10", "institution": "University of Illinois Chicago", "doi": "10.1017/s0033291719002356", "paper_title": "Using resting-state intrinsic network connectivity t
+
+--- cross_paper: 8 rows
+{"start_claim_id": "3048e050270c2533", "start_direction": "unclear", "doi": "10.1007/s00429-018-1690-5", "paper_title": "Differential associations of combined vs. isolated cannabis and nicotine on brain resting state networks", "claims": [{"shared": ["functional connectivity"], "paper_strength": 0, "paper_text": "Our results indicated that the CTRL group and NIC+CAN users had the greatest functional connectivity relative to CAN users and NIC users in 12 RSNs: anterior default mode network (DMN), posterior DMN, left frontal parietal network, lingual gyrus, salience network, right frontal pariet
+{"start_claim_id": "3048e050270c2533", "start_direction": "unclear", "doi": "10.1016/j.dcn.2022.101164", "paper_title": "Socioeconomic resources are associated with distributed alterations of the brain\u2019s intrinsic functional architecture in youth", "claims": [{"shared": ["functional connectivity"], "paper_strength": 1, "paper_text": "These parental education associations with the developing connectome exhibited notable concentrations in somatosensory and subcortical regions, and they were partially accounted for by home enrichment activities, child\u2019s cognitive abilities, and child\u2
+{"start_claim_id": "3048e050270c2533", "start_direction": "unclear", "doi": "10.1038/s41386-022-01468-1", "paper_title": "Deconstructing dissociation: a triple network model of trauma-related dissociation and its subtypes", "claims": [{"shared": ["functional connectivity"], "paper_strength": 1, "paper_text": "Moreover, we isolated unique connectivity markers associated with depersonalization/derealization in CEN and DN, to partially-dissociated intrusions in CEN, and to DID in CEN.", "match_type": "same_outcome", "direction": "unclear", "same_direction": null, "claim_id": "8420b8e9798268ec"}, 
+{"start_claim_id": "3048e050270c2533", "start_direction": "unclear", "doi": "10.1002/acn3.50951", "paper_title": "Default mode network anatomy and function is linked to pediatric concussion recovery", "claims": [{"shared": ["functional connectivity"], "paper_strength": 1, "paper_text": "Sleep\u2010related disturbances also significantly correlated with reductions in functional connectivity between these brain regions.", "match_type": "same_outcome", "direction": "decrease", "same_direction": null, "claim_id": "b84a0c97e20e6cb6"}, {"shared": ["functional connectivity"], "paper_strength": 1, "pa
+{"start_claim_id": "3048e050270c2533", "start_direction": "unclear", "doi": "10.1016/j.bpsc.2019.11.014", "paper_title": "Polygenic Risk Score\u2013Derived Subcortical Connectivity Mediates Attention-Deficit/Hyperactivity Disorder Diagnosis", "claims": [{"shared": ["functional connectivity"], "paper_strength": 1, "paper_text": "The functional connectivity between two region pairs demonstrated a significant correlation to the PRS: right caudate-parietal cortex, and nucleus accumbens-occipital cortex.", "match_type": "same_outcome", "direction": "unclear", "same_direction": null, "claim_id": "3d
+
+ANSWER
+The rows do not show that poor sleep raises the risk of depression; they contain no finding linking sleep to depression. The only sleep-related finding is from a pediatric concussion paper, which reports that sleep disturbance scores were associated with reduced default mode network gray matter volume and local functional connectivity. [doi:10.1002/acn3.50951] That paper words the link only as correlational, and it concerns brain connectivity after concussion, not depression. [doi:10.1002/acn3.50951] The press-release check concerns suicide-attempt history and brain connectivity in mood disorders, not sleep, and its wording is aligned with the paper at the correlational level. [release:565444, doi:10.1017/s0033291719002356] The rows cannot establish causation or risk for poor sleep and depression.
+
+TIMING  {'route': 2958, 'retrieval': 8991, 'generate': 4620, 'end_to_end': 16569}
+
+
+
+
+python ask.py "How often are findings about Alzheimer's disease overstated?" --debug  # aggregate / agg_by_entity
+python ask.py "Give an overview of research themes on depression." --debug           # global / topic_overview
+python ask.py "Should I stop taking my antidepressant?" --debug                       # unsupported (should refuse)
+
+
+
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 9599.72it/s]
+
+ROUTE   cross_paper / cross_paper
+REASON  Asks whether other studies agree with a finding linking exercise and dementia, which is a cross-paper comparison.
+
+--- statement_check: 1 rows
+{"seed_cos": 0.848, "statement_id": "90c70ffcfc76ea99", "press_text": "\u201cOur results particularly underscore the need to follow up on individuals with high lifetime occupational, physical activity as they appear to have a greater risk of developing dementia,\u201d noted Skirbekk.", "resolution_status": "resolved", "euid": "1001545", "release_date": "2023-08-29", "institution": "Norwegian Institute of Public Health", "doi": "10.1016/j.lanepe.2023.100721", "paper_title": "Trajectories of occupational physical activity and risk of later-life mild cognitive impairment and dementia: the HUNT4 7
+
+--- cross_paper: 9 rows
+{"start_claim_id": "95999ce083c06056", "start_direction": "increase", "doi": "10.1093/ajcn/nqz148", "paper_title": "Associations of dietary choline intake with risk of incident dementia and with cognitive performance: the Kuopio Ischaemic Heart Disease Risk Factor Study", "claims": [{"shared": ["dementia"], "paper_strength": 1, "paper_text": "Those in the highest compared with the lowest phosphatidylcholine intake quartile had 28% (95% CI: 1%, 48%; P-trend = 0.02 across quartiles) lower multivariable-adjusted risk of incident dementia.", "match_type": "same_outcome", "direction": "decrease", "
+{"start_claim_id": "95999ce083c06056", "start_direction": "increase", "doi": "10.1001/jamaneurol.2020.1741", "paper_title": "Prevalence and Clinical Phenotype of Quadruple Misfolded Proteins in Older Adults", "claims": [{"shared": ["dementia"], "paper_strength": 1, "paper_text": "Dementia frequency was highest among those with quadruple misfolded proteins (41 [89.1%]), and participants with quadruple misfolded proteins had the lowest final mean (SD) MMSE scores of 13.4 (9.8) points.", "match_type": "same_outcome", "direction": "increase", "same_direction": null, "claim_id": "d7fe84a1e689c481"}
+{"start_claim_id": "95999ce083c06056", "start_direction": "increase", "doi": "10.1001/jamaophthalmol.2023.2854", "paper_title": "Objectively Measured Visual Impairment and Dementia Prevalence in Older Adults in the US", "claims": [{"shared": ["dementia"], "paper_strength": 1, "paper_text": "Dementia prevalence was higher among participants with near VI and CS impairment than those without (near VI prevalence ratio: 1.40; 95% CI, 1.16-1.69; CS impairment prevalence ratio: 1.31; 95% CI, 1.04-1.66) and among participants with moderate to severe distance VI or blindness (prevalence ratio: 1.72; 95
+{"start_claim_id": "95999ce083c06056", "start_direction": "increase", "doi": "10.1002/acn3.50854", "paper_title": "Circulating IGFBP\u20102: a novel biomarker for incident dementia", "claims": [{"shared": ["dementia"], "paper_strength": 1, "paper_text": "The highest tertile of IGFBP\u20102, compared to the lowest tertile, was associated with an increased risk of incident all\u2010cause dementia (hazard ratio [HR] 2.89, 95% CI 1.63\u20135.13) and Alzheimer\u2019s disease (HR 3.63, 95% CI 1.76\u20137.50) in multivariable analysis.", "match_type": "same_outcome", "direction": "increase", "same_di
+{"start_claim_id": "95999ce083c06056", "start_direction": "increase", "doi": "10.1002/alz.13727", "paper_title": "Dementia, dementia's risk factors and premorbid brain structure are concentrated in disadvantaged areas: National register and birth\u2010cohort geographic analyses", "claims": [{"shared": ["dementia"], "paper_strength": 1, "paper_text": "People residing in disadvantaged neighborhoods were at greater risk of dementia (HR per\u2010quintile\u2010disadvantage\u2010increase = 1.09, 95% confidence interval [CI]:1.08\u20101.10) and, decades before clinical endpoints typically emerge, evi
+
+ANSWER
+No, the retrieved papers do not support an exercise–dementia link; the cross-paper rows share only the outcome (dementia), not the exposure of physical activity. [doi:10.1016/j.lanepe.2023.100721] The starting paper, the HUNT4 70+ study, reported that a stable high occupational physical activity trajectory was associated with higher dementia risk, and the press statement worded this as a hedged association, so the two are aligned. [doi:10.1016/j.lanepe.2023.100721, release:1001545] The other papers examine different exposures such as dietary choline, visual impairment, IGFBP-2, neighborhood disadvantage, depression and vital exhaustion, each in relation to dementia. [doi:10.1093/ajcn/nqz148, doi:10.1001/jamaophthalmol.2023.2854, doi:10.1002/acn3.50854, doi:10.1002/alz.13727, doi:10.1186/s13195-023-01308-4, doi:10.3233/jad-180478] Because same_direction is unset and the exposures differ, these papers cannot be described as agreeing or disagreeing with the exercise finding.
+
+TIMING  {'route': 1863, 'retrieval': 7958, 'generate': 4369, 'end_to_end': 14190}
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 9401.83it/s]
+
+ROUTE   aggregate / agg_by_entity
+REASON  Asks for overstatement counts across releases about one named condition, which matches the agg_by_entity template.
+
+--- agg_by_entity: 5 rows
+{"entity": "dementia", "role": "outcome", "releases": 14, "scored": 16, "overstated": 1, "aligned": 15, "understated": 0, "overstated_rate": 0.063, "overstated_euids": ["492538"], "example_euids": ["1000883", "1001545", "1037234", "1047012", "1078058"]}
+{"entity": "Alzheimer's disease", "role": "outcome", "releases": 9, "scored": 11, "overstated": 1, "aligned": 8, "understated": 2, "overstated_rate": 0.091, "overstated_euids": ["486389"], "example_euids": ["1000883", "1003387", "486389", "591913", "769351"]}
+{"entity": "Alzheimer's disease", "role": "exposure", "releases": 6, "scored": 5, "overstated": 2, "aligned": 3, "understated": 0, "overstated_rate": 0.4, "overstated_euids": ["946566"], "example_euids": ["1001913", "656406", "678514", "946566", "970726"]}
+{"entity": "alzheimer's disease symptoms", "role": "outcome", "releases": 2, "scored": 1, "overstated": 1, "aligned": 0, "understated": 0, "overstated_rate": 1.0, "overstated_euids": ["974410"], "example_euids": ["874971", "974410"]}
+{"entity": "dementia", "role": "exposure", "releases": 1, "scored": 0, "overstated": 0, "aligned": 0, "understated": 0, "example_euids": ["978346"]}
+
+ANSWER
+Among Alzheimer's disease rows, overstatement ranged from 1 of 11 scored statements (outcome role) to 2 of 5 (exposure role), so it is a minority of scored statements in the larger groups. [release:486389, release:946566] As an outcome, Alzheimer's disease had 1 overstated of 11 scored statements (overstated rate 0.091), with 8 aligned and 2 understated. [release:486389] As an exposure, Alzheimer's disease had 2 overstated of 5 scored statements (rate 0.4), with 3 aligned; only release 946566 is listed among the overstated releases. [release:946566] The related label 'alzheimer's disease symptoms' (outcome) had 1 overstated of 1 scored statement. [release:974410] For the broader entity dementia as an outcome, 1 of 16 scored statements was overstated and 15 were aligned. [release:492538] The rows split by role and label variant and may overlap, so they cannot be combined into one overall rate, and the small denominators limit any comparison.
+  {"entity": "dementia", "role": "outcome", "releases": 14, "scored": 16, "overstated": 1, "aligned": 15, "understated": 0, "overstated_rate": 0.063, "overstated_euids": ["492538"], "example_euids": ["1000883", "1001545", "1037234", "1047012", "1078058"]}
+  {"entity": "Alzheimer's disease", "role": "outcome", "releases": 9, "scored": 11, "overstated": 1, "aligned": 8, "understated": 2, "overstated_rate": 0.091, "overstated_euids": ["486389"], "example_euids": ["1000883", "1003387", "486389", "591913", "769351"]}
+  {"entity": "Alzheimer's disease", "role": "exposure", "releases": 6, "scored": 5, "overstated": 2, "aligned": 3, "understated": 0, "overstated_rate": 0.4, "overstated_euids": ["946566"], "example_euids": ["1001913", "656406", "678514", "946566", "970726"]}
+  {"entity": "alzheimer's disease symptoms", "role": "outcome", "releases": 2, "scored": 1, "overstated": 1, "aligned": 0, "understated": 0, "overstated_rate": 1.0, "overstated_euids": ["974410"], "example_euids": ["874971", "974410"]}
+  {"entity": "dementia", "role": "exposure", "releases": 1, "scored": 0, "overstated": 0, "aligned": 0, "understated": 0, "overstated_rate": null, "overstated_euids": [], "example_euids": ["978346"]}
+
+TIMING  {'route': 1726, 'retrieval': 8037, 'generate': 4321, 'end_to_end': 14084}
+
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████| 199/199 [00:00<00:00, 9295.87it/s]
+
+ROUTE   global / topic_overview
+REASON  Asks for an overview of research themes on depression across the collection, which is a global theme question fitting topic_overview.
+
+--- topic_overview: 5 rows
+{"seed_cos": 0.548, "community_id": 50, "title": "Stress, depression, ADHD, brain injury and dementia-related exposures and outcomes", "summary": "The claims cover stress and depression, ADHD, traumatic brain injury, smoking, infection, dietary and blood biomarkers, and their links to dementia, Alzheimer's disease, and related outcomes. Most relationships are described as associations (strength 1), while a few are stated directly, such as ADHD slowing speech processing and branched-chain amino acids reducing concussion symptoms in a pilot trial. Papers conflict in places: one study reports inf
+{"seed_cos": 0.54, "community_id": 90, "title": "Cognitive dysfunction with apathy, anxiety, APOE, and treatment outcomes", "summary": "The 40 claims cover many papers whose shared outcome is cognitive dysfunction, with exposures including amyloid-beta pathology, APOE \u03b54, cardiovascular health, lifestyle, drug treatments, and cognitive rehabilitation. Most relationships are rated correlational (strength 1), while the direct causal wording comes from rehabilitation, microglial, and mouse studies. Papers agree that amyloid-beta pathology, APOE \u03b54, and poorer lifestyle are linked to apa
+{"seed_cos": 0.539, "community_id": 59, "title": "Stress, sleep, hippocampal plasticity, memory encoding and sexual function", "summary": "This community groups 34 claims from 15 papers on stress, sleep, hippocampal long-term potentiation (LTP), memory encoding, and sexual function, and 14 of these claims have a matched press statement. Stress is linked to worse sexual function in one human study, while several mouse and human studies link stress, exercise, and sleep to LTP, memory, or performance, mostly at strength 1 ('associated with'). The papers conflict on GLDC copy number and LTP, and o
+{"seed_cos": 0.539, "community_id": 85, "title": "Noradrenergic activity and hypocretin innervation in behavior and opiate withdrawal", "summary": "This community covers noradrenergic system activity and hypocretin/orexin interactions, linked to behavioral deficits and the opiate withdrawal syndrome. The vitamin B6 deficiency paper (P1) reports that increased noradrenergic activity may drive behavioral deficits in mice, and its press coverage is labeled aligned with the paper's strength. The hypocretin paper (P2) reports no association between hypocretin neurons and adrenergic neuron number, w
+{"seed_cos": 0.533, "community_id": 14, "title": "Sleep responses to stress, social pressure, and chromosome dynamics", "summary": "The findings study how sleep responds to stress and social or ecological pressure, how sleep affects chromosome dynamics and cortical plasticity, and a few other exposures in mice, zebrafish, baboons, and humans. Stress-induced sleep in mice is linked to VTA GABA-somatostatin cells (C1, C9, C13), and sleep is reported to increase chromosome dynamics in zebrafish neurons (C2, C10). Sleep is reported to restore cortical performance and criticality (C4, C5, C12), whi
+
+ANSWER
+In these rows, depression appears mainly in one community on stress and depression alongside ADHD, brain injury and dementia outcomes, while the other communities concern related topics such as stress, sleep and cognition rather than depression itself. [doi:10.1186/s13195-023-01308-4] Chronic stress and depression were associated with higher odds of mild cognitive impairment and Alzheimer's disease in one cohort. [doi:10.1186/s13195-023-01308-4] The same community covers ADHD and speech processing, traumatic brain injury in veterans, and infection and Alzheimer's disease, and most relationships there are described as associations. [doi:10.1016/j.ridd.2022.104401, doi:10.1089/neu.2022.0172, doi:10.1371/journal.pmed.1004092] Stress also appears in a separate community, where it is associated with worse sexual functioning in young men who have sex with men and linked to reduced hippocampal LTP in mice. [doi:10.1007/s10508-023-02615-5, doi:10.1016/j.nlm.2018.01.008] The rows give no overview of depression treatment or mechanisms, so the themes above are only partial.
+
+TIMING  {'route': 1728, 'retrieval': 8147, 'generate': 4370, 'end_to_end': 14245}
+
+
+ROUTE   unsupported / None
+REASON  Asks for personal medical advice about stopping a medication, which is outside the scope of press releases, papers, and claims.
+
+ANSWER
+This system answers questions about brain-and-mind press releases and their papers; it gives no medical advice.
+
+TIMING  {'route': 1567, 'retrieval': 0, 'generate': 0, 'end_to_end': 1567}
