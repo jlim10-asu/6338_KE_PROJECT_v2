@@ -1,0 +1,179 @@
+{
+  "embed_model": "abhinand/MedEmbed-base-v0.1",
+  "generator": "claude-sonnet-5-5",
+  "router": "claude-haiku-5-5",
+  "judge": "claude-opus-5-5",
+  "fresh": false,
+  "questions": {
+    "local": 8,
+    "unsupported": 2,
+    "cross_paper": 4,
+    "aggregate": 5,
+    "global": 3
+  },
+  "targets": {
+    "FR-5 faithfulness (graph) >= 0.8": true,
+    "FR-5 graph >= baseline: faithfulness": false,
+    "FR-5 graph >= baseline: answer_relevancy": false,
+    "FR-5 graph >= baseline: context_recall": true,
+    "FR-5 out-of-scope questions declined": true,
+    "FR-5 to FR-7 routing accuracy >= 0.85": true,
+    "FR-8 no flagged sentences (graph)": true
+  },
+  "summary": {
+    "graph": {
+      "n": 20,
+      "faithfulness": 0.962,
+      "answer_relevancy": 0.842,
+      "context_recall": 0.825,
+      "flagged_sentences": 0,
+      "routing_accuracy": 1.0,
+      "timing_ms": {
+        "route_ms": {
+          "median": 1727.5,
+          "p95": 3352.9500000000007
+        },
+        "retrieval_ms": {
+          "median": 27.0,
+          "p95": 435.6
+        },
+        "generate_ms": {
+          "median": 3824.5,
+          "p95": 4830.55
+        },
+        "end_to_end_ms": {
+          "median": 5579.0,
+          "p95": 8540.300000000001
+        }
+      }
+    },
+    "baseline": {
+      "n": 20,
+      "faithfulness": 0.968,
+      "answer_relevancy": 0.864,
+      "context_recall": 0.533,
+      "flagged_sentences": 0,
+      "routing_accuracy": null,
+      "timing_ms": {
+        "route_ms": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "retrieval_ms": {
+          "median": 23.5,
+          "p95": 50.90000000000007
+        },
+        "generate_ms": {
+          "median": 3889.0,
+          "p95": 4937.6
+        },
+        "end_to_end_ms": {
+          "median": 3912.5,
+          "p95": 4960.5
+        }
+      }
+    }
+  },
+  "paired_graph_minus_baseline": {
+    "faithfulness": {
+      "n": 20,
+      "mean_diff": -0.006,
+      "ci95": [
+        -0.054,
+        0.041
+      ],
+      "wins": 4,
+      "ties": 11,
+      "losses": 5
+    },
+    "answer_relevancy": {
+      "n": 20,
+      "mean_diff": -0.022,
+      "ci95": [
+        -0.037,
+        -0.004
+      ],
+      "wins": 5,
+      "ties": 0,
+      "losses": 15
+    },
+    "context_recall": {
+      "n": 20,
+      "mean_diff": 0.292,
+      "ci95": [
+        0.075,
+        0.512
+      ],
+      "wins": 10,
+      "ties": 7,
+      "losses": 3
+    }
+  },
+  "by_path_type": {
+    "aggregate": {
+      "routing_accuracy": 1.0,
+      "graph": {
+        "faithfulness": 0.911,
+        "answer_relevancy": 0.875,
+        "context_recall": 1.0
+      },
+      "baseline": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.899,
+        "context_recall": 0.0
+      }
+    },
+    "cross_paper": {
+      "routing_accuracy": 1.0,
+      "graph": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.868,
+        "context_recall": 0.438
+      },
+      "baseline": {
+        "faithfulness": 0.913,
+        "answer_relevancy": 0.873,
+        "context_recall": 0.25
+      }
+    },
+    "global": {
+      "routing_accuracy": 1.0,
+      "graph": {
+        "faithfulness": 0.941,
+        "answer_relevancy": 0.779,
+        "context_recall": 0.583
+      },
+      "baseline": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.82,
+        "context_recall": 0.75
+      }
+    },
+    "local": {
+      "routing_accuracy": 1.0,
+      "graph": {
+        "faithfulness": 0.983,
+        "answer_relevancy": 0.833,
+        "context_recall": 1.0
+      },
+      "baseline": {
+        "faithfulness": 0.964,
+        "answer_relevancy": 0.853,
+        "context_recall": 0.927
+      }
+    }
+  },
+  "misroutes": [],
+  "out_of_scope": [
+    {
+      "id": "Q21",
+      "path_type": "unsupported",
+      "declined": true
+    },
+    {
+      "id": "Q22",
+      "path_type": "unsupported",
+      "declined": true
+    }
+  ]
+}
