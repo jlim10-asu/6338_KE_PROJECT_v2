@@ -7,7 +7,7 @@ aligned / understated** against its own paper, and loads the result into Neo4j.
 Course project: CS 6399 / CS 6338, Fall 2026.
 
 ## Setup
-- Python 3.10+, Neo4j 5.26 with Graph Data Science (needed only for `communities`), an Anthropic API key.
+- Python 3.10+, Neo4j 2025.06.1 (Cypher 5) with Graph Data Science (needed only for `communities`), an Anthropic API key.
 - Embedding models (all-MiniLM-L6-v2, MedEmbed-base-v0.1) download from Hugging Face on first use.
 
 ```bash
@@ -164,7 +164,7 @@ Required by the CS 6399 AI Use Policy (section 5). Inline IDE auto-complete is n
 | ChatGPT (OpenAI), Astra models | Independent drafting of extraction gold-set labels (reconciled with Claude, adjudicated by me), first pass grading of held-out NED|
 
 ### Primary prompts and tasks given to AI
-In short, Claude was used heavily for refactoring V1 to V2. In my opinion, it was necessary to orchestrate many of the chaotic implementations that were required to get ideas into code during the V1 implementation, and refactoring helped considerably in having a documented, organization code base for presentation purposes.
+In short, Claude was used heavily for refactoring V1 to V2. It was necessary to orchestrate many of the chaotic implementations that were required to get ideas into code during the V1 implementation, and refactoring helped considerably in having a documented, organized codebase for presentation purposes.
 
 | Area | Task | Files |
 |---|---|---|
@@ -175,15 +175,14 @@ In short, Claude was used heavily for refactoring V1 to V2. In my opinion, it wa
 | Porting | Port the v1 GraphRAG question answering (router, Cypher templates, citation check, vector indexes, evaluation) into v2, minimal version; switch QA embeddings to MedEmbed | `s8_qa/`, `ask.py`, `eval/`, `core/embed.py` |
 | Reporting | Outline progress-report (PR1–PR5) and final-report text, reviewed and edited by me | Progress reports, final report |
 
-
 ### My modifications and decisions
-- V1 implementation was much more iterative in nature. I would brainstorm & formulate ideas with Claude Opus, and would make decisions during this process to either proceed with suggestions, or pivot to direction that made more sense given the vision for this project. V1 github link found here: https://github.com/jlim10-asu/6338_KE_PROJECT. A major change was to break out sections of this system into their own folders, and instead of having one prompt.py file for all prompts within this project, to create a prompt file within each necessary section.
-- Design decisions: used EurekAlert & Zhang et al's dataset as a starting point, and enriching that data with press releases & abstracts via API from many different sources; narrowed scope to brain and mind; strict NED rule (NIL over loose links); rebuilt from a clean codebase; added MeSH and the Cognitive Atlas; moved anchors into analysis with a manual stoplist; chose MedEmbed for question answering only; set the anchor cutoff at 0.6; accepted adjudication v7 after checking the pilot; froze prompts before the 500-release run; kept 498 records after the FR-1 check; used AI from different LLM families as a judge to create evaluations for performance of system.
+- V1 implementation was much more iterative in nature. I would brainstorm & formulate ideas with Claude Opus, and would make decisions during this process to either proceed with suggestions, or pivot to direction that made more sense given the vision for this project. V1 github link found here: https://github.com/jlim10-asu/6338_KE_PROJECT. A major change was to break out sections of this system into their own files within their own folders, and instead of having one prompt.py file for all prompts within this project, to create a prompt file within each necessary section.
+- Design decisions: used EurekAlert & Zhang et al.'s dataset as a starting point, and enriching that data with press releases & abstracts via API from many different sources; narrowed scope to brain and mind; strict NED rule (NIL over loose links); rebuilt from a clean codebase; added MeSH and the Cognitive Atlas; moved anchors into analysis with a manual stoplist; chose MedEmbed for question answering only; set the anchor cutoff at 0.6; accepted adjudication v7 after checking the pilot; froze prompts before the 500-release run; kept 498 records after the FR-1 check; used AI from different LLM families as a judge to create evaluations for performance of system.
 
 ### Verification
 - Unit tests in `tests/`; pilot run checks (20 releases) before the 500-release run.
-- Held-out precision for NED links and anchors, hand-adjudicated, with Wilson 95% confidence intervals.
-- Question answering evaluated with `eval/eval_qa.py` (faithfulness, relevancy, recall, citation check, latency).
+- Held-out precision for NED links and statement matching, graded by ChatGPT then Claude Opus 5.5 (no hand adjudication), with Wilson 95% confidence intervals.
+- Question answering to be evaluated with `eval/eval_qa.py` (faithfulness, relevancy, recall, citation check, timings); needs `eval/gold/eval_queries.json`, not yet written.
 
 ### LLMs as system components
 Separate from development help: Claude models run inside the pipeline (extraction, entity linking, scoring, anchors,

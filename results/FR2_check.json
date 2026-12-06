@@ -1,0 +1,46 @@
+{
+  "requirement": "FR-2",
+  "pass": true,
+  "findings": 3878,
+  "coverage": {
+    "press": {
+      "sources": 498,
+      "with_findings": 432,
+      "findings": 1881
+    },
+    "abstract": {
+      "sources": 498,
+      "with_findings": 431,
+      "findings": 1997
+    }
+  },
+  "direction_counts": {
+    "decrease": 1111,
+    "increase": 1953,
+    "no_effect": 352,
+    "unclear": 462
+  },
+  "strength_counts": {
+    "0": 351,
+    "1": 2118,
+    "2": 343,
+    "3": 1066
+  },
+  "failing": {
+    "every press release and abstract was extracted": 0,
+    "exposure present": 0,
+    "outcome present": 0,
+    "direction is increase / decrease / no_effect / unclear": 0,
+    "claim strength is 0-3": 0,
+    "supporting text present": 0,
+    "linked to its source text (extraction unit of the same source)": 0,
+    "linked to its source record (press: euid, abstract: DOI)": 0,
+    "HAS_EXPOSURE relation stored": 0,
+    "HAS_OUTCOME relation stored": 0,
+    "supporting text = cited source sentences, verbatim": 0
+  },
+  "graph": {
+    "status": "skipped",
+    "reason": "ServiceUnavailable: Couldn't connect to localhost:7687 (resolved to ('127.0.0.1:7687',)):\nFailed to establish connection to ResolvedIPv4Address(('127.0.0.1', 7687)) (reason [Errno 111] Connection refu"
+  }
+}
